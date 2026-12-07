@@ -1,3 +1,12 @@
+// Original copyright notices of the code this file ports or follows, from the
+// Firestorm sources (indra/):
+//   newview/skins/*
+//     Copyright (C) The Phoenix Firestorm Project, Inc.
+//     originally LGPL 2.1 only
+// Adapted to Rust palettes by the SunSet Viewer contributors. LGPL 2.1 code
+// is distributed here under GPL-3.0-or-later.
+// See NOTICE.md.
+
 //! Built-in skin families and colour schemes (`Preferences › Appearance › Skin`).
 //!
 //! Includes:

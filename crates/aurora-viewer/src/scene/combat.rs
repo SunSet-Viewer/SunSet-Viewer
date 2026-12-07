@@ -1,3 +1,12 @@
+// Original copyright notices of the code this file ports or follows, from the
+// Second Life viewer sources (indra/):
+//   newview/lldrawpoolavatar.cpp
+//     Copyright (C) 2010, Linden Research, Inc.
+//     originally LGPL 2.1 only
+// Translated to Rust and adapted by the SunSet Viewer contributors. LGPL 2.1
+// code is distributed here under GPL-3.0-or-later.
+// See NOTICE.md.
+
 use super::picking::SceneRayHit;
 use super::{Scene, anchors};
 use crate::settings::CombatSettings;

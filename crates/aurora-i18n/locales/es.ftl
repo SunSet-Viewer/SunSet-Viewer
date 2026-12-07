@@ -41,6 +41,16 @@ anim-timeline-mirror = Espejo: edite y clave también el lado opuesto
 anim-timeline-limb-handles = Muestre las manijas de mano, pie, codo y rodilla.
 anim-timeline-key = Clave
 anim-timeline-key-hint = Clave el hueso seleccionado en este cuadro (K)
+anim-timeline-channels-hint = Mostrar las claves de rotación y de posición de este hueso en filas propias
+anim-timeline-channel-rotation = Rotación
+anim-timeline-channel-location = Posición
+anim-timeline-keying-hint = Lo que graba una clave. Con Posición, Mover toma la articulación sola, fuera de su cadena IK. Las animaciones de Second Life no tienen claves de escala.
+anim-timeline-keying-auto = Auto: rotación, y posición para la pelvis y las articulaciones movidas
+anim-timeline-keying-auto-short = Auto
+anim-timeline-keying-loc-rot = Posición y rotación
+anim-timeline-keying-loc-rot-short = Pos + Rot
+anim-timeline-keying-rot-short = Rot
+anim-timeline-keying-loc-short = Pos
 anim-timeline-zoom-out = Alejar (Ctrl+rueda)
 anim-timeline-zoom-in = Acercar (Ctrl+rueda)
 anim-timeline-fit = Mostrar toda la animación (Shift+rueda panorámica)
@@ -77,7 +87,7 @@ anim-timeline-keys-selected = { $count ->
     [one] { $count } clave seleccionada: arrástrela para moverla, Supr la elimina, clic derecho o Esc la deselecciona
    *[other] { $count } claves seleccionadas: arrastre una para moverlas todas, Ctrl+C las copia, Supr las elimina, clic derecho o Esc las deselecciona
     }
-anim-edit-shortcut-play = Reproducir o pausar (Espacio)
+anim-edit-shortcut-play = Reproducir o pausar
 anim-edit-shortcut-rewind = Rebobinar hasta el inicio (Inicio)
 anim-edit-shortcut-undo = Deshacer (Ctrl+Z)
 anim-edit-shortcut-redo = Rehacer (Ctrl+Y o Ctrl+Shift+Z)
@@ -286,6 +296,8 @@ keybinds-render-water = Tipo de renderizado: Agua
 keybinds-render-objects = Tipo de renderizado: Objetos
 keybinds-render-grass = Tipo de renderizado: Hierba
 keybinds-render-clouds = Tipo de renderizado: Nubes
+render-features-menu = Funciones de renderizado
+render-features-ui = Interfaz
 owned-land-title = Mi terreno
 linden-home-menu = Mi casa de tilo…
 owned-land-refresh = Actualizar
@@ -294,14 +306,14 @@ owned-land-area = { $actual } m² · { $billable } m² facturables
 owned-land-total = Total: { $actual } m² · { $billable } m² facturables
 owned-land-contributions = Aportaciones de terreno a grupos
 owned-land-contribution = { $area } m²
-toolbar-edit = Botones de la barra de herramientas…
-toolbar-title = Botones de la barra de herramientas
+toolbar-edit = Personalizar botones y menús…
+toolbar-title = Botones y menús
 toolbar-remove = Quitar este botón
-toolbar-locked = Bloqueado
+toolbar-interface-locked = Interfaz bloqueada
 toolbar-locked-bars = Bloquear las barras
-toolbar-help = Arrastra un botón al dock o a una barra lateral; suéltalo aquí de nuevo para quitarlo. Haz clic derecho en una barra para ver los mismos ajustes.
-toolbar-help-classic = Arrastra un botón a la barra inferior o a una barra lateral; suéltalo aquí de nuevo para quitarlo. Haz clic derecho en una barra para ver los mismos ajustes.
-toolbar-help-modes = Los botones aparecen como se muestra aquí, o solo como iconos, según los ajustes de cada barra.
+toolbar-help = Arrastra botones o entradas de menú a las barras superior, inferior o laterales. Suelta un botón aquí para quitarlo. Haz clic derecho en cualquier botón para cambiar su apariencia.
+toolbar-help-classic = Arrastra botones o entradas de menú a las barras superior, inferior o laterales. Suelta un botón aquí para quitarlo. Haz clic derecho en cualquier botón para cambiar su apariencia.
+toolbar-help-modes = Elige iconos, etiquetas, ambos o el valor predeterminado de la barra para cada botón. Arrastra entradas dentro del menú SunSet para reorganizarlo.
 toolbar-search = Buscar un comando ({ $count })
 toolbar-in-dock = En el dock
 toolbar-in-bottom = En la barra inferior
@@ -336,9 +348,12 @@ toolbar-size-fixed = Botones de tamaño fijo
 toolbar-size-fill = Los botones llenan la barra
 toolbar-restore = Restaurar predeterminados
 toolbar-clear = Borrar todo
-toolbar-confirm-restore = ¿Restaurar los botones y barras de herramientas predeterminados? Esto no se puede deshacer.
-toolbar-confirm-clear = ¿Devolver todos los botones a esta ventana y dejar las barras de herramientas vacías? Esto no se puede deshacer.
+toolbar-undo = Deshacer (Ctrl+Z)
+toolbar-redo = Rehacer (Ctrl+Y)
+toolbar-confirm-restore-undoable = ¿Restaurar los botones y barras predeterminados? Deshacer devuelve la interfaz actual.
+toolbar-confirm-clear-undoable = ¿Devolver todos los botones a esta ventana y dejar las barras vacías? Deshacer devuelve la interfaz actual.
 toolbar-command-profile = Perfil
+toolbar-command-ao-mini = Mini AO
 toolbar-command-landmark-here = Crear hito
 toolbar-command-environments = Entornos
 toolbar-command-radar = Radar
@@ -357,18 +372,20 @@ toolbar-command-quickprefs = Preferencias rápidas
 toolbar-command-web-browser = Navegador web
 toolbar-command-chat-bar = Barra de chat
 toolbar-command-area-search = Búsqueda en el área
-area-search-hint = Buscar objetos, descripciones, propietarios, creadores o UUID…
+
+# Area Search (issue #930).
 area-search-refresh = Actualizar
-area-search-parcel = Solo la parcela actual
-area-search-children = Incluir prims vinculados
+area-search-scope-heading = Dónde
+area-search-scope-parcel = Parcela
+area-search-scope-region = Región
+area-search-scope-neighbours = Vecinas
+area-search-objects-heading = Qué objetos
 area-search-mine = Mis objetos
 area-search-filters = Filtros
 area-search-sale = En venta
 area-search-physical = Físicos
 area-search-phantom = Fantasma
 area-search-temporary = Temporal
-area-search-distance = Distancia máxima
-area-search-reset = Restablecer filtros
 area-search-count = { $shown } / { $total } objetos · { $pending } esperando detalles
 area-search-parcel-pending = Esperando los límites de la parcela actual…
 area-search-scope = Solo se muestran los objetos recibidos por el visor.
@@ -377,12 +394,12 @@ area-search-price = Precio
 area-search-inspect = Inspeccionar
 area-search-zoom = Enfocar
 area-search-copy = Copiar UUID
-area-search-neighbors = Incluir regiones vecinas
 area-search-demo-description = Objeto sin conexión para probar búsquedas y filtros
 area-search-empty = Ningún objeto coincide con estos filtros.
 area-search-sit = Sentarse
 area-search-filter-mine = Filtrar mis objetos
 area-search-clear-selection = Borrar selección
+
 toolbar-command-debug-settings = Ajustes de depuración
 toolbar-command-statistics = Estadísticas
 toolbar-command-sound-explorer = Explorador de sonidos
@@ -446,6 +463,7 @@ pose-stand-arms-upward-legs-together = Brazos hacia arriba, piernas juntas
 toolbar-command-snapshot-to-disk = Captura al disco
 toolbar-command-photo-roll = Carrete de fotos
 toolbar-command-director = Director
+# Director — capture and animations
 director-capture = Trayectoria a mano
 director-capture-start = Grabar mi trayectoria
 director-capture-start-tip = Mueva la cámara como quiera filmarla (cámara con Alt, cámara libre o Flycam): la vista se guarda veinte veces por segundo, y «Detener y crear fotogramas clave» la convierte en fotogramas clave al ritmo al que la movió.
@@ -651,6 +669,10 @@ director-dof-tip = La lente del propio director: nítida en el objetivo de la mi
 director-dof-aperture = Apertura
 director-dof-focus = Distancia de enfoque
 director-dof-on-target = Centrado en el objetivo de la cerradura.
+director-motion-blur = Desenfoque de movimiento
+director-motion-blur-hint = Obturador propio del Director: lo que se mueve, y la vista cuando gira la cámara, deja estela como en película. Se usa mientras esta ventana está abierta, incluidas grabaciones en vivo; un renderizado dibuja un obturador real, varios instantes por fotograma, y tarda las mismas veces más.
+director-shutter = Obturador
+director-shutter-tip = El ángulo del obturador a la velocidad de fotogramas de la película: 180° es el de cine, menor es más nítido, por encima de 360° las estelas duran más que un fotograma.
 director-tracks = Pistas guardadas
 director-track-name = Nombre de esta pista
 director-track-save = Guardar
@@ -660,6 +682,7 @@ director-track-saved = Guardado: { $name }
 director-track-loaded = Cargado: { $name }
 director-track-failed = El archivo de la pista no se pudo usar: { $why }
 director-track-bad-name = Primero dale un nombre a la pista.
+# Director — shots
 director-shots = Tomas
 director-shot = Toma
 director-shot-orbit = Órbita
@@ -729,6 +752,7 @@ director-key-dolly-zoom-tip = En el camino hacia este fotograma clave, la lente 
 director-key-travel = Viajar con su objetivo
 director-key-travel-tip = Este fotograma clave mantiene su posición junto a su objetivo a medida que el objetivo se mueve (según las direcciones del mundo), en lugar de quedarse donde se colocó. «Actualizar» lo vuelve a colocar desde la vista actual.
 director-key-travel-none = Este fotograma clave no mira a ningún objetivo: primero dele el objetivo del bloqueo.
+# Director — montage and tracks
 director-zoom-in-tip = Acercar la línea de tiempo (Ctrl + rueda del ratón)
 director-zoom-out-tip = Alejar (Ctrl + rueda del ratón). No disponible: ya se muestra toda la pista.
 director-zoom-fit-tip = Mostrar toda la pista. No disponible: ya se muestra.
@@ -815,6 +839,7 @@ director-ffmpeg-pack-download = Descargar
 director-ffmpeg-pack-progress = { $done } de { $total } MB
 director-ffmpeg-pack-preparing = Comprobando e instalando…
 director-ffmpeg-pack-failed = La descarga falló o el archivo no era el esperado: no se instaló nada.
+# Director — render, fades and titles
 director-output-live = En vivo
 director-output-render = Render
 director-output-more = Más opciones
@@ -1036,12 +1061,8 @@ login-accounts-password-needed = Introduce tu contraseña
 login-accounts-forget-password = Olvidar contraseña
 login-accounts-remove = Eliminar cuenta
 login-accounts-confirm = Esto solo afecta a { $name }. ¿Confirmar?
+
 import-title = Importar recursos
-import-entry-point = Abrir importaciones con
-import-entry-point-help = Elige qué abre el atajo de Importar (Ctrl+U por defecto) y Construir > Importar. La barra de importación rápida también abre la ventana completa de subida.
-import-entry-window = Ventana de subida
-import-launcher-folder = Carpeta
-import-icon-bar = Barra de importación rápida
 import-type-title = Importar — { $type }
 import-open-inventory = Mostrar en el inventario
 import-lod-high = Alto
@@ -1180,6 +1201,7 @@ import-preview-aurora = Aurora 3D
 import-no-map = Ninguno
 keybinds-import-files = Abrir la ventana de importación
 keybinds-hide-interface = Ocultar / mostrar la interfaz
+keybinds-ui-feature = Mostrar / ocultar toda la interfaz (Funciones de renderizado › Interfaz)
 keybinds-teleport-home = Teletransportarse a casa
 keybinds-show-huds = Mostrar / ocultar HUDs
 keybinds-reset-camera-angles = Restablecer ángulos de la cámara
@@ -1228,7 +1250,12 @@ import-hands-salute = Saludo militar derecho
 import-hands-typing = Tecleando
 import-hands-peace = Paz derecha
 import-menu = Importar
-import-launcher-settings = Ajustes
+import-menu-textures = Texturas
+import-menu-animations = Animaciones
+import-menu-sounds = Sonidos
+import-menu-materials = Materiales
+import-menu-meshes = Mallas
+import-menu-options = Opciones de importación
 import-settings-title = Ajustes de importación
 import-texture = Textura
 import-sound = Sonido
@@ -1237,6 +1264,7 @@ import-sound-split = Dividir en fragmentos
 import-sound-piece-max = Máx.
 import-sound-pieces = { $count } fragmentos · { $first } … { $last }
 import-sound-too-long = Límite: { $limit } s por importación. Recorta o divide la selección.
+import-wav-file-size-limit = El archivo WAV es demasiado grande. El tamaño máximo es { $limit } MiB por archivo.
 import-sound-clipping = Los picos naranjas superan el techo y se recortarán.
 import-sound-start = Inicio
 import-sound-end = Fin
@@ -1278,9 +1306,38 @@ import-upload = Importar
 import-cancel-remaining = Cancelar restantes
 import-confirm-title = Confirmar importación
 import-confirm-price = Estas importaciones costarán L${ $cost }.
+import-confirm-sound-pieces = { $count ->
+    [one] Se subirá 1 clip de audio.
+   *[other] Se subirán { $count } clips de audio.
+}
 import-confirm-shared-textures = Las texturas compartidas solo se subirán una vez.
 import-price-unavailable = Precio no disponible; inicia sesión antes de subir.
 import-insufficient-balance = Tu saldo es insuficiente para esta importación.
+import-upload-payment-title = Subida
+import-upload-payment = Pagaste L${ $cost } por subir.
+import-quick-textures = { $count ->
+    [one] ¿Importar 1 textura por L${ $cost }?
+   *[other] ¿Importar { $count } texturas por L${ $cost }?
+}
+import-quick-materials = { $count ->
+    [one] ¿Importar 1 material por L${ $cost }?
+   *[other] ¿Importar { $count } materiales por L${ $cost }?
+}
+import-quick-sounds = { $count ->
+    [one] ¿Importar 1 sonido por L${ $cost }?
+   *[other] ¿Importar { $count } sonidos por L${ $cost }?
+}
+import-quick-textures-size = { $count ->
+    [one] Esta textura puede importarse a 2048 × 2048. Elige su tamaño:
+   *[other] Algunas de estas { $count } texturas pueden importarse a 2048 × 2048. Elige su tamaño:
+}
+import-quick-materials-size = { $count ->
+    [one] Este material tiene imágenes que pueden importarse a 2048 × 2048. Elige su tamaño:
+   *[other] Estos { $count } materiales tienen imágenes que pueden importarse a 2048 × 2048. Elige su tamaño:
+}
+import-quick-size-choice = { $size } px · L${ $cost }
+import-quick-free-full-size = Subir imágenes gratuitas a 2048 × 2048 sin preguntar
+import-quick-free-full-size-help = "Importar texturas" e "Importar materiales" solo preguntan entre 1024 o 2048 cuando la subida cuesta L$.
 import-invalid-request = Comprueba el nombre del archivo, la carpeta y los ajustes.
 import-service-unavailable = Esta región no proporciona el servicio de subida requerido.
 import-rejected = El servidor rechazó la importación. Se conserva tu borrador.
@@ -1316,6 +1373,12 @@ import-degenerate-physics = { $count ->
     }
 import-physics-convex-repair = Crear envolventes convexas de colisión
 import-physics-convex-help = Las envolventes convexas aproximan la forma de colisión y pueden rellenar aberturas. Los LOD visuales no se modifican. Comprueba la vista previa de físicas antes de solicitar un presupuesto.
+import-image-size-limit = Tamaño máximo de imagen
+import-image-size-single = Tamaño máximo de imagen
+import-image-size-inherit = Ajuste global ({ $size } px)
+import-image-size-pixels = { $size } px
+import-image-size-inherit-help = El ajuste global sigue el límite junto a Importar abajo. Su valor actual aparece entre paréntesis. Las imágenes más grandes se reducen automáticamente al límite elegido.
+import-image-size-global-help = Tamaño máximo de imagen para importaciones. Las elecciones individuales de imagen y material tienen prioridad. Las imágenes más grandes se reducen automáticamente.
 import-texture-size = Tamaño de subida: { $width } × { $height } px
 import-lossless = Compresión sin pérdida
 import-strip-alpha = Eliminar el canal alfa casi opaco
@@ -1357,10 +1420,22 @@ import-preview-male-upper = Parte superior masculina
 import-preview-male-lower = Parte inferior masculina
 import-preview-skirt = Falda
 import-preview-sculpt = Prim esculpido
+
 inventory-move-to = Mover a…
 inventory-move-filter = Filtrar carpetas por nombre…
 inventory-move-selection-name = Mover “{ $name }”
 inventory-move-selection-count = Mover { $count } objetos
+inventory-copy-selection-count = { $count ->
+    [one] Copiar 1 ítem
+   *[other] Copiar { $count } ítems
+}
+inventory-link-selection-count = { $count ->
+    [one] Enlazar 1 ítem
+   *[other] Enlazar { $count } ítems
+}
+inventory-drop-move-here = Mover aquí
+inventory-drop-copy-here = Copiar aquí
+inventory-drop-link-here = Crear enlaces aquí
 inventory-move-no-folders = No hay carpetas disponibles para este filtro.
 inventory-widen = Ensanchar la ventana
 inventory-additional-window = Ventana de inventario adicional
@@ -1393,6 +1468,8 @@ inventory-search-in = Buscar en
 inventory-sort-menu = Ordenar
 inventory-sort-date = Fecha
 inventory-sort-name = Nombre
+inventory-sort-description = Descripción
+inventory-sort-reversed = { $order } (invertido)
 inventory-sort-folders-first = Carpetas primero · { $order }
 inventory-new = Nuevo
 inventory-new-menu = Nuevo objeto o carpeta
@@ -1414,13 +1491,103 @@ inventory-column-both-rights = Tú → siguiente propietario
 inventory-columns = Columnas
 inventory-column-permissions = Permisos
 inventory-columns-reset = Restablecer diseño del inventario
-inventory-resize-columns = Arrastra para cambiar el tamaño de las columnas. Haz doble clic para restablecer su ancho.
+inventory-column-creator = Creador
+inventory-column-count = Ítems
+inventory-columns-fit = Ajustar todas las columnas al contenido
+inventory-columns-reset-widths = Restablecer anchos de columna
+inventory-back = Atrás
+inventory-forward = Adelante
+inventory-up = Subir un nivel
+keybinds-inventory-root = Ir al principio
+keybinds-inventory-search = Buscar en el inventario
+keybinds-inventory-filter = Filtrar la carpeta
+keybinds-inventory-preview = Mostrar panel de vista previa
+keybinds-inventory-view-large = Imágenes grandes
+keybinds-inventory-view-medium = Imágenes medianas
+keybinds-inventory-view-small = Imágenes pequeñas
+keybinds-inventory-view-compact = Vista compacta
+keybinds-inventory-view-details = Vista de detalles
+keybinds-inventory-view-tiles = Vista en mosaico
+keybinds-inventory-toggle = Seleccionar o deseleccionar la fila enfocada
+keybinds-inventory-menu = Abrir el menú de la selección
+keybinds-inventory-purge = Purgar de la Papelera
+keybinds-inventory-refused = { $keys } sigue siendo la tecla propia de la lista de inventario: elige otra.
+inventory-path-edit = Escribir una ruta
+inventory-path-subfolders = Subcarpetas
+inventory-copy-path = Copiar ruta
+inventory-show-in-folder = Mostrar en carpeta
+inventory-pin = Fijar en Acceso rápido
+inventory-unpin = Desfijar de Acceso rápido
+inventory-quick-access = Acceso rápido
+inventory-quick-access-drop = Suelta una carpeta aquí para fijarla
+inventory-invert-selection = Invertir selección
+inventory-undo = Deshacer
+inventory-redo = Rehacer
+inventory-undo-step = Deshacer { $what }
+inventory-redo-step = Rehacer { $what }
+inventory-history-move = { $count ->
+    [one] mover 1 ítem
+   *[other] mover { $count } ítems
+    }
+inventory-history-delete = { $count ->
+    [one] eliminar 1 ítem
+   *[other] eliminar { $count } ítems
+    }
+inventory-history-rename = renombrar
+inventory-history-new-folder = nueva carpeta
+inventory-history-copy = { $count ->
+    [one] copiar 1 ítem
+   *[other] copiar { $count } ítems
+    }
+inventory-history-link = { $count ->
+    [one] enlace a 1 ítem
+   *[other] enlaces a { $count } ítems
+    }
+inventory-undo-nothing = No queda nada por deshacer: esos ítems se movieron o ya no están.
+inventory-redo-nothing = No queda nada por rehacer: esos ítems se movieron o ya no están.
+inventory-undo-empty = Nada que deshacer.
+inventory-redo-empty = Nada que rehacer.
+inventory-undo-dropped = Los ítems del último paso se movieron o ya no están: se descartó. Deshaz de nuevo para el paso anterior.
+inventory-redo-dropped = Los ítems del siguiente paso se movieron o ya no están: se descartó. Rehaz de nuevo para el paso siguiente.
+inventory-undo-folder-not-empty = Esa nueva carpeta contiene ítems colocados después: sácalos primero o elimina la carpeta tú mismo.
+inventory-undo-kept-out = Esos ítems están ahora en el atuendo actual o en los listados del Marketplace: cámbialos allí.
+inventory-restore-to = Restaurar en «{ $folder }»
+inventory-restore-to-origins = Restaurar en sus carpetas
+inventory-purge-no-undo = Deshacer no puede recuperarlos.
+inventory-new-tab = Nueva pestaña
+inventory-close-tab = Cerrar pestaña
+inventory-next-tab = Pestaña siguiente
+inventory-previous-tab = Pestaña anterior
+inventory-open-in-new-tab = Abrir en nueva pestaña
+inventory-tabs-limit = Como máximo { $count } pestañas.
+inventory-copy-to-other-pane = Copiar al otro panel
+inventory-move-to-other-pane = Mover al otro panel
+inventory-resize-columns = Arrastra para cambiar el tamaño de las columnas. Haz doble clic para ajustar la columna de la izquierda a su contenido.
+inventory-resize-columns-first = Arrastra para cambiar el tamaño de las columnas. Haz doble clic para devolver a la primera columna su ancho habitual.
+inventory-sort-by-column = Haz clic para ordenar por esta columna y otra vez para invertir el orden. Arrastra para mover la columna.
+inventory-filter-hint = Filtrar esta carpeta…
+inventory-filter-close = Cerrar el filtro (Esc)
+inventory-filter-nothing = Nada aquí coincide con el filtro
 inventory-resize-sidebar = Arrastra para cambiar el tamaño de la barra lateral de carpetas. Haz doble clic para restablecer su ancho.
 inventory-resize-gallery = Arrastre para repartir el espacio entre las miniaturas y la lista. Haga doble clic para restablecerlo.
 inventory-view-menu = Vista
 inventory-view-list = Lista
 inventory-view-gallery = Galería
 inventory-view-combination = Vista combinada
+inventory-view-compact = Vista compacta
+inventory-view-tiles = Vista en mosaico
+inventory-view-per-folder = Recordar la vista de cada carpeta
+inventory-group-by = Agrupar por
+inventory-group-none = Ninguno
+inventory-group-folders = Carpetas
+inventory-group-unknown-creator = Creador aún desconocido
+inventory-group-today = Hoy
+inventory-group-yesterday = Ayer
+inventory-group-this-week = En los últimos 7 días
+inventory-group-this-month = En los últimos 30 días
+inventory-group-this-year = Antes este año
+inventory-group-earlier = Hace mucho tiempo
+inventory-group-no-date = Sin fecha
 inventory-tile-size = Tamaño de miniatura
 inventory-tile-small = Pequeño
 inventory-tile-medium = Mediano
@@ -1429,6 +1596,9 @@ inventory-folder-empty = La carpeta está vacía.
 inventory-column-modified = Modificado
 inventory-pill-link = Enlace
 inventory-pill-protected = Bloqueado
+inventory-search-no-copy = sin copia
+inventory-search-no-modify = sin modificar
+inventory-search-no-transfer = sin transferir
 inventory-take-off = Quitar
 inventory-more-actions = Más acciones
 inventory-profile = Perfil
@@ -1547,10 +1717,7 @@ inventory-move-confirm = Mover
 inventory-move-connection-unavailable = No se puede mover: la conexión con la región no está disponible.
 inventory-move-invalid-target = No se pudo encontrar el objeto o la carpeta de destino. Vuelve a cargar el inventario.
 ao-title = AO · Animaciones de avatar
-ao-help = Elige un estado a la izquierda. Haz clic en una animación para elegirla o arrastra para cambiar su orden. “Combinar…” crea un grupo simultáneo o una pista con su propio ciclo. Los conjuntos y opciones se guardan en #Aurora/Aurora AO.
 ao-enabled = Activar AO
-ao-pause = Pausa
-ao-stands = Poses de pie y giros
 ao-set = Conjunto
 ao-reload = Recargar conjuntos desde el inventario
 ao-new = Nuevo conjunto
@@ -1568,27 +1735,21 @@ ao-migrate-name-exists = Aurora ya tiene un conjunto con este nombre. Elige otro
 ao-duplicate = Duplicar
 ao-loading = Cargando carpetas de animaciones…
 ao-saving = Actualizando inventario…
-ao-saved = Conjunto guardado.
+ao-saved = Conjunto guardado
 ao-empty = Crea un conjunto o importa una nota para comenzar.
 ao-sits = Sobrescribir sentadas
 ao-smart = Sentadas inteligentes
 ao-mouselook = Desactivar poses de pie en vista subjetiva
-ao-default = Conjunto predeterminado
 ao-current = Estado actual: { $state }
 ao-previous = Animación anterior
 ao-next = Siguiente animación
-ao-add = Añadir animación
 ao-play-tip = Haz doble clic para elegir esta animación
 ao-up = Subir
 ao-down = Bajar
-ao-track = Pista
-ao-group = Grupo
-ao-drop = Añade o suelta una animación aquí.
 ao-container-name = Nombre de grupo o pista
 ao-target = Añadir a: { $name }
 ao-state-root = Estado principal
 ao-cycle = Ciclo
-ao-random = Aleatorio
 ao-set-name = Nombre del conjunto de AO
 ao-remove-confirm = ¿Eliminar esta entrada de AO? Se conservan las animaciones originales. Las carpetas eliminadas van a la Papelera.
 ao-choose = Elegir del inventario
@@ -1638,7 +1799,6 @@ ao-water-shore-exit = Saltar sobre un obstáculo
 ao-swim-slots = Animaciones de natación para este conjunto
 ao-swim-required = Faltan animaciones de natación requeridas.
 ao-swim-required-missing = Requerido para activar la natación: falta animación.
-ao-swim-required-present = Requerido para activar la natación: animación asignada.
 ao-swim-choose = Elige una animación…
 ao-swim-ready = Las animaciones de natación requeridas están asignadas.
 ao-swimming-forward = Nadar en la superficie
@@ -1649,13 +1809,12 @@ ao-water-dive-entry = Zambullida · entrada al agua
 ao-water-cannonball = Bomba
 ao-swim-optional = Opcional. Tus animaciones de natación actuales siguen funcionando sin esta casilla.
 movement-water-jumps = Saltos de zambullida y bombas
-movement-water-jumps-help = Tras saltar, pulsa antes de 0,45 s para zambullirte. Una pulsación posterior, otra pulsación durante la zambullida o pulsar mientras vuelas sobre el agua inicia una bomba.
 ao-swimming-up = Nadar hacia arriba
 ao-swimming-down = Nadar hacia abajo
 ao-always = Siempre
 rez-under-land-group = Crear bajo el grupo del terreno
 ui-sound-object-rezzed = Objeto creado desde el inventario
-rez-marketplace = Mueve este objeto fuera de los listados de Marketplace antes de soltarlo.
+rez-marketplace-listed-stock = Listados del Marketplace guarda existencias en venta. Usa un ítem de tu inventario normal para rezzearlo o añadirlo al contenido de un objeto.
 rez-incomplete = El objeto o avatar aún no se ha cargado.
 rez-object-only = Solo se pueden soltar en el mundo objetos del inventario.
 rez-worn = Quítate este objeto antes de soltarlo en el mundo.
@@ -1704,7 +1863,7 @@ notecard-markdown-demo =
 
     > Embedded items remain part of the notecard.
 
-    { "[" }SunSet Viewer](https://github.com/SunSet-Viewer/SunSet-Viewer)
+    { "[" }Aurora Viewer](https://aurora-viewer.org)
 
     ```text
     A plain code block
@@ -2008,6 +2167,9 @@ language-item-count = { $count ->
     [one] { $count } elemento
    *[other] { $count } elementos
     }
+
+# Viewer interface and notifications
+
 ui-inventory-failed = { "  (fallido)" }
 cmdline-dice-exploded = { "  ^-- Explotó" }
 cmdline-dice-penetrated = { "  ^-- Penetró" }
@@ -2312,6 +2474,100 @@ ui-options-fsr-performance = Rendimiento (50%)
 ui-options-fsr-ultra-performance = Rendimiento ultra (33%)
 ui-options-fsr-sharpness = Nitidez FSR
 ui-options-fsr-sharpness-help = Aumenta la nitidez de la imagen que dibuja FSR. 0 la desactiva.
+ui-options-dlss-note = NVIDIA DLSS dibuja el mundo más pequeño y luego lo reconstruye nítido al tamaño de la ventana, para lograr mayor tasa de fotogramas. Solo tarjetas gráficas NVIDIA, con los archivos DLSS instalados.
+ui-options-dlss-quality = Modo DLSS
+ui-options-dlss-quality-help = Cuánto más pequeño que la ventana se dibuja el mundo. DLAA conserva el tamaño de la ventana y solo suaviza los bordes.
+ui-options-dlss-dlaa = DLAA (100%)
+ui-options-dlss-fallback = DLSS no puede iniciarse, así que FSR dibuja en su lugar: { $why }
+ui-options-dlss-no-device = Los archivos DLSS están instalados, pero esta tarjeta gráfica o su controlador no abrió DLSS. El registro indica por qué.
+ui-options-dlss-failed = La biblioteca de NVIDIA rechazó DLSS en esta tarjeta gráfica mientras el visor estaba en ejecución. El registro indica por qué.
+ui-options-dlss-off = DLSS está desactivado en esta ejecución (AURORA_DLSS=0).
+ui-options-dlss-model = Modelo DLSS
+ui-options-dlss-model-help = La red neuronal con la que dibuja DLSS. Automático deja que NVIDIA elija para cada modo, y una actualización del controlador puede cambiarlo. K es el más ligero. L y M ofrecen una imagen más nítida y estable a mayor coste, mejor en tarjetas RTX 40 o posteriores.
+ui-options-dlss-model-auto = Automático (elección de NVIDIA)
+ui-options-dlss-model-k = K (más ligero)
+ui-options-dlss-model-l = L (más nítido)
+ui-options-dlss-model-m = M (nítido, más ligero que L)
+ui-options-dlss = NVIDIA DLSS
+ui-options-dlss-vr = Los archivos DLSS están instalados, pero el dispositivo del visor RV se abrió sin lo que DLSS necesita, así que FSR dibuja mientras se usa el visor RV. El registro indica por qué.
+ui-options-dlss-busy = La tarjeta gráfica se reinició mientras la biblioteca de NVIDIA seguía ocupada en ella, así que DLSS queda desactivado hasta reiniciar el visor. El registro indica por qué.
+ui-options-dlss-retry = Reintentar DLSS
+ui-options-dlss-retry-help = Pide a la biblioteca de NVIDIA que inicie DLSS de nuevo, por ejemplo tras actualizar el controlador o liberar memoria de vídeo. FSR sigue dibujando si vuelve a rechazarlo.
+ui-options-dlss-retry-button = Reintentar
+ui-options-dlss-rr = Ray Reconstruction
+ui-options-dlss-rr-help = Con el trazado de rayos activado, DLSS también limpia las sombras, luces, luz indirecta y reflejos trazados, además del filtrado propio de SunSet: luz más estable y mayor detalle, a un mayor coste. Con trazado de rayos o sombras desactivados, DLSS dibuja como siempre. Experimental, desactivado por defecto.
+ui-options-dlss-rr-unavailable = Esta tarjeta gráfica o su controlador no tiene DLSS Ray Reconstruction.
+ui-options-dlss-rr-refused = La biblioteca de NVIDIA rechazó Ray Reconstruction mientras se ejecutaba el visor: DLSS dibuja sin él.
+ui-options-dlss-rr-idle = Sin dibujar ahora: Ray Reconstruction limpia lo trazado por rayos, por lo que actúa mientras el trazado de rayos y las sombras están activos. DLSS dibuja con normalidad entretanto.
+ui-options-dlss-rr-snapshot-refused = Se rechazó Ray Reconstruction para una foto o una película: las fotos y películas usan DLSS sin él hasta que reintentes; la vista normal lo mantiene.
+ui-options-dlss-rr-model = Modelo de Ray Reconstruction
+ui-options-dlss-rr-model-help = La red neuronal con la que Ray Reconstruction elimina ruido y escala. Automático deja elegir a NVIDIA, y una actualización del controlador puede cambiarlo. F es Ray Reconstruction 2, la elección actual de NVIDIA. D y E son los primeros modelos transformer.
+ui-options-dlss-rr-model-d = D (primer transformer)
+ui-options-dlss-rr-model-e = E (transformer)
+ui-options-dlss-rr-model-f = F (Ray Reconstruction 2)
+ui-options-dlss-fg = Generación de fotogramas
+ui-options-dlss-fg-help = DLSS crea un fotograma entre cada dos que dibuja el visor y lo muestra, para lograr un movimiento más fluido con el mismo coste de dibujado. La pantalla marca el ritmo de los fotogramas: el visor dibuja a la mitad de su frecuencia de actualización y muestra en cada refresco, con sincronización vertical activada y el límite de FPS apartado mientras funciona. Añade un poco de latencia de entrada. Experimental, desactivado por defecto.
+ui-options-dlss-fg-help-windows = DLSS crea un fotograma entre cada dos que dibuja el visor y lo muestra, para un movimiento más fluido con el mismo coste de dibujado. La biblioteca de NVIDIA presenta los fotogramas por sí misma, con Reflex para mantener baja la latencia; la sincronización vertical no se aplica mientras funciona. Activarlo surte efecto tras reiniciar; desactivarlo lo detiene al instante y la biblioteca de NVIDIA suelta la ventana en el próximo reinicio. Requiere Windows 10 (20H1) o posterior con programación de GPU acelerada por hardware activada. Experimental, desactivado por defecto.
+ui-options-dlss-fg-restart = Reinicia el visor para que este cambio surta efecto.
+ui-options-dlss-fg-unavailable = La generación de fotogramas DLSS no está disponible aquí: requiere una tarjeta gráfica NVIDIA compatible y una biblioteca DLSS con generación de fotogramas.
+ui-options-dlss-fg-unavailable-gpu-scheduling = La generación de fotogramas DLSS requiere la programación de GPU acelerada por hardware de Windows, que está desactivada: actívala en Configuración › Sistema › Pantalla › Gráficos y reinicia el PC.
+ui-options-dlss-fg-unavailable-windows = La generación de fotogramas DLSS requiere Windows 10 (20H1) o posterior.
+ui-options-dlss-fg-unavailable-driver = La generación de fotogramas DLSS requiere un controlador NVIDIA más reciente.
+ui-options-dlss-fg-unavailable-files = La generación de fotogramas DLSS no está disponible aquí: la carpeta DLSS no contiene la biblioteca de generación de fotogramas o no se pudo cargar. Vuelve a ejecutar la instalación de DLSS.
+ui-options-dlss-fg-unavailable-other = La generación de fotogramas DLSS no está disponible aquí: la biblioteca de NVIDIA respondió { $reason }.
+ui-options-dlss-fg-status-not-running = Sin ejecutarse por ahora: la generación de fotogramas funciona mientras la ventana está en primer plano y DLSS dibuja el mundo.
+ui-options-dlss-fg-status-presenter = En ejecución: generación de fotogramas DLSS, mostrada por el presentador de sl-ngx en su propia swapchain.
+ui-options-dlss-fg-status-streamline = En ejecución: generación de fotogramas DLSS, mostrada por Streamline de NVIDIA.
+ui-options-dlss-fg-status-streamline-off = Sin ejecutarse: Streamline desactivó la generación de fotogramas con este tamaño de ventana ({ $status }). Regresa con otro tamaño.
+ui-options-dlss-fg-status-fallback = Ejecutando en modo alternativo: el visor presenta ambos fotogramas por sí mismo, así que dibuja a la mitad del refresco de pantalla y Reflex queda desactivado. Motivo: { $why }
+ui-options-dlss-fg-why-old-sl-ngx = el sl-ngx instalado es más antiguo que su presentador.
+ui-options-dlss-fg-why-no-queue = la tarjeta gráfica no dio una segunda cola para el presentador.
+ui-options-dlss-fg-why-second-camera = la segunda cámara retiene la ventana. El presentador inicia al cerrarla.
+ui-options-dlss-fg-why-stalled = el presentador dejó de aceptar fotogramas. Desactiva y vuelve a activar la generación de fotogramas para reintentarlo.
+ui-options-dlss-fg-why-failed = el presentador no pudo ejecutarse ({ $detail }).
+ui-options-dlss-fg-why-none = esta compilación no tiene presentador.
+ui-options-dlss-fg-status-reflex-off = Reflex: desactivado, ya que el controlador gráfico carece de VK_NV_low_latency2; la latencia de entrada es algo mayor.
+ui-options-dlss-fg-status-held-small = Sin ejecutarse: la ventana mide menos de { $min } píxeles por lado, el mínimo que requiere la generación de fotogramas. Regresa a mayor tamaño.
+ui-options-dlss-fg-status-held-memory = Sin ejecutarse: la memoria de vídeo no tuvo espacio para las copias de profundidad y movimiento de la generación de fotogramas.
+ui-options-dlss-fg-status-held-no-copy = Sin ejecutarse: la profundidad o el movimiento que lee DLSS no pueden copiarse para la generación de fotogramas.
+ui-options-dlss-fg-status-present-mode = Ejecutando en modo alternativo: AURORA_PRESENT_MODE fuerza un modo de presentación distinto al Fifo del presentador, así que el visor presenta ambos fotogramas en ese modo y Reflex queda desactivado.
+ui-options-dlss-fg-status-reflex-failed = Reflex: desactivado, ya que falló una de sus llamadas (el registro indica cuál); la latencia de entrada es algo mayor.
+ui-options-dlss-reflex = Reflex
+ui-options-dlss-reflex-help = NVIDIA Reflex reduce el tiempo entre tu acción y la pantalla evitando que la tarjeta gráfica acumule fotogramas en cola. Activado + Boost también mantiene altas las frecuencias de la tarjeta cuando el procesador la limita, usando más energía. La generación de fotogramas mantiene Reflex al menos en Activado, como exige NVIDIA. En Windows, activarlo desde Desactivado surte efecto tras reiniciar, salvo que la generación de fotogramas estuviera activa al iniciar. En Linux, el presentador de sl-ngx lo ejecuta en una swapchain propia, que presenta con sincronización vertical sea cual sea su ajuste, con una copia de cada fotograma. Experimental, desactivado por defecto.
+ui-options-dlss-reflex-off = Desactivado
+ui-options-dlss-reflex-on = Activado
+ui-options-dlss-reflex-boost = Activado + Boost
+ui-options-dlss-reflex-kept-on = La generación de fotogramas está activa, así que Reflex permanece activado: lo exige NVIDIA.
+ui-options-dlss-reflex-present-mode = Reflex desactivado: AURORA_PRESENT_MODE fuerza otro modo de presentación distinto al Fifo del presentador de sl-ngx, que ejecuta Reflex en Linux.
+ui-options-dlss-reflex-refused = Reflex está desactivado porque el presentador de sl-ngx que lo ejecuta en Linux no puede funcionar. Motivo: { $why }
+ui-options-dlss-reflex-unavailable = Reflex no está disponible aquí: requiere una tarjeta gráfica y controlador NVIDIA compatibles, y los archivos sl.reflex.dll, sl.pcl.dll y NvLowLatencyVk.dll en la carpeta DLSS (el script de instalación de DLSS los añade: vuelve a ejecutarlo).
+ui-options-dlss-reflex-unavailable-linux = Reflex no está disponible aquí: en Linux se ejecuta en el presentador de sl-ngx, que necesita un sl-ngx compilado con él, una segunda cola en la tarjeta gráfica y un controlador gráfico con VK_NV_low_latency2.
+ui-options-dlss-update-running = Compilando sl-ngx para esta versión del visor en segundo plano. Se usará desde el próximo inicio.
+ui-options-dlss-update-done = sl-ngx se actualizó para esta versión del visor. Reinicia el visor para usarlo.
+ui-options-dlss-update-licence = sl-ngx no se actualizó: la licencia DLSS de NVIDIA cambió desde que se instaló. Ejecuta { $script } para leerla y actualizar.
+ui-options-dlss-update-failed = No se pudo actualizar sl-ngx para esta versión del visor ({ $why }). Ejecuta { $script } --update.
+ui-options-dlss-not-installed = Los archivos DLSS de NVIDIA aún no están instalados. Instalar NVIDIA DLSS abajo los descarga desde NVIDIA una vez que aceptes su licencia, y DLSS arranca tras reiniciar. Se guardan en { $folder }.
+ui-options-dlss-install = Instalar NVIDIA DLSS
+ui-options-dlss-install-help = Descarga DLSS desde NVIDIA y lo configura tras aceptar la licencia de NVIDIA.
+ui-options-dlss-install-button = Instalar…
+ui-options-dlss-install-fetching = Obteniendo la licencia de NVIDIA…
+ui-options-dlss-install-intro-windows = DLSS está hecho por NVIDIA y no forma parte de SunSet. El visor lo descarga desde NVIDIA (unos 58 MB) y lo configura. Lee y acepta primero la licencia de NVIDIA:
+ui-options-dlss-install-intro-linux = DLSS está hecho por NVIDIA y no forma parte de SunSet. El visor lo descarga desde NVIDIA (unos 118 MB) y compila su biblioteca con g++. Lee y acepta primero la licencia de NVIDIA:
+ui-options-dlss-install-accept = Aceptar e instalar
+ui-options-dlss-install-starting = Iniciando…
+ui-options-dlss-install-downloading = Descargando DLSS…
+ui-options-dlss-install-building = Compilando biblioteca de DLSS…
+ui-options-dlss-install-installing = Instalando…
+ui-options-dlss-install-done = NVIDIA DLSS está instalado. Reinicia el visor para activarlo.
+ui-options-dlss-install-restart = Reiniciar ahora
+ui-options-dlss-install-later = Más tarde
+ui-options-dlss-install-failed = No se pudo instalar DLSS: { $why }
+ui-options-dlss-install-needs-gxx = Compilar la biblioteca de DLSS necesita g++, que no está instalado. Instálalo y vuelve a intentarlo (Debian, Ubuntu: sudo apt install g++; Fedora: sudo dnf install gcc-c++; Arch: sudo pacman -S gcc).
+dlss-update-title = NVIDIA DLSS actualizado
+dlss-update-failed-title = NVIDIA DLSS no actualizado
+dlss-update-logout = Reiniciar cierra primero tu sesión en el mundo.
+dlss-update-restart = Reiniciar ahora
+dlss-update-later = Más tarde
 ui-options-specular-aa = Antialiasing especular
 ui-options-specular-aa-help = Acalma el parpadeo de pequeños brillos intensos (relieves finos, metal, cabello brillante) cuando la cámara se mueve, ampliando el brillo donde la superficie gira más rápido de lo que un píxel puede mostrar. Coste casi nulo
 ui-options-transparency = Transparencia
@@ -2326,6 +2582,14 @@ ui-options-blend-order-full = Completo
 ui-options-blend-order-stochastic = estocástico
 ui-options-colored-sky-ambient = Luz ambiental de cielo coloreado
 ui-options-colored-sky-ambient-help = Ilumina con el color ambiental del cielo a plena intensidad, como hacían los primeros visores PBR, en lugar de un ambiente suavizado que los cielos lineales y HDR vuelven gris: los cielos cálidos o teñidos vuelven a dar color a los interiores. Los cielos clásicos mantienen su color de cualquier forma y solo se vuelven un poco más brillantes. Difiere del Legacy Viewer
+ui-options-sun-rays = Rayos de sol y luna
+ui-options-sun-rays-help = Traza rayos de luz del sol, y de la luna por la noche, por la imagen al mirar hacia él, recortados por lo que hay delante: árboles, edificios, nubes. Sin niebla visible. Difiere del Legacy Viewer
+ui-options-sun-rays-strength = Intensidad
+ui-options-sun-rays-strength-help = Qué tan brillantes son los rayos
+ui-options-planet-curvature = Curvatura del planeta
+ui-options-planet-curvature-help = Dibuja el mundo sobre un planeta redondo: el mar abierto cae hacia un horizonte real en lugar de extenderse hasta la altura de los ojos, con el cielo debajo. Solo cambia la vista: regiones, física y lo que ven los demás siguen planos. En la Tierra la caída dentro de la distancia de dibujo es de pocos centímetros; se nota en el mar lejano. Difiere del Visor Heredado
+ui-options-planet-radius = Radio del planeta
+ui-options-planet-radius-help = El radio del planeta dibujado, en kilómetros. El de la Tierra es 6.371 km: a 10 m de altura, el mar termina a unos 11 km. Un planeta más pequeño acerca el horizonte
 ui-profile-preview-with-links = Vista previa con enlaces
 build-land-flatten = Nivelar
 common-appearance = Apariencia
@@ -2564,11 +2828,11 @@ app-aurora-viewer-unable-to-initialize-metal = { "SunSet Viewer: no se pudo inic
 app-graphics-start-memory-full =
     A la tarjeta gráfica no le queda memoria de vídeo para SunSet Viewer: otro programa la ocupa.
 
-    Qué puede probar:
-    • cierre los programas que usan la tarjeta gráfica (otro visor, un juego, un editor de vídeo o 3D) y vuelva a iniciar SunSet Viewer;
-    • en un portátil con dos tarjetas gráficas, compruebe en cuál se ejecuta SunSet Viewer.
+    What to try:
+    • close the programs that use the graphics card (another viewer, a game, a video or 3D editor), then start Aurora Viewer again;
+    • on a laptop with two graphics cards, check which one Aurora Viewer runs on.
 
-    Registro de este inicio: { $log }
+    The log of this start: { $log }
 app-graphics-start-failed-title = SunSet Viewer no puede iniciarse
 app-graphics-start-failed =
     SunSet Viewer no pudo abrir una tarjeta gráfica para dibujar su ventana.
@@ -2609,7 +2873,7 @@ app-gpu-lost =
     • close the other programs that use the graphics card a lot;
     • at the next start, choose the safe graphics that Aurora will offer.
 cmdline-mod-aurora-does-not-have-an-animation-overrider-ao-yet = Aurora aún no dispone de un animation overrider (AO).
-cmdline-mod-use-hover-height-in-appearance = Ajusta la altura de flotación de tu avatar en Apariencia → Altura de flotación.
+cmdline-mod-zoffset-usage = Ajusta la altura de flotación del avatar (uso: /zoffset valor o +delta).
 ui-context-aurora-recommends-against-opening-this-link-if-it-asks = Aurora recomienda no abrir este enlace. Si te pide iniciar sesión o pagar, es muy probable que sea una estafa: nunca introduzcas tu contraseña ni tus datos de pago.
 demo-auto-blend = Auto: mezcla
 demo-auto-mask = Auto: máscara
@@ -2732,6 +2996,7 @@ ui-login-grid-link-text = Un enlace abierto desde fuera de Aurora solicita inici
 ui-login-grid-link-switch = Cambiar de grid
 ui-login-grid-link-add = Añadir en el administrador de grids…
 ui-login-grid-link-add-hint = Un grid que solo responde por http no se puede abrir desde un enlace: añádelo una vez en el administrador de grids y vuelve a abrir el enlace.
+
 grids-manage = Gestionar grids
 grids-remove-question = ¿Eliminar { $name } de la lista de grids?
 grids-list = Grids
@@ -2765,6 +3030,7 @@ grids-error-network = No se pudo obtener la información del grid. Puedes introd
 grids-error-size = La respuesta de información del grid es demasiado grande.
 grids-error-protected = Second Life y Aditi son grids integrados y no se pueden reemplazar.
 grids-error-cross-grid = Este destino está en otro grid. El viaje por Hypergrid requiere una sesión de OpenSim.
+
 common-others = Otros
 common-other-commands = Otros comandos
 ui-options-to-blocked-people = A personas bloqueadas:
@@ -3020,6 +3286,7 @@ ui-options-camera-vertical-field-of-view-60-by-default-as-with = Campo de visió
 ui-context-change-outfit = Cambiar atuendo
 ui-profile-change-image = Cambiar imagen
 ui-options-commands-change-draw-distance-n-or-n-relative = Cambiar distancia de visión (+n o -n: relativo)
+ui-options-commands-change-frame-rate-limit = Cambia el límite de fotogramas por segundo (+n o -n: relativo, 0: sin límite)
 ui-profile-change-picture = Cambiar foto
 build-ui-contents-change-content-permissions = Cambiar permisos del contenido
 ui-sound-every-message = Cada mensaje
@@ -3134,6 +3401,10 @@ inventory-demo-nested-folder = Nivel { $level }
 inventory-demo-destination = Destino de prueba
 keybinds-middle-click = Clic central
 ui-options-camera-click-my-avatar-keep-camera = Clic en mi avatar: mantener cámara
+ui-options-camera-frame-while-posing = Encuadrar el avatar al posar
+ui-options-camera-frame-while-posing-tip = Al abrir el posador se encuadra el avatar, y al hacer clic en una articulación la cámara se acerca a ella. Arrastrar una articulación nunca mueve la cámara.
+ui-options-camera-still-while-posing = Mantener la cámara quieta al posar
+ui-options-camera-still-while-posing-tip = Mientras posas, la cámara deja de seguir al avatar, su enfoque y sus partes del cuerpo, y caminar no la restablece. Órbita, zoom, desplazamiento y preajustes siguen funcionando.
 ui-login-second-life-client-rust-vulkan = Cliente de Second Life  ·  Rust  ·  Vulkan
 ui-login-second-life-client-rust-metal = Cliente de Second Life  ·  Rust  ·  Metal
 build-ui-general-click-to = Al hacer clic:
@@ -3167,6 +3438,7 @@ ui-chat-applink-classified-tip = Ver este anuncio clasificado
 ui-chat-applink-event-tip = Ver los detalles de este evento
 ui-chat-applink-chat-tip = Enviar este mensaje en el canal especificado
 ui-chat-applink-search-tip = Abrir búsqueda
+ui-chat-applink-preferences-tip = Abrir este ajuste en Preferencias
 ui-chat-applink-blocked-tip = Esta acción no está permitida desde este enlace
 ui-chat-applink-unsupported-tip = Este enlace no es compatible
 ui-chat-applink-unsupported-label = Enlace no compatible
@@ -3290,15 +3562,15 @@ ui-options-show-chat-channel-hint = La pastilla de canal (/0) en el campo del ch
 ui-options-show-recent-emojis = Mostrar emojis recientes
 ui-options-show-recent-emojis-hint = Tus últimos emojis usados como una fila sobre los campos de chat, mostrados una vez que hayas enviado uno. Haz clic en uno para añadirlo a tu mensaje.
 ui-options-show-recent-emojis-legacy = Mostrar emojis recientes (estilo Legacy)
-ui-options-show-recent-emojis-legacy-hint = Con el estilo de chat Legacy: tus últimos emojis usados como una fila debajo de los campos de chat. Desactivado por defecto, ya que el Legacy Viewer mantiene su fila cerrada.
-ui-options-favorite-emojis = Emojis favoritos
-ui-options-favorite-emojis-hint = Haz clic derecho en un emoji en el selector o en la fila de recientes para conservarlo: los favoritos aparecen primero en esa fila y tienen su propia pestaña en el selector.
+ui-options-show-recent-emojis-legacy-places-hint = Con el estilo de chat Legacy: tus últimos emojis usados en una fila bajo el campo de Conversaciones y sobre la barra de chat. Desactivado por defecto, pues el Legacy Viewer mantiene esa fila cerrada.
 ui-options-script-errors = Errores de script
 ui-options-script-errors-in-chat = Mostrar errores de script en el chat cercano
 ui-options-script-errors-in-chat-hint = Los errores de script de tus objetos se muestran en el chat cercano en rojo, con una señal de advertencia, y la ventana de depuración de scripts los conserva sin abrirse. Si se desactiva, la ventana se abre con cada uno. Solo tú los ves.
 ui-options-script-errors-to-channel = Decirlos también en un canal de chat
 ui-options-script-errors-to-channel-hint = Cada error de script también se dice en el canal inferior, como "Objeto: error", para un script que lo escuche. Unos pocos por segundo como máximo.
 ui-options-script-errors-channel-hint = Cualquier canal, incluidos los negativos. 0 es el chat público: todos cerca de ti los escuchan.
+ui-options-group-emotes = Agrupar emotes con los mensajes del remitente
+ui-options-group-emotes-hint = Un emote ("/me saluda") va bajo el mismo encabezado que los mensajes enviados justo antes o después por la misma persona, en lugar de abrir el suyo propio. Estilo SunSet.
 ui-options-compact-automated-chat = Compactar mensajes que no provienen de una persona
 ui-options-compact-automated-chat-hint = Lo que dicen los objetos y scripts, y los avisos del visor, ocupan una fila pequeña con un icono de su tipo; solo los mensajes de personas mantienen su tamaño completo. Ya no cuentan como no leídos ni te alertan (sonido de palabra clave, parpadeo, notificación del sistema): solo lo hacen los mensajes de personas.
 ui-options-compact-im-system-lines = Compactar también las líneas del sistema de las conversaciones
@@ -3342,6 +3614,8 @@ appearance-editor-camera = Cámara
 ui-options-appearance-camera-hint = Encuadra automáticamente la parte del cuerpo editada al modificar tu forma o una capa. Desactivado, mantiene tu encuadre; orbitar, zoom y panoramizar siguen funcionando.
 ui-options-customize-animation = Pose en A
 ui-options-customize-animation-hint = Editar tu forma o una capa pone de pie a tu avatar y reproduce la animación de pose en A. Desactivado, tu avatar conserva su pose y animaciones.
+ui-options-bento-idle = Corregir animación inactiva Bento
+ui-options-bento-idle-hint = Reproduce una animación Bento de prioridad 0 debajo de todas las demás, para que manos, boca, alas y cola vuelvan a una pose natural en lugar de quedar trabadas tras una animación; los demás también la ven
 ui-options-typing-in-name-tags = Mostrar escritura en etiquetas de nombre
 ui-options-typing-in-name-tags-hint = La etiqueta de nombre de un residente que escribe en el chat cercano lo indica.
 ui-options-typing-chevron = Chevrón antes de "está escribiendo"
@@ -3416,6 +3690,10 @@ common-copy-slurl = Copiar SLurl
 inventory-landmark-location-unknown = No se pudo resolver la ubicación de este hito. Inténtalo de nuevo más tarde.
 ui-options-commands-copy-camera = Copiar cámara
 build-ui-general-copy-object-keys-shift-all-parts = Copiar claves del objeto (Shift: todas las partes)
+build-ui-copied-object-uuids = { $count ->
+    [one] UUID del objeto copiado
+   *[other] UUIDs de objetos copiados
+    }
 ui-options-commands-copy-camera-position-to-clipboard = Copiar posición de la cámara al portapapeles
 build-ui-tools-copy-selection = Copiar selección
 common-copy-slurl-2 = Copiar SLurl
@@ -3634,6 +3912,8 @@ uninstall-quit = Salir de Aurora
 common-distance = Distancia
 common-draw-distance = Distancia de visión
 app-chat-commands-draw-distance-set-to-m = { "Distancia de visión establecida en " }{ $value0 }{ " m." }
+app-chat-commands-frame-rate-limit-set = Límite de fotogramas por segundo fijado en { $limit } FPS.
+app-chat-commands-frame-rate-limit-off = Límite de fotogramas por segundo desactivado.
 app-stream-title-now-playing = Reproduciendo ahora: { $title }
 app-stream-title-toast = ♫ Reproduciendo ahora ♫
 app-chat-commands-maximum-bandwidth-set-to-kbps = { "Ancho de banda máximo establecido en " }{ $value0 }{ " kb/s." }
@@ -3649,6 +3929,7 @@ ui-options-show-own-tag = Mostrar mi etiqueta de nombre
 ui-options-show-own-tag-help = Se oculta con las demás mientras los dos interruptores de abajo están desactivados, como con las etiquetas de nombre de avatar en «Desactivado» en el Legacy Viewer.
 ui-options-show-friend-tags = Mostrar etiquetas de nombre de amigos
 ui-options-show-other-tags = Mostrar etiquetas de nombre de otros residentes
+# Quick preferences: the name tags row (AvatarNameTagMode)
 quickprefs-name-tags-off = No mostrar
 quickprefs-name-tags-on = Mostrar
 quickprefs-name-tags-brief = Brevemente
@@ -3789,6 +4070,11 @@ ui-land-environment-day-length-hours = Duración del día (horas)
 ui-options-chat-bubble-duration = Duración de las burbujas de chat
 ui-options-chat-console-max-lines = Líneas máximas de chat sobre la barra de chat
 ui-options-chat-console-max-lines-hint = Cuenta las líneas de texto ajustadas; los encabezados de tarjetas no cuentan. Mantiene los mensajes completos más recientes. 0 oculta esta visualización.
+ui-options-chat-lines-direction = Líneas de chat junto a la barra de chat
+ui-options-chat-lines-direction-hint = Las líneas de chat cercano sobre el mundo siguen a la barra de chat. Automático: encima de la barra, o debajo si allí hay más espacio.
+ui-options-chat-lines-direction-auto = Automático
+ui-options-chat-lines-direction-up = Encima de la barra de chat
+ui-options-chat-lines-direction-down = Debajo de la barra de chat
 ui-options-chat-bubbles = Chat en burbujas sobre los avatares
 ui-options-chat-bubbles-hint = Lo que dicen los residentes cercanos se muestra sobre su cabeza, bajo su nombre, durante 24 segundos
 ui-options-chat-bubbles-hide-console = No sobre la barra de chat
@@ -3979,6 +4265,7 @@ dev-toolbox-l1 = Bajo el cursor
 dev-toolbox-l2 = Objetos puestos del objetivo
 dev-toolbox-l3 = Problemas en vivo
 dev-toolbox-n3 = Cargando
+dev-toolbox-n4 = Carga del inventario
 dev-toolbox-r1 = Mostrar transparencias
 dev-toolbox-r2 = … objetos articulados también
 dev-toolbox-r3 = Pase y alfa por cara
@@ -4046,6 +4333,7 @@ dev-toolbox-what-l2 = Los adjuntos del objetivo, sus caras dibujadas y excluidas
 dev-toolbox-what-l3 = Las últimas 20 advertencias, mantenidas al día
 dev-toolbox-what-n2 = Sin el nombre de la región ni ninguna dirección
 dev-toolbox-what-n3 = Memoria de texturas, descargas, mallas y materiales
+dev-toolbox-what-n4 = Carpetas leídas, fallidas y restantes, lecturas en curso y reintentos; sin nombres
 dev-toolbox-hide-names = Ocultar nombres de residentes
 dev-toolbox-hide-names-hint = Avatar 1, Avatar 2… en el texto copiado. Recomendado para un reporte público.
 dev-toolbox-with-system = Adjuntar la configuración del sistema (J4)
@@ -4168,6 +4456,8 @@ ui-minimap-clear-all-markers = Borrar todos los marcadores
 ui-perf-effects = Efectos
 build-ui-texture-high = Alto
 ui-chat-emoji = Emoji
+ui-chat-recent-emojis-show = Mostrar emojis recientes
+ui-chat-recent-emojis-hide = Ocultar emojis recientes
 ui-chat-gif = GIF
 ui-chat-gif-search = Buscar en { $service }
 ui-chat-gif-favorites = Favoritos
@@ -4240,6 +4530,7 @@ ui-options-input-used-for-voice = Entrada usada para voz
 ui-environment-sky-environment = Entorno del cielo
 ui-environment-water-environment = Entorno del agua
 build-ui-features-convex-hull = Envolvente convexa
+build-ui-features-physics-none-root-hint = Solo los prims hijos de un enlace pueden usar la forma física Ninguna: el prim raíz, o un prim suelto, mantiene Prim o Envolvente convexa.
 common-environment = Entorno
 ui-environment-shared-environment = Entorno compartido
 ui-options-shared-environment-region-parcel-eep-day-cycle = Entorno compartido = ciclo diario EEP de la región / parcela
@@ -4606,6 +4897,10 @@ app-outfit-hd-unknown = Se desconoce el resultado de la subida de la imagen HD: 
 app-outfit-hd-refused = El servidor rechazó la imagen HD.
 ui-appearance-batch-title = Retratos de atuendos
 ui-appearance-batch-choose = Atuendos para fotografiar
+ui-appearance-batch-choose-folder = Conjuntos para fotografiar en { $folder }
+ui-appearance-batch-all = Todos los conjuntos
+ui-appearance-batch-chosen = { $chosen } de { $total }
+ui-appearance-batch-select-missing = Sin foto
 ui-appearance-batch-none = Ninguno de estos atuendos es tuyo para fotografiar.
 ui-appearance-batch-progress = Foto { $index } de { $count }…
 ui-appearance-batch-paused = En pausa — foto { $index } de { $count }
@@ -4744,6 +5039,11 @@ ui-options-dof-transition = Transición de enfoque
 ui-options-dof-transition-help = Tiempo necesario para enfocar un nuevo punto (0.5 s por defecto).
 ui-options-dof-quality = Calidad
 ui-options-dof-quality-help = Muestras del desenfoque: mayor es más suave y consume más recursos (0.7 por defecto).
+ui-options-motion-blur = Desenfoque de movimiento
+ui-options-motion-blur-enable = Desenfoque de movimiento
+ui-options-motion-blur-enable-help = Difumina lo que se mueve, y toda la vista al girar la cámara, como el obturador de una cámara; propio de SunSet, desactivado por defecto.
+ui-options-motion-blur-strength = Intensidad
+ui-options-motion-blur-strength-help = Cuánto tiempo permanece abierto el obturador, como fracción de un sesentavo de segundo, a cualquier tasa de fotogramas (50 % por defecto: obturador de 180°).
 demo-grab-move = Agarrar: mover
 demo-place-great-viking-hall-feasts-combat-and-fireside-tales = Gran salón vikingo: banquetes, combates e historias junto al fuego.
 ui-options-graphics = Gráficos
@@ -4876,8 +5176,8 @@ ui-land-general-script-info = Información de scripts
 world-profiles-joined-today = Registrado hoy
 keybinds-insert = Insert
 ui-context-inspect-2 = Inspeccionar
-ui-context-inspect-all-attachments = Inspeccionar todos los accesorios
-inspect-title = Examinar objetos
+ui-context-inspect-avatar = Inspeccionar avatar
+inspect-window = Inspeccionar
 inspect-col-name = Nombre del objeto
 inspect-col-description = Descripción
 inspect-col-owner = Propietario
@@ -4891,22 +5191,125 @@ inspect-col-created = Fecha de creación
 inspect-date = { $year }-{ $month }-{ $day } { $hour }:{ $minute }
 inspect-empty = Nada que examinar.
 inspect-group-owner = [{ $name }] (grupo)
-inspect-owner-profile = Ver el perfil del propietario…
 inspect-owner-profile-tip = Perfil del propietario del objeto resaltado
-inspect-creator-profile = Ver el perfil del creador…
 inspect-creator-profile-tip = Perfil del creador original del objeto resaltado
-inspect-options = Columnas mostradas
-inspect-totals = Estadísticas totales
-inspect-totals-objects = { $objects ->
-    [one] { $objects } objeto
-   *[other] { $objects } objetos
-    }, { $prims ->
-    [one] { $prims } prim
-   *[other] { $prims } prims
-    }
 inspect-totals-visible = Caras visibles
 inspect-totals-complexity = Complejidad
 inspect-totals-textures = Texturas
+inspect-tab-objects = Objetos
+inspect-objects-title = { $count ->
+    [one] { $count } objeto
+   *[other] { $count } objetos
+    }
+inspect-summary-items = { $count ->
+    [one] { $count } ítem
+   *[other] { $count } ítems
+    }
+inspect-open-profile = Abrir el perfil
+inspect-over-limit = Por encima de tu límite
+inspect-limit-tip = Tu límite de complejidad: { $limit }
+inspect-search = Buscar ítems o creadores
+inspect-outlined = { $name } está resaltado en el mundo
+inspect-area-head = Cabeza
+inspect-area-body = Cuerpo
+inspect-area-arms = Brazos y manos
+inspect-area-legs = Piernas y pies
+inspect-area-hud = HUD
+inspect-area-other = Otros
+inspect-area-world = Objetos
+inspect-own-eyes = Ojos del sistema
+inspect-own-body = Cuerpo del sistema
+inspect-own-description = Parte del propio avatar, no es un adjunto
+inspect-own-maker = Avatar de Second Life
+inspect-own-place = Avatar
+inspect-thousands = { $n }k
+inspect-megabytes = { $n } MB
+inspect-section-complexity = Complejidad { $value }
+inspect-no-match = Nada coincide con «{ $query }».
+inspect-spoken-worn = { $name }, puesto en { $point }, complejidad { $complexity }, hecho por { $creator }
+inspect-spoken-object = { $name }, propiedad de { $owner }, complejidad { $complexity }, hecho por { $creator }
+inspect-look-at-tip = Mover la cámara hacia él
+inspect-profile-tip = Abrir el perfil del creador
+inspect-made-by = Hecho por
+inspect-owned-by = Propiedad de
+inspect-worn-on = Puesto en
+inspect-prims-count = { $count ->
+    [one] { $count } prim
+   *[other] { $count } prims
+    }
+inspect-percent = { $percent }%
+inspect-tile-tmem = Memoria de textura
+inspect-tile-vram = VRAM
+inspect-tile-prims = Prims
+board-close = Cerrar { $title }
+board-grow = Ampliar { $title }
+board-remove = Quitar { $name }
+board-more = y { $count } más
+board-more-short = +{ $count }
+board-some-of = { $shown } de { $all }
+board-of-all = de { $all }
+stage-turn-left = Girar a la izquierda
+stage-turn-right = Girar a la derecha
+stage-higher = Mirar desde más arriba
+stage-lower = Mirar desde más abajo
+stage-nearer = Más cerca
+stage-further = Más lejos
+stage-reset = Volver al inicio
+stage-hint = Arrastra para girar, arrastra con el derecho para mover
+stage-light = Fondo claro
+stage-dark = Fondo oscuro
+stage-playing = AO
+stage-paused = En pausa
+stage-pause-tip = Pausar su animación
+stage-play-tip = Reproducir su animación
+stage-loading = Preparando vista 3D…
+stage-nothing = Nada que mostrar en 3D todavía.
+stage-refused = La vista 3D está desactivada mientras RLVa limite lo que puedes ver.
+inspect-your-limit = Tu límite: { $limit }
+inspect-without-it = { $value } sin él
+inspect-you = Tú
+inspect-person = Persona
+inspect-difference = Diferencia
+inspect-drawn-in-full = Dibujado por completo
+inspect-nobody = Aún no se conoce la complejidad de nadie.
+inspect-aside-count = { $count } apartados
+inspect-is-aside = apartado
+inspect-set-aside = Apartar
+inspect-set-aside-tip = Ver la complejidad sin este ítem. Solo en esta ventana: nada cambia en el mundo.
+inspect-put-back = Volver a contar
+inspect-put-back-tip = Contar este ítem de nuevo
+inspect-complexity-spoken = Complejidad { $value }, número { $rank } de { $count } personas aquí
+inspect-stage-outfit = El atuendo
+inspect-stage-objects = Los objetos
+inspect-stage-back = Volver a todo
+inspect-place-made-by = { $place } · hecho por { $name }
+inspect-owned-by-name = Propiedad de { $name }
+inspect-tile-items = Ítems
+inspect-tile-figures = Cifras
+inspect-col-item = Nombre
+inspect-point = Punto
+inspect-look-at = Mirar hacia
+inspect-selected-count = { $count } seleccionados
+inspect-worn-count = { $count } puestos
+inspect-creators-word = creadores
+inspect-areas-word = áreas del cuerpo
+inspect-owners-word = propietarios
+inspect-triangles-word = triángulos
+inspect-made-of = { $count } de { $all } ítems
+inspect-kilobytes = { $n } KB
+inspect-linkset-order = { $count }, en orden del enlace
+inspect-reset-columns = Restablecer columnas
+inspect-by-creators = { $count ->
+    [one] { $items } de un creador
+   *[other] { $items } de { $count } creadores
+}
+inspect-owner-button = Perfil del propietario
+inspect-group-button = Perfil del grupo
+inspect-creator-button = Perfil del creador
+inspect-land-others = Otros { $n }
+inspect-land-these = Estos { $n }
+inspect-land-free = Libres { $n }
+inspect-land-unknown = El espacio de la parcela se muestra cuando todos los objetos están en la parcela en la que te encuentras.
 ui-login-installed = Instalado
 world-inventory-demo-instructions = Instrucciones
 build-ui-features-intensity = Intensidad
@@ -4979,7 +5382,6 @@ ui-sound-movelock-toggle = Movelock activado / desactivado
 world-mod-invitation-to-join-a-group = Invitación para unirse a un grupo
 world-notifications-group-fee = Cuota de membresía: L$ { $fee }
 ui-context-invite-to-group = Invitar al grupo
-ui-profile-invite-to-group-coming-soon = Invitar al grupo (próximamente)
 ui-contacts-invite = Invitar…
 ui-contacts-invite-help = Invitar residentes a este grupo
 ui-login-i-accept-the-terms-and-want-to-log-in = Acepto los términos y deseo iniciar sesión
@@ -4987,6 +5389,9 @@ ui-login-critical-message-read = He leído este mensaje y deseo iniciar sesión
 ui-login-next-server = Otro servidor de inicio de sesión
 ui-login-next-server-body = El servidor de inicio de sesión solicita continuar tu conexión en { $server }. Tu contraseña y datos de acceso se enviarán allí.
 ui-login-next-server-accept = Confío en este servidor y quiero iniciar sesión
+ui-login-unencrypted = Inicio de sesión sin cifrar
+ui-login-unencrypted-body = La dirección de inicio de sesión de { $server } empieza por http://, no https://: tu acceso no estaría cifrado. Cualquiera que pueda ver tu tráfico de red (Wi-Fi público, una red compartida, el camino hacia el grid) podría leer tu contraseña y usar tu cuenta. Aún no se ha enviado nada. Puedes pedir al grid una dirección de acceso https:// en su lugar. Esta elección se recuerda para este servidor.
+ui-login-unencrypted-accept = Iniciar sesión en este servidor sin cifrado
 demo-arriving-with-textures = Llegando con texturas ✨
 demo-flash-message = ¿Estás ahí? ({ $n })
 demo-snooze-message = Actualización de grupo número { $n } de la plaza
@@ -5074,7 +5479,6 @@ session-this-region-does-not-support-uploading-this-image = Esta región no admi
 build-land-region-does-not-allow-terraforming = { "La región " }{ $value0 }{ " no permite terraformar." }
 world-groups-the-session-was-closed = La sesión se cerró{ $value0 }
 world-inventory-actions-the-selection-contains-a-no-copy-item = La selección contiene un objeto sin permisos de copia.
-world-inventory-actions-the-selection-contains-a-non-transferable-item-or-a = La selección contiene un objeto no transferible o un enlace.
 world-inventory-actions-the-selection-contains-a-protected-or-worn-item = La selección contiene un objeto protegido o en uso.
 world-inventory-actions-the-selection-contains-a-protected-system-or-worn-item = La selección contiene un objeto protegido, del sistema o en uso.
 world-inventory-actions-the-selection-exceeds-marketplace-limits = La selección supera los límites de Marketplace.
@@ -5084,6 +5488,7 @@ outfits-the-outfit-was-sent-but-could-not-be-read = El atuendo fue enviado, pero
 world-appearance-the-current-outfit-cannot-be-deleted = El atuendo actual no se puede eliminar.
 world-appearance-the-outfit-exceeds-the-38-attachment-limit = El atuendo supera el límite de 38 adjuntos.
 world-appearance-the-outfit-exceeds-the-limit-of-60-layers-per = El atuendo supera el límite de 60 capas por tipo de ropa.
+world-appearance-clothing-layers-full = Todas las 60 capas de ropa están en uso. Quita una capa antes de ponerte este artículo.
 common-boreal-lagoon = Laguna Boreal
 demo-place-aurora-lagoon = Laguna Aurora
 demo-place-aurora-lagoon-boreal-lagoon = Laguna Aurora, Laguna Boreal
@@ -5104,6 +5509,8 @@ ui-bars-clock-click-hint = Haz clic en el reloj: SLT o la hora local.
 ui-bars-tip-date = Fecha (Pacífico)
 ui-bars-slt-date = { $weekday } { $day } { $month }
 ui-bars-tip-fps = Fotogramas por segundo
+ui-bars-tip-fps-fg = { $shown } mostrados, { $drawn } dibujados
+ui-bars-fps-fg = Generación de fotogramas: { $rates }
 ui-bars-tip-network = Pérdidas / ancho de banda
 ui-bars-tip-music = Música de la parcela
 ui-bars-tip-music-none = ninguna
@@ -5146,7 +5553,7 @@ ui-bars-immersive-hide-tags = Ocultar etiquetas de nombre
 toolbar-use-name-tag-preferences = Usar preferencias de etiquetas de nombre
 ui-bars-immersive-show-huds = Mostrar HUDs
 ui-bars-immersive-hide-huds = Ocultar HUDs
-ui-bars-customize-bars = Personalizar las barras…
+ui-bars-customize-bars = Personalizar interfaz
 session-inventory-upload-the-clothing-upload-timed-out-reload-inventory-before-trying = Se agotó el tiempo de subida de la ropa. Recarga el inventario antes de intentarlo de nuevo.
 session-inventory-upload-the-clothing-upload-was-interrupted = Se interrumpió la subida de la ropa.
 ui-place-details-could-not-find-the-region-s-location-it-may = No se pudo encontrar la ubicación de la región. Puede que no esté disponible temporalmente o que haya sido eliminada.
@@ -5188,9 +5595,9 @@ build-ui-general-next-owner = Siguiente propietario:
 build-ui-floaters-next-owner-can = El siguiente propietario puede:
 world-mod-could-not-save-the-profile = No se pudo guardar el perfil ({ $reason }).
 ui-land-general-owner-contributes-when-deeding-land = El propietario contribuye al ceder tierra
-world-status-the-resident-you-messaged-has-enabled-aurora-viewer-s = El residente al que enviaste un mensaje ha activado el modo de SunSet Viewer que rechaza todas las solicitudes de amistad. No desea que lo molesten con solicitudes de amistad, pero aún puedes enviarle un IM.
-world-status-the-resident-you-messaged-has-enabled-aurora-viewer-s-2 = El residente al que enviaste un mensaje ha activado el modo de SunSet Viewer que rechaza todas las ofertas y solicitudes de teletransporte. No desea que lo molesten con solicitudes de teletransporte, pero aún puedes enviarle un IM.
-world-status-the-resident-you-messaged-has-enabled-aurora-viewer-s-3 = El residente al que enviaste un mensaje ha activado el modo de respuesta automática de SunSet Viewer y no desea que lo molesten. Tu mensaje seguirá apareciendo en su ventana de IM para que lo lea más tarde.
+world-status-auto-reply-rejects-friendship = El residente al que enviaste el mensaje ha activado un modo que rechaza todas las solicitudes de amistad. No desea ser molestado con peticiones de amistad, pero aún puedes enviarle un MI.
+world-status-auto-reply-rejects-teleports = El residente al que enviaste el mensaje ha activado un modo que rechaza todas las ofertas y solicitudes de teleporte. No desea ser molestado con peticiones de teleporte, pero aún puedes enviarle un MI.
+world-status-auto-reply-mode = El residente al que enviaste el mensaje ha activado el modo de respuesta automática y no desea ser molestado. Tu mensaje seguirá apareciendo en su ventana de MI para leerlo más tarde.
 world-status-the-resident-you-messaged-is-away-your-message-will = El residente al que enviaste un mensaje está ausente. Tu mensaje aparecerá en su ventana de IM para que lo lea más tarde.
 world-status-the-resident-you-messaged-has-blocked-all-messages-from = El residente al que enviaste un mensaje ha bloqueado todos tus mensajes.
 inventory-operations-the-script-contains-compilation-errors-check-the-code-and = El script contiene errores de compilación. Comprueba el código e inténtalo de nuevo.
@@ -5266,6 +5673,11 @@ ui-options-loading-and-teleport-screens-show-your-last-view-blurred = Las pantal
 ui-inventory-dialogs-no-copy = no copiar
 ui-inventory-dialogs-no-transfer = no transferir
 ui-inventory-dialogs-left-out = omitido
+inventory-give-protected = Este ítem está en una carpeta protegida del inventario.
+inventory-give-take-off-first = Quítate este ítem antes de entregarlo.
+inventory-give-transfer-required = Este ítem no se puede entregar sin permiso de transferencia.
+inventory-give-trash = Restaura este ítem de la Papelera antes de entregarlo.
+inventory-give-use-original = Entrega el ítem o carpeta original en lugar de su enlace.
 ui-inventory-dialogs-no-copy-one-resident = Un ítem sin copia solo se puede dar a un residente a la vez.
 ui-inventory-dialogs-not-given = { $count ->
     [one] { $number } elemento no se puede entregar y se omitirá.
@@ -5276,6 +5688,12 @@ ui-inventory-dialogs-no-copy-will-leave = { $count ->
    *[other] { $number } elementos sin copia saldrán de tu inventario.
 }
 ui-inventory-dialogs-items-will-be-moved-to-trash = Los elementos se moverán a la papelera.
+ui-inventory-dialogs-detach-and-delete = Quitar y eliminar
+ui-inventory-dialogs-detach-and-delete-body = Algunos de estos artículos están puestos en tu avatar. Se quitarán y luego se moverán a la papelera.
+ui-inventory-delete-detach-cannot = Los artículos puestos ya no se pueden quitar ni eliminar.
+ui-inventory-delete-detach-refused = Este artículo no se puede quitar y eliminar.
+ui-inventory-delete-detach-busy = Hay otro cambio de inventario en curso. Inténtalo de nuevo cuando termine.
+ui-inventory-delete-detach-timeout = Los artículos puestos no se quitaron, así que no se eliminaron.
 ui-environment-sunrise = Amanecer
 ui-bars-sunrise = Amanecer
 build-ui-tools-link = Enlace
@@ -5551,6 +5969,7 @@ inventory-operations-change-sent-but-could-not-read-it-back-reload = Cambio envi
 build-ui-tools-linked-edit = Edición enlazada
 ui-appearance-unsaved-changes = Cambios no guardados
 common-edit = Editar
+common-modify = Modificar
 build-ui-tools-edit-ctrl-3 = Editar (Ctrl+3)
 ui-place-details-edit-this-landmark = Editar este hito
 ui-appearance-edit-this-outfit = Editar este atuendo
@@ -5558,7 +5977,6 @@ ui-appearance-show-current-outfit = Mostrar el atuendo actual en la lista
 ui-appearance-current-outfit-not-in-my-outfits = El atuendo actual no está guardado en Mis atuendos
 build-ui-tools-edit-parcel = Editar parcela
 ui-context-edit-shape = Editar forma
-ui-context-export-shape-xml = Exportar forma XML
 ui-context-edit-outfit = Editar atuendo
 ui-context-edit-pbr-material = Editar material PBR
 ui-context-edit-land = Editar terreno
@@ -5698,6 +6116,10 @@ common-name = Nombre
 common-name-2 = Nombre:
 ui-appearance-name-a-z = Nombre: A → Z
 ui-appearance-name-z-a = Nombre: Z → A
+ui-appearance-date-newest-first = Fecha: más recientes primero
+ui-appearance-date-oldest-first = Fecha: más antiguos primero
+ui-appearance-favorites-to-top = Favoritos arriba
+ui-appearance-images-to-top = Imágenes arriba
 ui-people-name = Nombre [{ $value0 }]
 ui-display-name-current-name = { "Nombre actual: " }{ $value0 }{ "  (" }{ $value1 })
 common-display-name = Nombre para mostrar
@@ -5820,6 +6242,33 @@ ui-options-screen-indirect-light = Luz indirecta (GTAO)
 ui-options-screen-indirect-intensity = Intensidad de luz indirecta
 ui-options-screen-indirect-intensity-help = Cantidad de luz que reflejan las superficies cercanas. Con 1 el rebote es físicamente realista. Los valores mayores resaltan más los colores.
 ui-options-screen-indirect-light-help = Añade a GTAO la luz que reflejan las superficies cercanas, por ejemplo el color de una pared iluminada sobre el suelo. La oclusión se conserva. Añade aproximadamente una décima de milisegundo de trabajo a la tarjeta gráfica.
+ui-options-ray-tracing = Trazado de rayos
+ui-options-ray-traced-shadows = Sombras solares con trazado de rayos
+ui-options-ray-traced-shadows-help = Las sombras del sol y de la luna trazadas rayo a rayo en lugar de leerse de los mapas de sombras: exactas donde se tocan las superficies y a cualquier distancia. Requiere sombras activadas y una tarjeta gráfica con trazado de rayos, y exige más GPU
+ui-options-ray-traced-lights = Sombras de luces locales
+ui-options-ray-traced-lights-help = Sombras de las luces puntuales cercanas (lámparas, velas), que de otro modo no proyectan sombras, y de los proyectores cuando Sombras de proyectores está activo, en lugar de sus mapas de sombras. Es la opción más costosa del trazado de rayos: mejor dejarla apagada en gráficos integrados
+ui-options-rt-quality = Calidad del trazado de rayos
+ui-options-rt-quality-help = Todos los efectos trazados siguen activos: niveles más bajos trazan menos muestras y calculan la luz indirecta en una cuadrícula más gruesa, para lograr más fotogramas por segundo en tarjetas más modestas. Alto es la imagen completa de Deluxe (RT). Elegir un nivel también ajusta cuántas luces proyectan sombras
+ui-options-rt-sun-softness = Suavidad de sombra solar
+ui-options-rt-sun-softness-help = Qué tan suaves son los bordes de las sombras solares trazadas: 1 es el sol real, 0 bordes nítidos, valores mayores para un sol más difuso
+ui-options-rt-lamp-softness = Suavidad de luces locales
+ui-options-rt-lamp-softness-help = Qué tan suaves son los bordes de las sombras de las lámparas: 1 sigue el tamaño de cada lámpara, 0 bordes nítidos
+ui-options-rt-shadow-lamps = Luces que proyectan sombras
+ui-options-rt-shadow-lamps-help = Cuántas de las luces más cercanas proyectan sombras trazadas; las demás siguen iluminando sin sombras. Menos luces cuestan menos en la GPU
+ui-options-ray-traced-indirect = Luz indirecta con trazado de rayos
+ui-options-ray-traced-indirect-help = Luz rebotada por las superficies cercanas, trazada más allá de lo que muestra la pantalla, en lugar de la luz indirecta de GTAO
+ui-options-gi-probes = Sondas de iluminación global
+ui-options-gi-probes-help = Sondas repartidas por la escena que conservan la luz de varios rebotes y del cielo visible: las habitaciones cerradas quedan oscuras y la luz rodea las esquinas. Alrededor de 0,8 ms en la GPU
+ui-options-ray-traced-reflections = Reflejos con trazado de rayos
+ui-options-ray-traced-reflections-help = Reflejos de lo que la pantalla no muestra, en lugar de los reflejos en espacio de pantalla, que deben estar activados
+ui-options-ray-tracing-unsupported = Esta tarjeta gráfica o su controlador no admite trazado de rayos
+ui-options-ray-tracing-vr = No disponible en una sesión iniciada para RV
+ui-options-tab-ray-tracing = Trazado de rayos
+ui-options-deluxe-rt-warning-title = ¿Activar Deluxe (RT)?
+ui-options-deluxe-rt-warning-text = Deluxe (RT) es Alto con sombras e iluminación indirecta trazadas por la tarjeta gráfica. Requiere una GPU con trazado de rayos por hardware (NVIDIA RTX, AMD Radeon RX 6000 o posterior, Intel Arc) y controlador actualizado, y consume mucho más que Alto: en una tarjeta de gama media los fotogramas pueden caer bastante en lugares concurridos. El trazado de rayos sigue en pruebas: si la imagen se ve mal o el visor va lento, vuelve a Alto. La pestaña Trazado de rayos guarda sus ajustes.
+ui-options-deluxe-rt-warning-turn-on = Activar
+ui-options-ray-tracing-needs-shadows = Requiere sombras activadas
+ui-options-ray-tracing-needs-ssr = Requiere reflejos en espacio de pantalla activados
 ui-perf-ambient-occlusion-reflections-water-mirrors-probes-screen-space-reflections = Oclusión ambiental, reflejos (agua, espejos, sondas), reflejos en el espacio en pantalla
 build-ui-texture-occlude-water = Ocluir agua
 build-ui-floaters-occlude-water = Ocluir agua
@@ -5931,6 +6380,7 @@ ui-chat-participants = Participantes ({ $n })
 ui-chat-search-or-start = Buscar o iniciar…
 ui-chat-contacts-sub = Amigos y grupos de contactos
 ui-chat-contacts-friends-sub = Amigos · { $online } conectados
+ui-chat-contacts-groups-sub = Grupos · { $count }
 ui-chat-in-earshot = { $n } al alcance del oído
 ui-chat-head-in-earshot = { $n ->
     [one] { $n } persona al alcance de voz
@@ -6059,6 +6509,21 @@ ui-pay-sent = { $amount } enviados a { $name }
 ui-pay-new-balance = Nuevo saldo: { $amount }
 ui-pay-owned-by = Propiedad de { $name }
 ui-pay-object-amounts = Elige una cantidad ofrecida por el objeto:
+ui-pay-terminal-ready = Sin contacto
+ui-pay-terminal-ready-help = Mantén pulsado el clic en tu tarjeta para pagar
+ui-pay-terminal-reading = Leyendo la tarjeta
+ui-pay-terminal-reading-help = Sigue manteniendo…
+ui-pay-terminal-playing-help = Cancelar retira la tarjeta
+ui-pay-terminal-sending = Enviando
+ui-pay-terminal-sending-help = Tarjeta leída, esperando respuesta…
+ui-pay-terminal-accepted = Pago aceptado
+ui-pay-terminal-accepted-help = { $name } recibió { $amount }
+ui-pay-terminal-cancelled = Pago cancelado
+ui-pay-terminal-cancelled-help = Tarjeta retirada demasiado pronto: no se pagó nada
+ui-pay-terminal-amount = Importe
+ui-pay-terminal-amount-help = Escribe un importe a pagar
+ui-pay-terminal-price-help = Elige un precio para pagar
+ui-pay-terminal-short = Saldo demasiado bajo
 ui-pay-classic-resident = Pagar a residente
 ui-pay-classic-group = Pagar a grupo
 ui-pay-classic-pay = Pagar:
@@ -6324,6 +6789,13 @@ ui-options-projector-shadow-limit = Proyectores con sombras
 ui-options-projector-shadow-limit-help = Máximo de sombras simultáneas de proyectores (1–16). Más proyectores aumentan el tiempo de GPU y el uso de memoria de vídeo.
 ui-options-contact-shadows = Sombras de contacto
 ui-options-contact-shadows-help = Sombras solares nítidas donde las cosas se tocan (pies en el suelo, objetos apoyados sobre una superficie, pliegues), que el mapa de sombras es demasiado grueso para mostrar. Tiene un pequeño coste en la tarjeta gráfica
+ui-options-soft-shadows = Sombras suaves
+ui-options-soft-shadows-help = Sombras solares con bordes más suaves cuanto más lejos está el objeto de su sombra, como en la vida real: la sombra de un poste alto se difumina en la punta mientras la base queda nítida. Experimental, desactivado por defecto; cuesta una fracción de milisegundo en la GPU
+ui-options-shadow-softness = Suavidad de sombra
+ui-options-shadow-softness-help = El tamaño de la luz para las sombras suaves: 1 equivale a una luz de 2,3 grados, 2 una mayor que suaviza el doble (el sol real mide unos 0,2), 0 una luz sin tamaño: las sombras quedan como antes, incluidas las de los proyectores
+ui-options-shadow-softness-needs-soft = Activa Sombras suaves para usar esto
+ui-options-shadow-intensity = Intensidad de sombra
+ui-options-shadow-intensity-help = Qué tan oscuras son las sombras del sol: 1 es la oscuridad normal, valores menores dejan pasar más luz
 ui-options-when-i-am-away = Cuando estoy ausente:
 ui-options-when-the-window-is-not-in-the-foreground-the = Cuando la ventana no está en primer plano, el visor reduce su velocidad para liberar recursos del sistema. Activado por defecto
 ui-options-glow-amount-instead-of-the-image-red-glow-10 = Cantidad de resplandor en lugar de la imagen (rojo = resplandor × 10, verde = × 2)
@@ -6344,6 +6816,8 @@ ui-bars-editable-shortcuts-preferences-shortcuts = Atajos editables: Preferencia
 link-trust-shortened-link-the-real-destination-is-hidden = Enlace acortado: el destino real está oculto.
 demo-root-touch = Raíz: Tocar
 build-ui-contents-refresh = Actualizar
+build-ui-contents-filters = Filtros de contenido
+build-ui-contents-next-owner-permissions = Permisos del próximo propietario
 build-contents-create-failed = No se pudo crear el objeto en el contenido: { $message }
 build-ui-tools-random = Aleatorio
 keybinds-zoom-camera-in = Acercar cámara
@@ -6435,6 +6909,11 @@ ui-options-planar-scene-reflection-high-and-ultra-are-costly = Reflejo planar de
 ui-options-reflections = Reflejos
 ui-options-water-reflections = Reflejos del agua
 ui-options-screen-space-reflections-ssr = Reflejos en espacio de pantalla (SSR)
+ui-options-normal-precision = Precisión de reflejos
+ui-options-normal-precision-help = Con qué detalle se conserva la dirección de cada superficie para los reflejos. Estándar puede mostrar escalones en los reflejos de superficies lisas y curvas, como la pintura de un coche; Alta los elimina y usa más memoria de vídeo. Automático usa Alta con los reflejos trazados por rayos, donde más se notan los escalones, y Estándar en el resto
+ui-options-normal-precision-automatic = Automático
+ui-options-normal-precision-standard = Estándar
+ui-options-normal-precision-high = Alta
 ui-options-automatic-rejections = Rechazos automáticos
 ui-notifications-decline = Rechazar
 ui-options-reject-chat-from-groups-whose-notices-you-do-not = Rechazar el chat de grupos cuyos avisos no recibes
@@ -6452,7 +6931,9 @@ ui-options-look-at-lines-help = Una línea desde cada avatar hasta la retícula 
 ui-options-my-look-at = Mi objetivo de mirada
 ui-options-private-look-at = No enviar mi objetivo a otros
 ui-options-private-point-at = No enviar pistas sobre mi objetivo de selección
-ui-options-private-point-at-help = Oculta qué objeto estás editando y mantiene bajado el brazo de edición
+ui-options-private-point-at-help = Oculta qué objeto estás editando, mantiene bajado el brazo de edición y oculta el haz de edición.
+ui-options-private-edit-beam = Ocultar haz de edición
+ui-options-private-edit-beam-help = Oculta por completo el haz mientras editas o agarras objetos, tanto en tu pantalla como para los demás. No afecta a las indicaciones del objetivo ni a los haces al entregar o soltar objetos.
 ui-options-private-look-at-help = Los demás te verán mirando al frente en vez de hacia donde miras
 ui-options-private-local-look-at = No enviar ningún objetivo en absoluto, ni siquiera a mí
 ui-options-private-local-look-at-help = La cabeza y los ojos de tu avatar mirarán al frente en vez de hacia lo que miras, también en tu propia vista. Con el ajuste anterior, no se envía nada en absoluto
@@ -6571,6 +7052,9 @@ controls-shot-name = Nombre de esta posición de cámara
 controls-shot-save = Guardar
 controls-shot-save-tip = Guardar la posición de la cámara
 controls-shot-delete = Eliminar
+controls-position-tip = Posición de la cámara: define exactamente dónde descansa la cámara detrás del avatar
+camera-position-hint = En metros desde el avatar: X adelante, Y izquierda, Z arriba. Ctrl + rueda sube la cámara, Shift + rueda ajusta el punto de enfoque.
+camera-position-save = Guardar como posición de cámara…
 camera-presets = Ajustes predefinidos de cámara
 camera-presets-tip = Ajustes preestablecidos de cámara: guarda la toma, úsala de nuevo
 camera-presets-none = Aún no hay ajustes preestablecidos: encuadra una toma y guárdala abajo.
@@ -6676,6 +7160,14 @@ ui-inventory-recent-set-period = Un periodo definido
 ui-inventory-recent-note-period = Reciente: las últimas { $days } d { $hours } h.
 ui-land-general-reclaim-land = Reclamar terreno
 common-collapse = Plegar
+common-window-outside = Mover fuera de la ventana del visor
+common-window-reset = Restablecer posición y tamaño
+common-window-inside = Devolver a la ventana del visor
+common-window-rename-name = Doble clic para renombrar
+common-carry-hint = Haz clic para soltar aquí, Esc para soltarlo
+common-window-paused-photo = En pausa mientras el modo foto está abierto
+common-window-paused-director = En pausa mientras el Director se reproduce
+common-window-paused-interface = En pausa mientras la interfaz está oculta
 common-compact-view = Vista compacta
 common-full-view = Vista completa
 ui-inventory-controls-collapse-displayed-folders = Plegar carpetas mostradas
@@ -7062,6 +7554,9 @@ ui-options-sound-reverb = Reverberación del entorno
 ui-options-sound-reverb-help = Los sonidos del mundo hacen eco según el lugar donde estés: brevemente en una habitación pequeña, prolongado en una sala grande y casi nada al aire libre. Los sonidos de interfaz, chat de voz, música y medios permanecen secos. Desactivado: todos los sonidos son secos, como en el Legacy Viewer
 ui-inventory-dialogs-ease-out-s = { "Atenuación: " }{ $value0 }s
 ui-options-audio-output = Salida de audio
+ui-options-voice-output = Salida de voz
+ui-options-voice-output-used-for-voice-chat = Se usa para el chat de voz; el sonido del mundo, la música y los medios usan Salida de audio
+ui-options-same-as-audio-output = Igual que la salida de audio
 ui-options-commands-output-to-a-channel = Salida a un canal
 ui-places-do-you-really-want-to-teleport-to = { "¿Realmente quieres teletransportarte a " }{ $name }?
 build-ui-tools-lift-ctrl = Elevar (Ctrl)
@@ -7484,6 +7979,8 @@ ui-options-modified-reset-text = Cada ajuste que hayas cambiado vuelve a su valo
 ui-options-modified-reset = Modificado: haz clic para volver al valor por defecto
 ui-options-open-page = Abrir la página
 ui-options-go-to-setting = Ir a este ajuste
+ui-options-copy-setting-link = Copiar enlace del ajuste
+ui-options-setting-unavailable = Este ajuste no está disponible.
 ui-options-show-related = Mostrar los { $count } ajustes relacionados
 ui-options-hide-related = Ocultar los { $count } ajustes relacionados
 ui-options-section-world = Mundo y renderizado
@@ -7591,6 +8088,7 @@ ui-options-privacy-policy-open = Leído
 ui-options-bars = Barras
 ui-options-at-startup = Al iniciar
 ui-options-no-system-font = Ninguna (fuente integrada)
+ui-options-system-fonts-searching = Buscando fuentes…
 ui-options-system-font-help = Una fuente instalada en este equipo, en lugar de las integradas
 ui-options-preview = Vista previa
 ui-options-skin-folder = Carpeta de apariencias
@@ -7602,6 +8100,8 @@ ui-options-asked-elsewhere = Preguntado por otras paginas
 ui-options-warnings-and-notices = Warnings and notices
 ui-options-confirm-hide-interface = Confirmar antes de ocultar la interfaz
 ui-options-confirm-hide-interface-help = With the Legacy bars, hiding the interface asks first and says how to bring it back.
+ui-options-warn-live-preview = Avisar cuando no se pueda previsualizar una textura o material
+ui-options-warn-live-preview-help = En el selector de la ventana de construcción, hacer clic en un ítem sin permiso de copia no aplica nada hasta pulsar Aceptar: mostrar aviso.
 ui-options-poser-confirm-close-help = Ask before closing the poser stops a pose whose joints you edited.
 ui-options-debug-settings-warning = Warn when opening Debug Settings
 ui-options-debug-settings-warning-help = Show the warning about changing debug settings each time the window opens.
@@ -7722,7 +8222,8 @@ ui-inventory-thumbnail-image-uuid = UUID de imagen
 ui-inventory-thumbnail-invalid-image-uuid = UUID de imagen no válido.
 ui-texture-picker-invalid-uuid = UUID no válido
 ui-texture-picker-confirm-no-copy = Textura sin copia: confirma con Aceptar.
-ui-texture-picker-no-live-preview = Sin vista previa en vivo para una textura sin copia o sin transferencia: confirma con Aceptar.
+ui-texture-picker-live-preview-texture = No podemos mostrar una vista previa de esta textura porque no permite copia.
+ui-texture-picker-live-preview-material = No podemos mostrar una vista previa de este material porque no permite copia.
 ui-texture-picker-owner-only = Una textura sin transferencia solo puede aplicarse a un objeto de tu propiedad que no esté a la venta.
 ui-texture-picker-preview = Vista previa
 ui-texture-picker-adjust-list-width = Ajustar el ancho de la lista
@@ -7758,7 +8259,6 @@ world-appearance-a-worn-object-is-still-loading = Un objeto en uso aún se está
 world-appearance-a-worn-object-is-not-yet-loaded-in-inventory = Un objeto en uso aún no está cargado en el inventario.
 ui-land-general-a-group-officer-can-deed-this-land-to-the = Un oficial del grupo puede ceder este terreno al grupo para que quede cubierto por la asignación de terreno del grupo.
 ui-land-general-a-pass-grants-temporary-access-to-this-land = Un pase otorga acceso temporal a este terreno.
-world-inventory-actions-a-protected-trashed-or-worn-item-cannot-be-shared = Un elemento protegido, en la papelera o en uso no se puede compartir.
 world-inventory-actions-a-protected-worn-trashed-or-already-listed-item-cannot = Un elemento protegido, en uso, en la papelera o ya listado no se puede enviar.
 ui-options-more-distant-targets-are-limited-to-this-distance-from = Los objetivos más lejanos están limitados a esta distancia desde tu cabeza: los demás no pueden ver lo que miras a lo lejos
 session-a-creation-or-copy-was-not-confirmed-reload-the = No se confirmó una creación o copia. Recarga la carpeta antes de reintentarlo.
@@ -7873,6 +8373,15 @@ demo-chat-range-stage = Locutor de escenario
 demo-chat-range-object-far = ¡El sorteo comienza en la etapa lejana!
 demo-chat-range-kiosk = Quiosco de información
 demo-chat-range-object-near = Tócame para recibir una tarjeta.
+demo-compact-wrap-shout = Todos a la pista de baile, el siguiente pase empieza en cinco minutos, así que tomad una bebida, buscad a vuestros amigos y volved al centro de la sala antes de que bajen las luces!
+demo-compact-wrap-paragraph = Disculpa por ello! Algunas compilaciones tardan más en prepararse que otras. Por ahora, cuando aparezca el aviso de actualización, no tienes que salir enseguida, y gracias por tu paciencia mientras seguimos mejorando el visor.
+demo-compact-wrap-emote = saluda a todos y se acomoda en el gran sillón junto a la chimenea con una taza de té y un libro muy grueso.
+demo-compact-wrap-link = Las notas de esta disposición están aquí:
+demo-compact-wrap-short = ¡Gracias!
+demo-compact-wrap-object-name = Tablón de Bienvenida del Gran Salón
+demo-compact-wrap-object-text = ¡Bienvenido! Toca este tablón para ver las normas de la sala, los eventos de la semana y un hito hacia las tiendas al otro lado del puente.
+demo-emotes-nova = /me coloca un banco junto a la fuente
+demo-emotes-orion = ¡Se ve genial desde aquí!
 demo-chat-bubbles-whisper = Psst, el jardín de la azotea ya está abierto
 demo-object-chat-greeter = Recibidor de la plaza
 demo-object-chat-welcome = ¡Bienvenido a la plaza! Tócame para recibir una nota con los eventos de esta semana.
@@ -7937,6 +8446,7 @@ ui-options-magenta-where-a-light-reaches-a-pixel-the-sort-missed = Magenta donde
 ui-options-sort-of-the-reflection-probes = Ordenación de las sondas de reflexión
 ui-options-magenta-where-a-probe-covers-a-pixel-the-sort-missed = Magenta donde una sonda cubre un píxel sin estar entre las ordenadas para él: no debe haber ninguna
 ui-context-show-in-inventory = Mostrar en el inventario
+ui-context-show-in-inventory-none = Ningún objeto en tu inventario tiene exactamente el nombre de este objeto.
 ui-place-details-show-the-corresponding-location-on-the-map = Mostrar la ubicación correspondiente en el mapa
 common-view-conversation-history = Ver historial de conversaciones
 common-view-profile = Ver perfil
@@ -8081,6 +8591,9 @@ photo-light-time = Hora del día, para la foto
 photo-light-time-current = Actual
 photo-light-exposure = Exposición
 photo-light-exposure-reset = Volver a la exposición de Preferencias
+photo-light-shadow-softness = Suavidad de sombra
+photo-light-shadow-intensity = Intensidad de sombra
+photo-light-shadow-reset = Volver al valor de Preferencias
 photo-light-pause-clouds = Pausar las nubes
 photo-light-pause-clouds-hint = Para un cielo quieto.
 photo-light-attached = Luces puestas
@@ -8235,6 +8748,35 @@ photo-look-video = Vídeo
 photo-looks-replace = Reemplazar
 photo-looks-empty = Ningún efecto aún. Apunta a un filtro abajo para probarlo, luego haz clic o arrástralo aquí.
 photo-looks-settings = Ajustes de { $name }
+photo-looks-active = Activos
+photo-looks-count = { $count } de { $max }
+photo-looks-expand-all = Expandir todo
+photo-looks-collapse-all = Contraer todo
+photo-looks-hint = Se aplican de arriba abajo. Arrastra una tarjeta para reordenarla o pulsa Alt + ↑ ↓. Haz clic derecho para quitarla.
+photo-looks-right-click-out = Clic derecho: quitar de los efectos activos
+photo-looks-drop = Arrastra un efecto aquí o haz clic en uno abajo
+photo-looks-full = { $max } de { $max }: quita uno o activa Reemplazar para cambiar.
+photo-looks-catalogue = Catálogo de efectos
+photo-looks-catalogue-tip = Apunta a un efecto para probarlo en la foto; haz clic para añadirlo o arrástralo entre los activos
+photo-looks-catalogue-fold = Mostrar u ocultar el catálogo
+photo-looks-replace-tip = Reemplazar: un clic en el catálogo cambia la tarjeta elegida en lugar de añadir una nueva
+photo-looks-replacing = Un clic cambia { $name }
+photo-looks-done = Listo
+photo-looks-take-out-zone = Suelta aquí para quitar
+photo-looks-hide = Ocultar { $name } (conserva su lugar)
+photo-looks-show = Mostrar { $name }
+photo-looks-more = Más acciones
+photo-looks-move-up = Subir
+photo-looks-move-down = Bajar
+photo-looks-replace-one = Reemplazar…
+photo-looks-take-out = Quitar
+photo-looks-not-in-360-tag = No en 360°
+photo-looks-all = Todos
+photo-looks-favorites = Favoritos: cada efecto que marcaste con estrella
+photo-looks-favorites-empty = Ningún favorito aún. Apunta a un efecto y haz clic en su estrella: saldrá primero en su lista y aquí.
+photo-looks-favorite = Añadir a favoritos
+photo-looks-unfavorite = Quitar de favoritos
+photo-looks-card = { $name }, { $place } de { $count }. Alt + flechas lo mueven.
 photo-looks-reset = Valores predeterminados
 photo-looks-legacy-note = Los filtros del Visor Heredado no tienen ajustes adicionales.
 photo-looks-lut-note = Un LUT se aplica tal cual: solo su intensidad.
@@ -8242,6 +8784,8 @@ photo-knob-amount = Cantidad
 photo-knob-grain-size = Tamaño del grano
 photo-knob-contrast = Contraste
 photo-knob-grain = Grano
+photo-knob-toning = Tonificación
+photo-knob-local-contrast = Contraste local
 photo-knob-shadows = Sombras
 photo-knob-lights = Luces
 photo-knob-middle = Tonos medios
@@ -8569,6 +9113,8 @@ photo-vf-help-free-camera = Cámara libre: las teclas de movimiento, botón dere
 photo-vf-hints = Lista de controles
 photo-vf-shown = Mostrado
 photo-vf-hidden-one = Oculto
+photo-vf-keep-framing = Mantener el encuadre
+photo-vf-keep-framing-tip = El modo foto se abre de nuevo en la vista en que se cerró (clic para cambiar)
 photo-vf-dial-focal = distancia focal
 photo-vf-dial-aperture = apertura
 photo-vf-dial-exposure = exposición
@@ -8813,6 +9359,8 @@ ui-options-commands-cmd-dice-faces = cmd caras de dado
 ui-options-commands-cmd-kbps = cmd kbps
 ui-options-commands-cmd-width = cmd ancho
 ui-options-commands-cmd-meters = cmd metros
+ui-options-commands-cmd-fps = cmd fps
+ui-options-commands-frame-rate-limit = Límite de fotogramas por segundo
 ui-options-commands-cmd-name = cmd nombre
 ui-options-commands-cmd-pos-focus-roll = cmd pos|focus|roll
 ui-options-commands-cmd-region = cmd región
@@ -8858,6 +9406,7 @@ build-ui-texture-suction = Ventosas
 build-ui-texture-weave = Tejido
 fetch-redirect-failed = Redirección fallida
 world-mod-declined = rechazado
+fetch-invalid-url = URL no válida
 fetch-request-failed = Solicitud fallida
 session-land-unreadable-response = respuesta ilegible
 session-land-no-land-resources = La región no proporciona la capacidad LandResources.
@@ -8970,6 +9519,7 @@ world-region-message-title = Mensaje de región de { $name }
 world-region-message-line = Mensaje de región de { $name }: { $message }
 app-was-unblocked-because-you-sent-them-an-im = { $name }{ " fue desbloqueado porque le enviaste un MI." }
 ui-contacts-is-already-your-friend = { $name }{ " ya es tu amigo." }
+# { $ending } is the agreement of the French participle: nothing in English
 ui-appearance-not-worn = { $name } sin poner{ $ending ->
        *[other] { "" }
     }
@@ -9441,6 +9991,8 @@ cli-help = { "SunSet Viewer\u000A\u000AUso: aurora-viewer [--title <texto>] [--f
 demo-media-page = { "data:text/html;charset=utf-8,<html><body style='margin:0;height:100vh;background:linear-gradient(135deg,%232a1f4a,%230f6d6d);color:white;font:56px sans-serif;text-align:center'><h1 style='margin:40px 0 10px'>Aurora media</h1><p id='t' style='font-size:90px;margin:10px'>--</p><button onclick=\"document.body.style.background='%237a3b9c';this.textContent='¡Clic!'\" style='font-size:48px;padding:10px 40px'>Clic</button><br><input placeholder='Escribe aquí' style='font-size:44px;margin-top:30px;width:70%'><script>setInterval(function(){document.getElementById('t').textContent=new Date().toLocaleTimeString()},250)</script></body></html>" }
 demo-nearby-media-page-cinema = { "data:text/html;charset=utf-8,<html><head><title>Plaza cinema</title></head><body style='margin:0;height:100vh;background:%23402060;color:white;font:64px sans-serif;text-align:center'><h1 style='margin-top:180px'>Cinema</h1></body></html>" }
 demo-nearby-media-page-next-door = { "data:text/html;charset=utf-8,<html><head><title>Parcel next door</title></head><body style='margin:0;height:100vh;background:%23205040;color:white;font:64px sans-serif;text-align:center'><h1 style='margin-top:180px'>Next door</h1></body></html>" }
+
+# Secondary labels and status messages
 status-none-touch-touch = NINGUNO / TOCAR: tocar
 status-close = × Cerrar
 status-back = « Atrás
@@ -9498,6 +10050,8 @@ status-other = (otro)
 status-none-2 = (ninguno)
 status-cmd-x-y-z-name = cmd <x, y, z> | nombre
 status-jeans-substance-textures-and-accessories-in = JEANS_SUBSTANCE — Texturas y accesorios en su carpeta original
+
+# Counts use Fluent plural rules
 contents-count = { $count ->
     [0] Contenido (sin elementos)
     [one] Contenido ({ $count } elemento)
@@ -9614,6 +10168,11 @@ monitor-cores-used = { $used } núcleos
 monitor-unit-pct-aurora = % Aurora
 monitor-tile-cpu-sub = Medios { $media } · equipo { $machine }
 monitor-fps = { $fps } FPS
+perf-drawn = { $drawn } dibujados
+perf-drawn-ms = dibujado en { $ms } ms
+monitor-fps-shown = { $fps } FPS/{ $shown }
+fg-tag = FG
+fg-tag-tip = La generación de fotogramas muestra estos fotogramas: DLSS crea uno entre cada dos que dibuja el visor.
 monitor-unit-ms-frame = ms por fotograma
 monitor-tile-gpu-sub = Sombras { $shadows } · objetos { $objects }
 monitor-peak = pico { $value }
@@ -9977,6 +10536,8 @@ monitor-media-face = Cara multimedia · { $what }
 monitor-media-search = Página de búsqueda
 monitor-media-marketplace = Marketplace
 monitor-media-profile = Página web del perfil
+
+# Independent crash recovery window
 crash-title = SunSet Viewer — Informe de error
 crash-heading = SunSet Viewer se detuvo de forma inesperada
 crash-explanation = Tu sesión ha terminado. Los detalles a continuación pueden ayudar a identificar el problema.
@@ -10025,6 +10586,7 @@ crash-report-actual = SunSet Viewer se detuvo de forma inesperada.
 crash-report-reason = Tipo de fallo
 crash-report-exit-code = Código de salida del proceso
 bug-log-native = excepción nativa
+## Viewer update
 update-demo-badge = VISTA PREVIA · VERSIONES DE DEMOSTRACIÓN
 update-title = Hay una actualización disponible
 update-downloading-title = Descargando la actualización
@@ -10056,6 +10618,7 @@ update-notice-title = Aurora { $version } está disponible
 update-notice-ready-title = Aurora { $version } está lista para instalarse
 update-notice-body = Una nueva versión de Aurora te está esperando: { $current } → { $version }.
 update-notice-install = Instalar…
+update-notice-how = Cómo actualizar…
 update-demo-finish = Finalizar demostración
 update-check = Buscar actualizaciones
 update-check-hint = Muestra las actualizaciones disponibles, incluidas las versiones omitidas.
@@ -10079,6 +10642,8 @@ update-error-filesystem = No se puede preparar la instalación. Comprueba el esp
 update-error-package = El paquete está incompleto o no es válido. Se conserva la instalación actual.
 update-error-unsupported = Esta versión no se puede instalar automáticamente desde esta carpeta. Descárgala desde su página y extráela en una carpeta dedicada.
 update-error-protected = Aurora no puede reemplazarse aquí: esta carpeta pertenece a un paquete aislado (Flatpak, Snap, AppImage) o su cuenta no puede escribir en ella. Actualícelo del mismo modo en que lo instaló o descargue la nueva versión desde su página.
+update-packaged = Tu gestor de paquetes instala las actualizaciones de SunSet: actualiza SunSet mediante él.
+update-packaged-settings = Tu gestor de paquetes instala las actualizaciones de SunSet. SunSet solo te avisa de una actualización si es necesaria para iniciar sesión.
 update-error-drive-root = Aurora cannot update itself in a folder at the root of a drive, like E:\Aurora Viewer. Move the folder one level down, for example to E:\Games\Aurora Viewer, start Aurora from there, then update.
 update-error-unsupported-macos = En macOS, las versiones nuevas se instalan a mano. Descárgala desde su página y reemplaza SunSet Viewer en tu carpeta de Aplicaciones por la nueva versión.
 update-error-startup = El asistente de actualización no se pudo iniciar. Se conserva la instalación actual.
@@ -10159,6 +10724,7 @@ inventory-permissions-allowed = permitido
 inventory-permissions-denied = denegado
 inventory-permissions-detail = { $right }: { $state }
 inventory-permissions-unavailable = Permisos del elemento original no disponibles (enlace roto o sin cargar).
+
 script-menu-file = Archivo
 script-menu-edit = Editar
 script-menu-help = Ayuda
@@ -10179,6 +10745,7 @@ script-search-query = Buscar
 script-search-replacement = Reemplazar
 script-search-insensitive = Ignorar mayús./minús.
 script-search-up = Buscar arriba
+script-search-whole-words = Palabras completas
 script-search-find = Buscar
 script-search-replace = Reemplazar
 script-search-replace-all = Reemplazar todo
@@ -10260,6 +10827,7 @@ script-color-compound = Constantes compuestas
 script-color-control = Flujo de control
 script-color-preprocessor = Preprocesador
 script-color-variable = Variables
+
 script-preproc-processing = Preprocesando script…
 script-preproc-failed = El preprocesamiento falló. Tu código fuente se ha conservado.
 script-preproc-expression = Expresión entera no válida en una condición del preprocesador.
@@ -10273,9 +10841,11 @@ script-preproc-include-no-transfer = El script de inclusión no se puede transfe
 script-preproc-include-timeout = Se agotó el tiempo al cargar un script de inclusión.
 script-preproc-cancelled = Preprocesamiento cancelado.
 script-preproc-lsl-extension = Sintaxis no válida en una instrucción switch o lista perezosa.
+
 script-debug-title = Depuración de scripts
 script-debug-all = Todos los objetos
 script-debug-clear = Borrar
+
 script-help-forward = Siguiente
 replace-button = Reemplazar este prim
 replace-button-short = Reemplazar
@@ -10349,6 +10919,8 @@ replace-timeout = El servidor no confirmó «{ $stage }» en 30 segundos.
 replace-restored-after-error = { $reason } Se restauraron la configuración original y los estados de los scripts. Las copias temporales se han conservado en el inventario.
 replace-stopped-before-unlink = { $reason } Ninguna parte fue desenlazada. Se restauraron los estados originales de los scripts y las copias temporales se han conservado en el inventario.
 replace-recovery-incomplete = Recuperación incompleta: { $reason } Comprueba las partes en la escena y los scripts que sigan detenidos.
+
+# Compact build workspace
 build-compact-title = Construir
 build-workspace-title = Construcción
 build-workspace-object = OBJETO
@@ -10375,6 +10947,9 @@ build-compact-summary-details = { " - " }{ $capacity }    { $counts }
 build-compact-link-action = Enlace
 build-compact-unlink-action = Desenlazar
 build-compact-link-value = Enlace { $number }
+build-face-button = Cara { $number }: selecciónala en cada prim seleccionado. Shift+clic: añade o quita.
+build-face-invert = Invertir caras seleccionadas
+build-face-all = Seleccionar todas las caras
 build-compact-move = Mover
 build-compact-rotate = Rotar (Ctrl)
 build-compact-stretch = Estirar (Ctrl+Shift)
@@ -10437,6 +11012,20 @@ build-compact-paste-system = Pegar desde el portapapeles del sistema
 build-compact-paste-vector = Pegar el vector copiado
 build-compact-copy-vector = Copiar el vector
 build-compact-camera = Cámara
+build-tool-in-use = En uso
+build-create-options-toggle = Mostrar / ocultar opciones
+build-create-keep-creating = Seguir creando
+build-create-center-on-prim = Centrar en el prim
+build-create-copy-prim-rotation = Copiar rotación del prim
+build-create-align-to-surface = Alinear a la superficie
+build-capture-shape-button = Copiar forma de un prim: haz clic aquí y luego en un prim del mundo
+build-capture-shape-armed = Haz clic en un prim para copiar su forma (Esc cancela)
+build-capture-shape-full = Se conservan 20 formas. Quita una para copiar otra
+build-capture-shape-remove = Quitar esta forma
+build-capture-shape-tooltip = Forma copiada ({ $kind })
+build-capture-shape-not-a-prim = Solo se puede copiar la forma de un prim
+build-capture-shape-mesh-or-sculpt = No se puede copiar la forma de una malla o un prim sculpt
+build-capture-shape-no-modify = Necesitas permiso para modificar este prim y copiar su forma
 build-compact-move-tool = Mover
 build-compact-edit = Editar
 build-compact-create = Crear
@@ -10509,13 +11098,17 @@ build-compact-copy-hint = Shift + arrastrar: copiar
 build-compact-create-hint = Clic: crear
 build-compact-land-hint = Mantener: pintar
 build-compact-drag-hint = Arrastrar en el mundo
+
+# Compact build inspector, C3
 build-c3-remaining = { $remaining } disponible(s)
 build-c3-emission-options = Emisión y opciones
 build-c3-maps-tints = Mapas y tintes
 build-c3-texture-transform = Transformaciones de textura
 build-c3-material-assigned = Material PBR aplicado
 build-c3-choose = Elegir…
+
 workspace-inventory-selected = { $count } seleccionado(s)
+
 workspace-land-identity = Identidad y propiedad
 workspace-land-sale = Venta e información
 workspace-land-actions = Acciones de la parcela
@@ -10525,6 +11118,7 @@ workspace-outfit-items =
         [one] { $count } elemento
        *[other] { $count } elementos
     }
+
 ui-inventory-received-purchases = Objetos recibidos
 ui-inventory-no-received-purchases = Aún no hay objetos recibidos.
 import-local-settings = Ajustes de carga de mallas
@@ -10535,6 +11129,7 @@ ui-context-save-backup = Copia de seguridad
 ui-context-save-collada = Collada
 ui-context-save-obj = OBJETIVO
 ui-context-remove-from-display-exceptions = Quitar de las excepciones de visualización
+
 script-color-hint = Posible color: haz clic para abrir el selector de color.
 script-edit-line-comment = Alternar comentarios de línea (Ctrl+K o Ctrl+/)
 script-edit-block-comment = Alternar comentario de bloque (Ctrl+Shift+K)
@@ -10622,7 +11217,15 @@ people-view-sort-options = Opciones de vista/ordenación
 people-filter-by-name = Filtrar por nombre…
 people-edit-contact-hold = Mantén pulsado el botón izquierdo del ratón para editar los ajustes de contacto.
 people-show-contact-sheet = Mostrar detalles del contacto
+people-show-group-sheet = Mostrar detalles del grupo
 people-contact-details-empty = No hay contacto para mostrar
+people-group-details-empty = Ningún grupo para mostrar
+people-contact-sheet-collapse = Contraer los detalles del contacto
+people-contact-sheet-expand = Expandir los detalles del contacto
+people-contact-sheet-no-room = El panel es demasiado estrecho para mostrar los detalles del contacto junto a la lista
+people-group-sheet-collapse = Contraer los detalles del grupo
+people-group-sheet-expand = Expandir los detalles del grupo
+people-group-sheet-no-room = El panel es demasiado estrecho para mostrar los detalles del grupo junto a la lista
 people-view-rich = Filas detalladas
 people-view-compact = Compacto (una línea cada uno, para multitudes)
 people-alerts-options = Alertas y opciones
@@ -10682,6 +11285,7 @@ people-groups-count-unlimited = { $count ->
 people-groups-none = Ningún grupo activo
 people-groups-none-sub = No se muestra título sobre tu nombre
 people-groups-active-tag = activo
+people-groups-deactivate = Desactivar
 people-groups-active = Grupo activo
 people-groups-member = Miembro
 people-groups-title = Título: { $title }
@@ -10735,6 +11339,19 @@ people-sets-priority-hint = Arrastre un conjunto hacia arriba o hacia abajo: cua
 people-sets-no-sets = Aún no se ha establecido ningún contacto
 people-sets-edit = Editar este conjunto
 people-recent-ago = hace { $when }
+people-recent-seconds = { $count ->
+    [one] { $count } segundo
+   *[other] { $count } segundos
+    }
+people-recent-minutes = { $count ->
+    [one] { $count } minuto
+   *[other] { $count } minutos
+    }
+people-recent-hours = { $count ->
+    [one] { $count } hora
+   *[other] { $count } horas
+    }
+people-recent-last-interaction = Última interacción: { $date } a las { $time } { $zone }
 people-recent-empty = Nadie todavía: los residentes con los que hables aparecerán aquí.
 people-blocked-all = Todo
 people-blocked-voice = Voz
@@ -10757,6 +11374,10 @@ radar-col-seen-short = Visto
 radar-col-range-short = Dist.
 ui-options-camera-reset-all = Restablecer la cámara
 ui-options-camera-reset-all-tip = Devuelve todos los ajustes de esta página a sus valores predeterminados: vista trasera, posición de la cámara y punto de enfoque, ángulo de visión, distancia, suavizado, límites y vista subjetiva.
+ui-chat-close-all-ims = Cerrar todas las conversaciones de MI
+ui-chat-close-all-ims-question = ¿Cerrar todas las conversaciones de MI y finalizar la llamada activa?
+ui-chat-confirm-close-all-ims = Confirmar antes de cerrar todas las conversaciones de MI
+ui-chat-confirm-close-all-ims-help = Preguntar antes de cerrar todas las conversaciones de MI cuando haya una llamada de voz activa.
 ui-chat-close-conversation = Cerrar conversación
 ui-chat-close-conversation-leave = Cerrar conversación (abandona la sesión)
 ui-chat-snooze = Posponer
@@ -10767,6 +11388,8 @@ ui-chat-snooze-invalid = Introduce un número entero de minutos.
 ui-chat-menu-activate-group = Activar grupo
 ui-options-snap-windows = Ajustar ventanas
 ui-options-snap-windows-help = Mantén pulsado Alt mientras mueves una ventana para ajustarla a otra ventana, una barra o un borde de la pantalla. Sin Alt, mover no crea acoplamiento. Las ventanas acopladas se mueven juntas; Alt desacopla la ventana que arrastras y te permite acoplarla en otro lugar. Al cambiar de tamaño se ajusta automáticamente; Alt desactiva el ajuste durante el cambio de tamaño.
+ui-options-display-recovery = Recuperar la posición de las ventanas cuando cambien los monitores
+ui-options-display-recovery-help = Restaura el visor y las ventanas separadas en sus monitores guardados, ajustando las posiciones si cambia la escala de pantalla. Si se desconecta un monitor o una barra de título quedaría fuera de pantalla, SunSet mueve la ventana a un monitor accesible.
 ui-options-windows-stop-at-edges = Las ventanas se detienen en los bordes de la pantalla
 ui-options-windows-stop-at-edges-help = Si está marcado, una ventana se mantiene completa en la pantalla por ese lado. Si está desmarcado, se puede mover más allá de ese borde; una parte de su barra de título siempre permanece en la pantalla para recuperarla. Una ventana nunca sube por encima de la parte superior de la pantalla.
 ui-options-reset-windows = Posición y tamaño de las ventanas
@@ -10885,11 +11508,17 @@ ui-options-aurora-pay-window = Ventana de pago
 ui-options-aurora-pay-window-help = Pagar a residentes, grupos y objetos.
 ui-options-aurora-pay-aurora = SunSet
 ui-options-aurora-pay-classic = Ventana clásica (Legacy)
+ui-options-aurora-pay-contactless = Pago sin contacto
+ui-options-aurora-pay-contactless-help = En la ventana de SunSet, paga manteniendo el clic en tu tarjeta hasta que se enciendan las cuatro luces del terminal, o con el botón Pagar, que lo mantiene por ti. Soltar antes cancela. Desactivado: el botón Pagar paga al hacer clic.
 ui-options-aurora-money-tracker-help = Los L$ recibidos y pagados durante la sesión.
 ui-options-aurora-controls = Controles de cámara y movimiento
 ui-options-aurora-controls-help = Las ventanas de Cámara y Movimiento.
 ui-options-aurora-controls-aurora = SunSet
 ui-options-aurora-controls-classic = Ventanas clásicas (Legacy)
+ui-options-aurora-controls-compact = Controles de cámara compactos
+ui-options-aurora-controls-compact-help = La ventana Controles se abre compacta en la cámara: sus joysticks, zoom e inclinación. El botón de la barra de título alterna entre compacto y completo y guarda esta opción. Con ventanas clásicas, la cámara se abre en la ventana pequeña del Visor Heredado.
+ui-options-aurora-controls-compact-movement = Controles de movimiento compactos
+ui-options-aurora-controls-compact-movement-help = La pestaña Movimiento de la ventana Controles se abre compacta: los botones de movimiento y caminar, correr y volar. El botón de la barra de título alterna entre compacto y completo y guarda esta opción.
 ui-options-aurora-restart-alert = Alerta de reinicio
 ui-options-aurora-restart-alert-help = Una tarjeta con una cuenta atrás, o el cuadro amarillo del Legacy Viewer en el medio.
 ui-options-aurora-restart-card = Tarjeta
@@ -10985,16 +11614,26 @@ ui-options-open-on-offline = Open conversations when offline messages arrive
 ui-options-open-on-offline-help = Opens the conversations window when private messages or invitations sent while you were away arrive at login.
 ui-options-chat-logs-dated = Archivos con fecha
 ui-options-chat-logs-dated-help = Un archivo por mes para cada conversación (nombre-2026-10) y uno por día para el chat cercano (chat-2026-10-12), en lugar de un único archivo que crece continuamente.
+ui-options-chat-logs-dated-shared = Mientras comparte, SunSet añade a los archivos que lee el Legacy Viewer, con fecha o no. «Archivos con fecha» solo se aplica a la carpeta propia de SunSet.
 ui-options-chat-logs-note = Estos archivos son texto sin formato, legibles por cualquiera que pueda usar este equipo. Permanecen en esta máquina, separados para cada cuenta y cada grid, y nunca se adjuntan a un informe de errores.
 ui-options-chat-logs-open = Abrir carpeta
 ui-options-chat-logs-folder-help = Los archivos de esta cuenta se mueven a la nueva carpeta.
-ui-options-chat-logs-legacy-layout = Share the Legacy Viewer's folder
-ui-options-chat-logs-legacy-layout-help = Writes this account's files in the Legacy Viewer's own layout under the chosen folder (first_last), so that both viewers read and add to the same history. Choose the Legacy Viewer's chat log folder above. Aurora only adds lines there: nothing is moved, imported or erased, and Aurora's own files come back when this is off. Keep the same Dated files setting in both viewers. Second Life only. Off by default.
+ui-options-chat-logs-legacy-sharing = Compartiendo { $folder } con el Legacy Viewer
+ui-options-chat-logs-legacy-append-only = Se reconocen tanto First Last.txt como first_last.txt. SunSet añade las líneas nuevas a los archivos existentes y nunca los reescribe ni cambia de nombre.
+ui-options-chat-logs-legacy-found = { $count ->
+    [one] Registro de chat existente hallado en { $folder } ({ $count } archivo) — ¿compartirlo con el Legacy Viewer?
+   *[other] Registros de chat existentes hallados en { $folder } ({ $count } archivos) — ¿compartirlo con el Legacy Viewer?
+    }
+ui-options-chat-logs-legacy-folder-found = Carpeta de registros de chat del Legacy Viewer hallada ({ $folder }) — ¿compartirla con el Legacy Viewer?
+ui-options-chat-logs-other-account = Esta carpeta pertenece a otra cuenta ({ $folder }). Se conserva la carpeta actual.
+ui-options-chat-logs-main-grid-folder = Esta carpeta ({ $folder }) guarda los registros del grid principal, no de Second Life Beta (Aditi). Se conserva la carpeta actual.
+ui-options-chat-logs-switch-to = Cambiar a { $folder }
 ui-options-chat-logs-moved = { $count ->
     [one] { $count } archivo movido.
    *[other] { $count } archivos movidos.
     }
 ui-options-chat-logs-move-failed = No se pudieron mover los archivos: se conserva la carpeta anterior.
+ui-options-chat-logs-change-failed = No se pudo cambiar la carpeta: se conserva la anterior.
 ui-options-chat-logs-erase = Borrar el historial de esta cuenta…
 ui-options-chat-logs-erase-title = ¿Borrar el historial de esta cuenta?
 ui-options-chat-logs-erase-text = Se eliminan del disco todos los archivos de conversación de esta cuenta en esta red: mensajes instantáneos, grupos, conferencias y chat local. No se puede deshacer. Las demás cuentas no se tocan. La copia de las conversaciones privadas que guarda la red no se elimina: Aurora deja de mostrar sus mensajes anteriores a este borrado.
@@ -11131,6 +11770,11 @@ search-disabled = La búsqueda clásica ha sido desactivada en esta región.
 search-no-date-offset = No se especificó ninguna fecha para la búsqueda de eventos.
 search-no-event-category = No se especificó ninguna categoría para la búsqueda de eventos.
 search-no-query = No se especificó ninguna consulta para la búsqueda de eventos.
+search-places-relevance = Relevancia
+search-places-traffic-desc = Tráfico: de mayor a menor
+search-places-name-asc = Nombre de la parcela: A a Z
+search-places-name-desc = Nombre de la parcela: Z a A
+search-places-traffic-fallback = Relevancia no disponible; resultados ordenados por tráfico.
 search-no-content = Marca al menos una clasificación de contenido (General, Moderado o Adulto) para buscar.
 search-rating-not-allowed = Tu cuenta o tus preferencias de contenido no dan acceso a esta clasificación.
 search-maturity-gm = General y Moderado
@@ -12165,7 +12809,8 @@ ui-land-dialogs-return-objects-of-owners = { $owners ->
    *[other] ¿Devolver los { $count } objetos de estos { $owners } propietarios?
     }
 ui-land-dialogs-objects-of-owners-returned = Se han devuelto los objetos de los propietarios seleccionados.
-ui-group-profile-title = Perfil del grupo
+ui-group-profile-title-loading = Perfil del grupo - Cargando...
+ui-group-profile-title-named = Perfil del grupo - { $name }
 ui-group-profile-view = Ver el perfil del grupo
 ui-group-profile-members-and-roles = Miembros y roles
 ui-group-profile-leave = Abandonar
@@ -12332,6 +12977,19 @@ ui-group-notices-message = Mensaje…
 ui-group-notices-drop = Arrastra un objeto o hito desde Inventario, Favoritos o Lugares (copiar + transferir)
 ui-group-notices-not-attachable = Este elemento no se puede adjuntar: debe poder copiarse y transferirse, y no estar puesto.
 ui-group-notices-remove-attachment = Quitar el adjunto
+ui-group-notices-copy-tip = Copia este aviso a otros grupos en los que puedas enviar avisos: cada uno se abre en su propia ventana, listo para enviar
+ui-group-notices-copy-to = Copiar este aviso a
+ui-group-notices-copy-replaces = { $group } (sustituye al aviso que se está escribiendo)
+ui-group-notices-copy-limit = Hasta { $count } grupos a la vez: vuelve a copiar para más.
+ui-group-notices-copy-tick-pinned = Marcar los grupos fijados
+ui-group-notices-copy-others = Otros grupos
+ui-group-notices-copy-copied = { $group } (copiado)
+ui-group-notices-copy-clear = Limpiar selección
+ui-group-notices-copy-do = { $count ->
+    [0] Copiar
+    [one] Copiar a { $shown } grupo
+   *[other] Copiar a { $shown } grupos
+    }
 ui-group-notices-send = { $count ->
     [one] Enviar a { $shown } miembro
    *[other] Enviar a { $shown } miembros
@@ -12533,6 +13191,8 @@ group-ability-experience-admin = Administrador de experiencias
 group-ability-experience-admin-help = Los miembros con un rol que tenga esta habilidad pueden editar los metadatos de una experiencia.
 group-ability-experience-contributor = Colaborador de experiencias
 group-ability-experience-contributor-help = Los miembros con un rol que tenga esta habilidad pueden aportar scripts para una experiencia.
+
+## Buying L$
 currency-title = Comprar L$
 currency-region-helper = Esta región utiliza su propio servicio de moneda en { $host }. Cualquier compra realizada aquí es entre tú y dicho servicio, que además recibe tu sesión (y tu contraseña si te la solicita): compra únicamente si confías en él.
 currency-service = Servicio de moneda: { $host }
@@ -12614,6 +13274,8 @@ currency-confirm-password = Vuelve a introducir tu contraseña y haz clic en Ace
 currency-bought = { "¡Gracias por tu pago!\u000A\u000ATu saldo en L$ se actualizará cuando finalice el procesamiento. Si el procesamiento tarda más de 20 minutos, es posible que la transacción se cancele. En ese caso, el importe de la compra se abonará a tu saldo en US$.\u000A\u000APuedes comprobar el estado de tu pago en la página Historial de transacciones de tu cuenta." }
 demo-currency-refused = Rechazo simulado del servicio de compra de L$ (demostración).
 demo-pay-message = Gracias por el concierto ✨
+
+## Buying land
 buy-land-title = Comprar terreno
 buy-land-help = Compra el terreno seleccionado: qué implicará la compra, el contrato del estado y luego la compra.
 buy-land-purchase = Comprar
@@ -12685,10 +13347,11 @@ demo-buy-land-plan-annual = Premium, US$ 99.00/año, facturado anualmente
 demo-buy-land-land-use-up = Aumenta tus cuotas mensuales de uso de terreno a US$ 15.00/mes.
 demo-buy-land-land-use-same = Tus cuotas de uso de terreno no cambian.
 demo-buy-land-bought = Compra simulada de terreno: la parcela es tuya (demostración).
+
 import-permissions-tab = Permisos
 import-permissions-help = Estos ajustes se aplican a texturas, sonidos, animaciones, materiales y mallas subidos.
 import-permissions-sharing = Compartir
-import-permissions-payment = Pago
+import-other-options = Otras opciones
 import-preview-enlarge = Ampliar vista previa
 import-preview-enlarged = Vista previa ampliada — { $name }
 import-preview-gestures = Arrastrar: rotar · Mayús + arrastrar: desplazar · Rueda: zoom
@@ -12702,6 +13365,8 @@ import-lod-retained = { $percent } % conservado
 import-mesh-account-denied = Esta cuenta no está autorizada para subir mallas.
 import-fix-errors-before-upload = Corrige los errores del archivo antes de subirlo.
 import-price-pending = El precio de subida no está disponible para este tipo de recurso.
+
+# Gesture manager and editor
 gesture-title = Gestos
 gesture-trigger = Disparador
 gesture-key = Clave
@@ -12837,6 +13502,8 @@ gesture-builtin-wink-hollywood = Guiño (Hollywood)
 gesture-builtin-express-worry = Preocupado
 gesture-builtin-yes-happy = Sí (contento)
 gesture-builtin-yes-head = Sí
+
+# Shape editor
 shape-title = Editar forma
 shape-less = Menos
 shape-more = Más
@@ -13127,6 +13794,8 @@ shape-param-880-max = Hacia arriba
 shape-param-11001-label = Flotar
 shape-param-11001-min = Rebajar
 shape-param-11001-max = Más arriba
+
+# Physics wearable editor (LLPanelEditWearable, panel_edit_physics.xml)
 physics-title = Editar física
 physics-help = Configura cómo rebotan y oscilan tu pecho, barriga y glúteos al moverte, observa a tu avatar y guarda la capa de física en el inventario.
 physics-group-breasts-bounce = Rebote de pecho
@@ -13169,6 +13838,8 @@ physics-other-editor = Guarda o descarta primero los cambios del editor abierto.
 physics-new-name = Nueva física
 physics-creating = Creando una capa de física…
 physics-demo-name = Física Aurora
+
+# Compact texture and material library
 texture-library-title = Biblioteca
 resource-preview-fit = Ajustar a la ventana
 resource-preview-custom-ratio = Proporción personalizada
@@ -13221,7 +13892,6 @@ texture-library-no-copy-drop-question = ¿Mover el elemento?
 texture-library-no-copy-drop-move = Mover
 texture-library-worn-drop-all-faces = Todas las caras
 texture-library-worn-drop-linked = Todos los elementos enlazados
-texture-library-applied = Textura o material aplicado.
 texture-library-no-results = No hay recursos coincidentes.
 texture-library-demo-wood = Madera
 texture-library-demo-stone = Piedra
@@ -13231,16 +13901,21 @@ texture-library-demo-oak = Roble natural
 texture-library-demo-marble = Mármol Calacatta
 texture-library-demo-brass = Latón cepillado
 texture-library-demo-linen = Lino natural
+
 texture-library-demo-sources = Materiales de demostración
 texture-library-folder-error = No se pudieron cargar algunas carpetas.
 texture-library-manage = Organizar en el inventario
 texture-library-content-hint = Los nombres de las carpetas son convenciones: cualquier tipo compatible puede guardarse en cualquier lugar de Aurora Library.
 texture-library-demo-polished = Pulido
+
 texture-library-click-hint = Haz clic para aplicar a las caras seleccionadas en el modo Edición.
 texture-library-no-copy-multiple = Una textura o material sin copia solo se puede aplicar a un objeto a la vez.
 texture-library-wait-selection = Cargando el contenido del objeto. Haz clic en el recurso de nuevo una vez finalizada la carga.
+
 texture-library-material-drag = Arrastrar
 texture-library-material-drag-hint = Arrastra este manipulador sobre una cara para aplicar el material. Arrastra la propia vista previa para girarla.
+
+# Object editor presentation
 build-compact-general = General
 build-compact-select-face = Seleccionar una cara
 build-compact-grab = Mover
@@ -13281,25 +13956,14 @@ voice-show-self = Mostrar mi propio visualizador de voz
 voice-show-dot = Mostrar el punto de voz sobre los avatares
 voice-show-in-calls = Mostrar indicadores del mundo y sincronización labial durante llamadas
 voice-show-conversation = Mostrar el estado de voz en las pestañas de conversación
+
 movelock-title = Bloqueo de posición
 movement-title = Mejoras de movimiento (EXPERIMENTAL)
 movement-running = Mejorar la carrera
 movement-fly-assist = Mejorar el vuelo
 movement-swimming = Activar natación
 movement-jump-obstacles = Salir del agua de un salto ante obstáculos pronunciados
-movement-key-unbound = Sin asignar
-movement-key-double = Doble pulsación
-movement-water-submerge = En la superficie: sumergirse
-movement-water-surface = Bajo el agua: volver a la superficie
-movement-water-leap = En la superficie: saltar fuera del agua
-movement-water-takeoff = En la superficie: alzar el vuelo
-movement-water-dive = Bucear: inmediatamente después de saltar
-movement-water-cannonball = Bomba: en vuelo, o pulsa de nuevo durante un clavado
-movement-water-walk-crouch = Agacharse / caminar agachado
-movement-water-walk-jump = Saltar y aterrizar sobre el agua
 movement-water-walk = Caminar / correr sobre el agua
-movement-run-multiplier = Multiplicador de carrera
-movement-run-help = ×1 mantiene la carrera normal sin cambios. Aumenta hasta ×5 para acelerar la carrera; caminar no cambia.
 movement-run-awaiting-script = Carrera: esperando nueva respuesta del puente.
 movement-run-no-command = Carrera: el script no ha recibido ninguna orden de impulso actualmente.
 movement-run-no-controls = esperando teclas de movimiento
@@ -13315,8 +13979,6 @@ movement-run-ramping = acelerando progresivamente
 movement-run-saturated = límite de empuje alcanzado
 movement-run-regulation = Empuje solicitado: { $power }%; objetivo de aceleración: { $ramp } m/s; { $restarts } reinicios.
 movement-run-feedback = Carrera: { $state }. Objetivo { $target } m/s; el script mide { $speed } m/s; { $pushes } actualizaciones de empuje.
-movement-swim-speed = Natación
-movement-fly-multiplier = Multiplicador de vuelo
 movement-float-height = Altura de flotación
 movement-float-help = Desplazamiento respecto a la posición superficial por defecto: positivo flota más alto, negativo más bajo. 0 m restablece la altura predeterminada.
 movement-speed-help = Cada mejora se puede activar por separado. La física del simulador y la latencia pueden limitar las velocidades. El bloqueo de posición (Movelock) tiene prioridad.
@@ -13419,26 +14081,13 @@ bridge-request-http = El simulador rechazó la solicitud del puente (HTTP { $sta
 bridge-request-gone = La dirección del puente cambió con la región. Reconectando.
 bridge-request-response = El puente devolvió un estado ilegible o incompleto. Reintentando.
 bridge-request-sequence = La respuesta del puente no coincide con el comando enviado. Reintentando.
-ao-design-title = Estudio de diseño del AO
-ao-design-help = Compara la ventana actual del AO nativo con dos diseños de movimiento. Los controles existentes del AO usan la misma ventana y controles.
-ao-design-current = Ventana actual
-ao-design-tabs = Pestañas Animaciones / Movimiento
-ao-design-section = Sección plegable de movimiento
-ao-design-avatar = Estado de la vista previa del avatar
-ao-design-animations = Animaciones
-ao-design-movement = Movimiento
-ao-design-swim-animations = Elegir animaciones de natación en el AO
-ao-design-open = Abrir AO
-ao-design-reset = Restablecer valores de movimiento
-ao-design-session = Prototipo sin conexión. Los valores de movimiento son temporales; no se modifica ningún motor ni cuenta en línea.
-ao-design-movement-help = Cada ayuda de movimiento es independiente. La activación del AO controla la reproducción de animaciones.
-ao-design-animation-help = Las animaciones de natación se seleccionan en los estados de natación del AO, usando sus listas de inventario.
-ao-design-passage = Solo vista previa: aquí se enviaría una solicitud para atravesar obstáculos.
-ao-tab-animations = Animaciones
-ao-tab-movement = Movimiento (EXPERIMENTAL)
+
+
+# Integrated AO movement tab.
 ao-movement-help = Las ayudas de movimiento se configuran independientemente de las demás animaciones del AO.
 movement-pass-enable = Paso de obstáculos
-movement-fly-help = ×1 mantiene el vuelo normal. Aumenta hasta ×5 para volar más rápido.
+
+# Authenticated read-only Aurora bridge queries.
 radar-opt-bridge = Corregir altitudes faltantes con el puente Aurora
 bridge-script-info-loading = Obteniendo información del script a través del puente Aurora…
 bridge-script-info-region = La información del script solo está disponible para un objeto en tu región actual.
@@ -13475,54 +14124,27 @@ bridge-object-info-result =
     Tu posición actual: { $observer }
 bridge-query-timeout = El puente no devolvió la información solicitada a tiempo. Inténtalo de nuevo.
 bridge-query-interrupted = La solicitud de información fue interrumpida por un cambio de región o de conexión del puente. Inténtalo de nuevo.
-ao-states = Estados
-ao-combine = Combinar…
+ao-import-unfinished-retry = Ya existe una importación de AO sin terminar en #Aurora/{ $folder }. Usa el aviso de recuperación en la ventana de AO antes de reintentar.
+ao-unfinished-import = { $count ->
+    [one] Importación de AO sin terminar en #Aurora/{ $folder }: { $count } conjunto.
+   *[other] Importación de AO sin terminar en #Aurora/{ $folder }: { $count } conjuntos.
+    }
+ao-finish-import = Finalizar importación
+ao-show-in-inventory = Mostrar en inventario
+ao-duplicate-native = { $count ->
+    [one] Otra carpeta #Aurora/{ $folder } contiene { $count } conjunto. ¿Combinarlo en la carpeta de AO activa?
+   *[other] Otra carpeta #Aurora/{ $folder } contiene { $count } conjuntos. ¿Combinarlos en la carpeta de AO activa?
+    }
+ao-native-already-exists = Ya existe una carpeta de AO nativa. Elígela en la ventana de AO en lugar de migrar otra vez.
+
+# Guided AO editor
 ao-combine-title = Combinar animaciones
-ao-new-group = Nuevo grupo
-ao-new-track = Nueva pista
-ao-group-name = Nombre del grupo
-ao-track-name = Nombre de la pista
-ao-create-group = Crear grupo
-ao-create-track = Crear pista
-ao-combine-name-exists = Un grupo o pista ya tiene ese nombre.
-ao-rename-combination = Renombrar grupo o pista
-ao-group-example = Un grupo reproduce varias animaciones juntas. Por ejemplo: una pose corporal y una animación de manos.
-ao-track-example = Una pista tiene su propio ciclo junto al ciclo principal. Por ejemplo: cambia los gestos de las manos mientras las poses del cuerpo siguen su propio ciclo.
 ao-combine-existing = Mover animaciones aquí desde { $state }
 ao-combine-existing-help = Las animaciones marcadas se eliminarán de la lista principal.
-ao-back-state = ← Volver a { $state }
-ao-group-kind = Grupo · Reproducción simultánea
-ao-track-kind = Pista · Ciclo independiente
-ao-group-explanation = Todas las animaciones de este grupo se reproducen juntas.
-ao-track-explanation = Una animación a la vez, junto al ciclo de { $state }.
-ao-add-group = Añadir al grupo
-ao-add-track = Añadir a la pista
-ao-group-cycle-help = Este grupo es una entrada en la alternancia de { $state }.
-ao-dissolve-group = Desagrupar animaciones
-ao-dissolve-track = Disolver pista
 ao-combine-empty = Añade animaciones aquí.
-ao-parallel-tracks = Pistas paralelas
-ao-entry-help = Haz clic para elegir o abrir · Arrastra para reordenar
-ao-track-cycle = Alternancia de la pista
-ao-state-cycle = Alternancia de { $state }
-ao-auto-cycle = Cambiar automáticamente
-ao-cycle-interval = Intervalo
-ao-group-summary = { $count ->
-    [one] Grupo · { $count } animación
-   *[other] Grupo · { $count } animaciones juntas
-    }
-ao-track-summary = { $count ->
-    [one] Pista · { $count } animación · Ciclo independiente
-   *[other] Pista · { $count } animaciones · Ciclo independiente
-    }
-ao-group-count = { $count ->
-    [one] { $count } animación por reproducir
-   *[other] { $count } animaciones por reproducir juntas
-    }
-movement-run-speed = Velocidad de carrera
-movement-flight-speed = Velocidad de vuelo
 ao-combine-group-choice = Reproducir varias animaciones juntas
-ao-combine-track-choice = Añadir un ciclo independiente
+
+# Construction inspector and resource picker
 numeric-increase = Aumentar
 numeric-decrease = Disminuir
 build-status-no-mod = No modificable
@@ -13534,8 +14156,11 @@ picker-inventory-tab = Inventario
 picker-local-tab = Local
 picker-aurora-tab = Aurora Library
 picker-empty-library = Tu Aurora Library está vacía.
+
 build-link-pending = Solicitud de enlace enviada: esperando al simulador.
 build-link-unconfirmed = El enlazado no fue confirmado por el simulador.
+
+# Local visual water
 water-effects-title = Agua
 water-effects-enabled = Efectos de agua mejorados
 water-effects-help = Efectos de agua locales para el agua de la región. Los objetos y los avatares conservan la física del simulador.
@@ -13549,10 +14174,15 @@ water-effects-interactions = Ondulaciones y estelas de objetos y avatares
 water-effects-caustics = Cáusticas submarinas
 water-effects-splashes = Salpicaduras y rocío
 water-effects-bubbles = Burbujas bajo el agua
+
 water-effects-medium = Medio
+
 water-effects-absorption = Color según la profundidad y niebla bajo el agua
 water-effects-fresnel = Reflejos según el ángulo de visión
+
 water-effects-wet-ground = Suelo mojado junto a la orilla
+
+# Unified inventory library type filter
 texture-library-animations = Animaciones
 texture-library-sounds = Sonidos
 texture-library-notecards = Notas
@@ -13562,6 +14192,8 @@ texture-library-types-all = Todos los tipos
 texture-library-types-none = Borrar tipos
 texture-library-types-count = { $count } tipos
 texture-library-open-hint = Doble clic para abrir. Arrastra al contenido del objeto o arrastra con Ctrl sobre un objeto.
+
+# Import inspector layout and actual model diagnostics.
 import-preview-settings = Opciones de vista previa
 import-section-avatar = Avatar
 import-section-journal = Registro
@@ -13590,9 +14222,14 @@ import-log-loaded = { $models ->
 import-log-calculating = Calculando datos del modelo.
 import-log-lod-ready = LOD{ $level }: { $triangles } triángulos preparados.
 import-log-model-detail = Modelo { $model }, LOD{ $level }: { $vertices } vértices, { $faces } caras.
+
 import-collision-analyze = Analizar
 import-collision-analyzing = Analizando…
+
 import-fill-mode = Modo de relleno
+
+# Local skeletal authoring
+# Local photo poser
 poser-title = Posador
 poser-new-name = Nueva pose
 poser-local-hint = Posa tu avatar localmente. Guarda un .anim en bucle o prepara su vista previa de importación.
@@ -13663,9 +14300,13 @@ poser-finger-col-middle = medio
 poser-finger-col-tip = punta
 poser-hint-rotation = grados, sistema principal
 poser-hint-position = metros, ejes del avatar · la cadena acompaña
+poser-hint-position-only = metros, ejes del avatar · solo esta articulación
+poser-move-joint-only = Mover solo esta articulación
+poser-move-joint-only-hint = Mueve esta articulación directamente sin doblar su cadena. El modo espejo también mueve la articulación opuesta.
 poser-hint-scale = factores · cubo central = uniforme
 poser-ball-rotation = Arrastra para rotar · alineado con la cámara
 poser-ball-position = Arrastra el manipulador en el mundo · la cadena se flexiona
+poser-ball-position-only = Arrastra el asa en el mundo · solo esta articulación
 poser-ball-scale = Cubos en el mundo: un eje · centro: uniforme
 poser-whole-pose = Toda la pose
 poser-save-options = Opciones de guardado
@@ -13815,6 +14456,7 @@ poser-face = Rostro
 poser-hands = Manos
 poser-misc = Otros huesos
 poser-search = Buscar un hueso…
+poser-face-position-drag = Arrastra para mover la articulación en 0,1 mm por píxel o haz clic para escribir una posición.
 poser-position = Posición local (metros)
 poser-rotation = Rotación local (grados)
 poser-markers = Mostrar marcadores de articulación y manipuladores (gizmos)
@@ -13906,6 +14548,7 @@ poser-more-people = { $count ->
     [one] { $count } persona más
    *[other] { $count } personas más
     }
+
 ik-edit-title = Edición de IK
 ik-edit-gizmo-hint = Arrastra una flecha o plano para mover. Mantén presionado Ctrl para los anillos de rotación o Shift para arrastrar un punto libremente. Alt: cámara.
 ik-edit-move = Mover
@@ -13943,10 +14586,14 @@ ik-edit-reset-bone = Restablecer este hueso
 ik-edit-reset-all = Restablecer pose
 ik-edit-error = Distancia al objetivo: { $distance } mm. Ajusta la cadena o usa movimiento directo.
 ik-edit-root = Raíz de la cadena IK
+
 ik-edit-enable-limbs = Habilitar cada extremidad
 ik-edit-enabled = Aplicar esta restricción
 ik-edit-weight = Fuerza del objetivo
+
+
 ik-edit-copy-config = Copiar script IK completo
+
 ik-edit-set-body = Torso / cabeza
 ik-edit-set-spine = Columna extendida
 ik-edit-set-face = Rostro
@@ -13962,6 +14609,7 @@ ik-edit-visibility-hint = Solo oculta o muestra los controles; las vinculaciones
 ik-edit-show-all = Todo
 ik-edit-show-none = Ninguno
 ik-edit-body-preset = Humano
+
 ik-edit-tab-pose = Pose
 ik-edit-tab-animations = Animaciones
 ik-edit-tab-visible = Visualización
@@ -13980,6 +14628,8 @@ ik-edit-animation-inventory-hint = La carpeta de Animaciones se carga aquí. Abr
 ik-edit-animation-frame = Fotograma (30 fps)
 ik-edit-animation-demo-first = Giro de cabeza
 ik-edit-animation-demo-second = Inclinación de cabeza
+
+
 anim-edit-title = Creación de animaciones
 anim-edit-new-name = Nueva animación
 anim-edit-imported-name = Animación importada
@@ -14052,11 +14702,18 @@ anim-picker-hands = Manos
 anim-picker-face = Rostro
 anim-picker-right = R
 anim-picker-left = l
+
+
 ik-edit-selected = Hueso seleccionado: { $bone }
 ik-edit-options = Opciones
+
+
 ao-underwater-swimming = Nadando bajo el agua
 ao-underwater-swimming-fallback = Usa la lista de nado en superficie hasta que se asignen animaciones aquí.
+
 ao-quick-manager = Ajustes
+ao-mini-title = Mini AO
+ao-quick-pin = Abrir ventana Mini AO
 ao-quick-previous = Animación anterior ({ $state })
 ao-quick-next = Animación siguiente ({ $state })
 ao-quick-cycle = Cambiar automáticamente ({ $state }, cada { $seconds } s)
@@ -14066,6 +14723,8 @@ ao-category-ground = Terreno
 ao-category-jumping = Saltar
 ao-category-flight = Volando
 ao-category-water = Natación
+
+# Experimental received inventory filing.
 received-filing-title = Objetos recibidos
 received-filing-enabled = Clasificar nuevas entregas por remitente
 received-filing-help = Archiva nuevos objetos y carpetas en #Aurora/Received items/<legacy name>, anulando los destinos habituales por tipo. Las entregas mediante script usan al propietario del objeto. Las entregas sin conexión se archivan después de iniciar sesión. Las carpetas de remitentes vacías se mueven a la Papelera. Los objetos existentes permanecen donde están.
@@ -14089,6 +14748,9 @@ received-delivery-several = { $count ->
     }
 received-delivery-demo = Ejemplo de compra de Marketplace
 received-marketplace-folder = MarketPlace
+received-inbox-destination-blocked = Usa una carpeta normal del inventario para esta operación. Para pegar en Artículos recibidos, copia un ítem y selecciona una carpeta de compra dentro de ella.
+received-inbox-copy-only = Copia un ítem con permiso de Copia para pegarlo en esta carpeta de compra.
+received-inbox-edit-move-out = Mueve este ítem fuera de Artículos recibidos del Marketplace para editar sus propiedades.
 received-filing-demo-gift = Ejemplo de regalo
 received-filing-demo-photo = Ejemplo de foto
 received-filing-demo-object = Regalo de un objeto con script
@@ -14130,14 +14792,20 @@ anti-spam-blocked-burst = { $count ->
     [one] { $count } fuente bloqueada por el anti-spam para esta sesión ({ $kinds }). Gestiona los bloqueos en Preferencias > Proteções > Anti-spam.
    *[other] { $count } fuentes bloqueadas por el anti-spam para esta sesión ({ $kinds }). Gestiona los bloqueos en Preferencias > Proteções > Anti-spam.
     }
+
+# IK Edit animation layers
 ik-profile-drag-animation = Arrastrar para reordenar
 ik-project-replace-animation = Reemplazar animación faltante (conservar su fotograma y orden)
+
 rlva-title = RLVa — Restricciones por script
 rlva-hidden-region = (Región oculta)
 rlva-hidden-parcel = (Parcela oculta)
 rlva-enable = Habilitar RLVa
 rlva-enable-hint = Permite que los objetos controlen las acciones del visor mediante comandos RestrainedLove. Una sesión bloqueada puede requerir iniciar sesión en la última posición. Deshabilitado por defecto.
-rlva-session-hint = Desactivar RLVa libera inmediatamente todas las restricciones y elimina la limitación del próximo inicio de sesión.
+rlva-restart-hint = RLVa se inicia al conectar. Una vez en marcha, activarlo o desactivarlo surte efecto en el siguiente inicio del visor: las restricciones que mantienen los objetos continúan hasta entonces.
+rlva-toggle-title = RLVa
+rlva-toggle-enabled-restart = RLVa se activará al reiniciar.
+rlva-toggle-disabled-restart = RLVa se desactivará al reiniciar.
 rlva-blocked = Esta acción está restringida por RLVa.
 rlva-active = Restricciones activas
 rlva-none = Sin restricciones activas
@@ -14247,6 +14915,24 @@ rlva-hide-layers-hint = Informa una capa de ropa como ausente cuando no pueda se
 rlva-add-prefix = Prefijo de carpeta para añadir
 rlva-replace-prefix = Prefijo de carpeta para reemplazar
 rlva-prefix-hint = Anula el modo de colocación por script para carpetas que comiencen con este texto. Vacío lo desactiva; los prefijos de carpetas ocultas como .nombre se ignoran.
+rlva-tools-retained = Conservado hasta iniciar sesión
+rlva-read-at-login = Los cambios surten efecto en el próximo inicio de sesión.
+rlva-debug-commands-chat = Cada comando también añade una línea al chat cercano bajo el nombre del objeto: lo que ejecuta, lo que falla y por qué, y lo que espera al inicio de sesión.
+rlva-blocked-start-im = No se pudo iniciar sesión de MI con { $recipient } debido a restricciones RLV
+rlva-blocked-start-conference = No se pudo iniciar conferencia con [RECIPIENT] debido a restricciones RLV
+# RLVa privacy parity: names
+rlva-anonym-waiting = (Cargando...)
+rlva-anonym-unknown = (Desconocido)
+rlva-blocked-teleport = No se pudo iniciar el teletransporte debido a restricciones RLV
+rlva-blocked-permission-attach = Se denegó el intento de adjuntar '{ $object }' debido a restricciones RLV
+rlva-blocked-permission-teleport = Se denegó a '{ $object }' el permiso para teletransportarte debido a restricciones RLV
+rlva-blocked-view-notecard = No se pudo abrir la nota debido a restricciones RLVa.
+rlva-blocked-view-script = No se pudo abrir el script debido a restricciones RLVa.
+rlva-blocked-view-texture = No se pudo abrir la textura debido a restricciones RLVa.
+rlva-debug-explicit-point = Ignorar nombres de punto de adjunto en elementos y carpetas del inventario
+rlva-debug-explicit-point-hint = Mientras un punto de adjunto está bloqueado, Vestir y Añadir envían un objeto a su punto predeterminado en lugar del punto indicado por su nombre o el de su carpeta (incompleto).
+
+# Contact-set visual overrides (#408)
 contact-visual-priority = Prioridad { $rank } de { $total }
 contact-visual-higher = Aumentar prioridad
 contact-visual-lower = Reducir prioridad
@@ -14388,7 +15074,7 @@ quick-sort-done-title = todos han sido vistos
 quick-sort-done = { $placed } de { $total } amigos se añadieron a un conjunto. Los demás permanecen en «Sin conjunto».
 quick-sort-again = empezar de nuevo
 
-    # Diseño de construcción personal
+# Personal construction layout
 build-layout-settings = Ajustes de construcción
 build-layout-ruler = Ajustes de regla
 build-layout-distances = Límites de distancia
@@ -14396,6 +15082,16 @@ build-ui-floaters-limit-select-distance = Limitar distancia de selección (metro
 build-ui-floaters-limit-drag-distance = Limitar distancia de arrastre (metros)
 build-layout-handles = Manipuladores de edición
 build-ui-floaters-handle-size = Tamaño (%)
+build-layout-clicks = Clics en objetos
+build-ui-floaters-shift-click = Shift + clic
+build-ui-floaters-ctrl-click = Ctrl + clic
+build-ui-floaters-click-object = Añadir o quitar el objeto
+build-ui-floaters-click-face = Seleccionar la cara
+build-ui-floaters-clicks-hint = Con la herramienta Editar, fuera de Alinear. Ctrl + Shift + clic añade o quita la cara pulsada.
+build-ui-floaters-ctrl-right-click = Ctrl + clic derecho
+build-ui-floaters-right-click-menu = Abrir el menú
+build-ui-floaters-right-click-edit = Editar el objeto
+build-ui-floaters-double-click-linked = Doble clic en un prim: alternar “Editar partes enlazadas”
 build-layout-hidden = Opciones ocultas
 build-layout-organize = Organizar opciones…
 build-layout-finish = Finalizar organización
@@ -14415,38 +15111,52 @@ build-layout-loading = Cargando configuración…
 build-layout-drop-hidden = Soltar aquí para ocultar
 build-layout-drop-here = Caer aquí
 build-layout-drag-hint = Arrastra para moverte. Suelte sobre un objetivo resaltado.
+build-layout-button-icon = Icono
+build-layout-button-label = Etiqueta
+build-layout-button-both = Icono y etiqueta
+build-detach-shown = En su propia ventana: haz clic para ocultar. Arrastra esa ventana por su título de vuelta a la ventana de construcción.
+build-detach-hidden = En su propia ventana, oculta: haz clic para mostrar.
 build-layout-export = Exportar
+
+# Compact material layout
 build-material-diffuse-tint = Tinte difuso
 build-material-specular-tint = Tinte especular
 build-material-base-tint = Tinte base
 build-material-emissive-tint = Tinte emisivo
 build-material-tint-needs-specular = Aplica un mapa especular para editar este tinte.
 build-material-tint-needs-pbr = Aplica un material PBR a cada cara seleccionada para editar estos tintes.
+build-material-save-as = Guardar material como
+build-material-save-name = Nombre del nuevo material en tu inventario:
+build-material-new-material = Nuevo material
+build-material-save-not-allowed = Para guardar se necesita un material PBR en cada cara seleccionada, permisos de copia y modificación en el objeto y una copia del material en tu inventario con permisos de copia y modificación.
+build-material-saved = Material "{ $name }" guardado en tu inventario.
+build-material-save-failed = No se pudo guardar el material en tu inventario.
+
 blender-live-title = LiveMesh
 blender-live-invalid-source = Identificador de objeto en vivo no válido o duplicado.
 blender-live-connection = Conexión
 blender-live-objects = Objetos
 blender-live-plugins = Plugins
 blender-shape-send = Añadir un esqueleto con mi forma
-blender-import-connect = Conecta Blender con el complemento 0.11.0 o posterior para preparar los LOD de importación.
-blender-import-preparing = Preparando el objeto y sus LOD en Blender…
-blender-import-ready = LOD de Blender recibidos. Listo en el importador.
-blender-import-failed = Error al preparar la importación en Blender: { $error }
-blender-import-timeout = Blender no terminó de preparar la importación. Comprueba la conexión, usa el Modo objeto y vuelve a intentarlo.
+livemesh-import-connect = Conecta Blender con el complemento 0.11.0 o posterior, o Maya con el complemento 0.2.0 o posterior, para preparar los LODs de importación.
+livemesh-import-preparing = Preparando el objeto y sus LODs en Blender o Maya…
+livemesh-import-ready = LODs recibidos. Listos en el importador.
+livemesh-import-failed = Error al preparar la importación: { $error }
+livemesh-import-timeout = Blender o Maya no terminó de preparar la importación. Comprueba la conexión (en Blender, usa el Modo Objeto) y vuelve a intentarlo.
 import-preview-bend = Probar flexión (°)
 blender-shape-apply = Aplicar mi forma al esqueleto seleccionado
-blender-shape-apply-tooltip = Comprueba los permisos de modificación, luego adapta el esqueleto seleccionado en Blender y sus mallas vinculadas. Selecciona un esqueleto local compatible con Second Life.
-blender-shape-update-apply = Actualiza el complemento de Blender a 0.10.0 o posterior y luego vuelve a conectarlo.
-blender-shape-applied = Forma aplicada al esqueleto seleccionado en Blender.
-blender-shape-tooltip = Comprueba los permisos de modificación de la forma en uso y crea un nuevo cuerpo de referencia con esqueletado en Blender.
+livemesh-shape-apply-tooltip = Comprueba los permisos de Modificar y adapta el esqueleto seleccionado en Blender o Maya y sus mallas vinculadas (mediante MayaStar para un rig MayaStar). Selecciona un esqueleto local compatible con Second Life.
+livemesh-shape-update-apply = Actualiza el complemento de Blender a 0.10.0 o posterior, o el de Maya a 0.4.0 o posterior, y vuelve a conectarlo.
+livemesh-shape-applied = Forma aplicada al esqueleto seleccionado.
+livemesh-shape-tooltip = Comprueba los permisos de Modificar de la forma en uso y crea un nuevo cuerpo de referencia rigged en Blender o Maya.
 blender-shape-missing = La forma en uso y sus permisos de inventario deben cargarse primero.
 blender-shape-no-modify = Esta forma no se puede modificar en Second Life. La transferencia no está disponible.
-blender-shape-connect = Conecta primero el complemento de Aurora en Blender.
-blender-shape-update-plugin = Actualiza el complemento de Blender a 0.9.0 o posterior y luego vuelve a conectarlo.
+livemesh-shape-connect = Conecta primero el complemento Aurora en Blender o Maya.
+livemesh-shape-update-plugin = Actualiza el complemento de Blender a 0.9.0 o posterior, o el de Maya a 0.3.0 o posterior, y vuelve a conectarlo.
 blender-shape-sending = Transfiriendo forma…
 blender-shape-changed = La forma en uso o sus permisos de modificación cambiaron. Transferencia cancelada.
-blender-shape-timeout = Blender no confirmó la importación. Cambia al Modo objeto y vuelve a intentarlo.
-blender-shape-success = Forma importada en Blender como un nuevo cuerpo de referencia con esqueletado.
+livemesh-shape-timeout = Blender o Maya no confirmó la importación. Vuelve a intentarlo (en Blender, cambia a Modo Objeto).
+livemesh-shape-success = Forma importada como un nuevo cuerpo de referencia rigged.
 blender-shape-failed = Error en la transferencia de la forma: { $error }
 blender-shape-invalid = Esta forma no contiene una definición de avatar válida y utilizable.
 blender-shape-too-large = Esta forma supera el límite de transferencia de 8 MiB.
@@ -14490,6 +15200,10 @@ blender-live-package-extension = Blender 4.2+ (extensión)
 blender-live-package-legacy = Blender 2.93–4.1 (complemento clásico)
 blender-live-addon-saved = Complemento guardado. Instala este ZIP en las preferencias de Blender.
 blender-live-addon-error = No se pudo guardar el complemento: { $error }
+blender-live-maya-version = Aurora LiveMesh para Maya { $version }
+blender-live-maya-instructions = Guarda el ZIP y extráelo; luego arrastra install.mel a una vista de Maya. Abre LiveMesh desde el estante Aurora, añade tus mallas y haz clic en Connect.
+blender-live-save-maya = Guardar complemento de Maya…
+blender-live-maya-saved = Complemento guardado. Extrae el ZIP y arrastra install.mel a una vista de Maya.
 blender-live-invalid-size = La instantánea de LiveMesh supera su límite de tamaño de transferencia o decodificación.
 blender-live-invalid-compression = Instantánea comprimida de LiveMesh no válida o incompleta.
 blender-live-invalid-packed = Geometría empaquetada de LiveMesh no válida.
@@ -14504,10 +15218,10 @@ blender-live-invalid-color = Superficie vacía o color de material no válido.
 blender-live-invalid-weights = Vértice sin pesos, normal no válida o índice de articulación no válido.
 blender-live-invalid-revision = Las revisiones deben incrementarse dentro de una conexión.
 blender-live-port = Puerto
-blender-live-connected = Blender conectado
+livemesh-plugin-connected = Complemento conectado
 blender-live-addon-outdated = El plug-in de Blender está desactualizado y no puede conectarse. Actualícelo en la pestaña Plugins y luego reinicie Blender.
-blender-live-token-refused = Un programa intentó conectarse sin la clave de esta vista previa. Solo el plug-in de Aurora en Blender puede conectarse.
-blender-live-waiting = Esperando a Blender…
+livemesh-token-refused = Un programa intentó conectarse sin la clave de esta vista previa. Solo el complemento Aurora en Blender o Maya puede conectarse.
+livemesh-waiting-plugin = Esperando a Blender o Maya…
 blender-live-stopped = Vista previa desactivada
 blender-live-start = Activar vista previa
 blender-live-stop = Detener y eliminar
@@ -14532,6 +15246,7 @@ blender-object-rez = Crear
 blender-object-drop = Soltar al suelo
 blender-object-derez = Descrear
 blender-live-local-only = Solo tú ves esta vista previa. No se suben recursos. Cerrar esta ventana la mantiene activa; Detener la elimina.
+
 inventory-menu-new = Nuevo...
 inventory-menu-demo-group = Mis acciones
 inventory-menu-favorites = Favoritos
@@ -14564,6 +15279,7 @@ inventory-menu-remove-separator = Eliminar separador
 inventory-menu-add-separator = Añadir separador
 inventory-menu-separator-above = Añadir separador encima
 inventory-menu-separator-below = Añadir separador debajo
+
 inventory-menu-export-notecard = Guardar en una nota
 inventory-menu-load-notecard = Recargar desde una nota
 inventory-menu-notecard-name = Menú contextual del inventario
@@ -14580,10 +15296,12 @@ inventory-menu-editor-open = Abrir / Teletransportarse
 inventory-menu-editor-gesture = Activar / Desactivar gesto
 inventory-menu-editor-protect = Bloquear / Desbloquear carpeta
 inventory-menu-editor-detach = Quitarse / Separar
+
 blender-live-invalid-link = Emparentamiento de objetos en vivo no válido.
 blender-object-root = { $name } (raíz)
 blender-object-child = { $name } — enlazado a { $root }
 blender-object-child-frame = Posición y rotación relativas a la raíz: { $root }
+
 blender-live-linkset-counts =
     { $objects ->
         [one] { $objects } objeto
@@ -14597,6 +15315,99 @@ blender-live-linkset-counts =
     }
 blender-object-linkset = { $name } — raíz n.º 1 · { $prims } prims
 blender-object-linked-prim = N.º { $number } · { $name }
+blender-live-tab-place = Colocar
+blender-live-tab-avatar = Avatar
+blender-live-objects-help = Las mallas que Blender o Maya está enviando. Selecciona una para colocarla o impórtala desde su menú.
+blender-live-more = Más
+blender-live-place = Colocar
+blender-live-linked-prims = Mostrar u ocultar los prims enlazados
+blender-live-tag-rigged = Rigged
+blender-live-card-rigged = { $triangles ->
+        [one] { $triangles } triángulo
+       *[other] { $triangles } triángulos
+    }
+blender-live-card-static = Estático · { $triangles ->
+        [one] { $triangles } triángulo
+       *[other] { $triangles } triángulos
+    }
+blender-live-card-linkset = Estático · { $prims ->
+        [one] { $prims } prim
+       *[other] { $prims } prims
+    } · { $triangles ->
+        [one] { $triangles } triángulo
+       *[other] { $triangles } triángulos
+    }
+blender-live-triangles = { $triangles ->
+        [one] { $triangles } triángulo
+       *[other] { $triangles } triángulos
+    }
+blender-live-place-help = Dónde está la malla estática seleccionada. Las mallas rigged siempre siguen a tu avatar.
+blender-live-place-none = Selecciona un objeto estático para colocarlo.
+blender-live-where = Dónde
+blender-live-transform = Posición, rotación y tamaño
+blender-live-size-note = El tamaño multiplica lo que envía el complemento, así los cambios posteriores en Blender o Maya lo mantienen.
+blender-live-avatar-help = Para mallas rigged: envía tu shape a Blender o Maya para modelar sobre él.
+livemesh-shape-section = Tu forma en Blender o Maya
+blender-live-import-help = Congela una instantánea del objeto para la importación normal: revisa, mira el precio y confirma. Cambios posteriores en Blender o Maya no la modifican.
+blender-live-from = Desde
+blender-live-plugins-help = SunSet instala el complemento compatible en cada Blender, guarda una copia del anterior y nunca instala una versión más antigua.
+blender-live-ago-seconds = { $count } s
+blender-live-ago-minutes = { $count } min
+blender-live-ago-hours = { $count } h
+blender-live-changed-tip = Tiempo desde que Blender o Maya modificó este objeto por última vez
+blender-live-show-all = Mostrar todo
+blender-live-hide-all = Ocultar todo
+blender-live-bend-section = Comprobar los pesos
+blender-live-elbows = Codos
+blender-live-knees = Rodillas
+blender-live-bend-hold = Mantener esta pose en lugar de mis animaciones
+blender-live-bend-note = Solo tú ves la flexión en tu avatar. Tus animaciones, la vista de otros residentes y la importación no cambian.
+fit-lab-section = Laboratorio de ajuste
+fit-lab-help = Maniquíes vestidos con lo que llevas puesto, cada uno con un cuerpo distinto, aparecen frente a ti para mostrar cómo queda la prenda en varias formas. Solo tú los ves: no se envía ni guarda nada.
+fit-lab-body-me = Yo
+fit-lab-body-slim = Delgada
+fit-lab-body-curvy = Con curvas
+fit-lab-body-full = Robusta
+fit-lab-body-athletic = Atlética
+fit-lab-body-tall = Alta
+fit-lab-body-petite = Menuda
+fit-lab-motion = Movimiento
+fit-lab-motion-stand = De pie
+fit-lab-motion-walk = Caminar
+fit-lab-motion-sit = Sentarse
+fit-lab-motion-range = Rango de movimiento
+fit-lab-pose = Pose
+fit-lab-pose-all = Todas, por turno
+fit-lab-pose-arms-up = Brazos arriba
+fit-lab-pose-reach = Estirar al frente
+fit-lab-pose-hug = Brazos cruzados
+fit-lab-pose-squat = Agacharse
+fit-lab-pose-kneel = Arrodillarse
+fit-lab-pose-knee-up = Rodilla elevada
+fit-lab-pose-twist = Girar
+fit-lab-pose-bend = Inclinarse adelante
+fit-lab-motion-like-me = Como yo
+fit-lab-show = Mostrar los maniquíes
+fit-lab-place = Traerlos aquí
+fit-lab-remove = Quitar los maniquíes
+fit-lab-choose = Elige al menos un cuerpo.
+fit-lab-clip = Mostrar dónde asoma el cuerpo
+fit-lab-clip-note = Rojo: el cuerpo sobresale de la prenda. Ámbar: el cuerpo y la prenda se tocan. En tu avatar y los maniquíes, visto desde la cámara. Todo lo demás rigged que lleves puesto cuenta como cuerpo: quítate una chaqueta o pelo puesto sobre la prenda.
+blender-live-levels = Niveles de detalle
+blender-live-levels-pending = Blender o Maya prepara los niveles de detalle cuando haces clic en Importar.
+blender-live-levels-note = Preparado en Blender o Maya a partir de los ajustes LiveMesh de cada objeto.
+blender-live-quick-look-tip = Vista rápida: ver este objeto más grande
+blender-live-quick-look-drag = Arrastra para girarlo, doble clic para volver de frente.
+blender-live-quick-look-changed = Cambiado en Blender o Maya hace { $ago }.
+blender-live-quick-look-bend = Doblado como en la pestaña Avatar: codos { $elbows }°, rodillas { $knees }°.
+blender-live-undo = Deshacer
+blender-live-warning-textures = Texturas omitidas, se muestra color liso
+blender-live-warning-not-sent = No está en la vista previa
+blender-live-undo-derez = { $name } retirado · sigue en la lista del complemento
+blender-live-undo-detach = { $name } quitado · sigue en la lista del complemento
+blender-live-undo-drop = { $name } soltado en el suelo
+blender-live-undo-attach = { $name } movido a { $point }
+
 inventory-bulk-permissions = Permisos por lote
 inventory-bulk-adjust = Ajustar permisos de objetos
 inventory-bulk-reading = Leyendo las carpetas y subcarpetas seleccionadas…
@@ -14621,6 +15432,17 @@ parcel-visibility-always-visible = Parcelas siempre visibles
 parcel-visibility-always-visible-help = Estas parcelas permanecen visibles durante el filtrado, independientemente de su propietario o grupo. Añade la parcela actual o selecciona una vecina en Acerca de Terreno y añade la parcela seleccionada. Elimina una entrada para restaurar las reglas normales de filtrado.
 parcel-visibility-add-selected = Añadir parcela seleccionada
 parcel-visibility-empty = No se han añadido parcelas
+parcel-environment-apply-save = Aplicar solo para mí, en esta parcela
+parcel-environment-save = Guardar este entorno para esta parcela: vuelve cada vez que estés aquí
+parcel-environment-forget = Olvidar el entorno guardado para esta parcela
+parcel-environment-not-saved = Esta parcela aún no era conocida, así que su entorno no se guardó. Inténtalo de nuevo en un momento.
+parcel-environment-left = Saliste de la parcela antes de poder guardar su entorno, así que no se guardó.
+parcel-environment-title = Entornos guardados para parcelas
+parcel-environment-help = Tu propio entorno para una parcela: reemplaza tu entorno local mientras estás allí y vuelve el anterior al salir. Solo tú lo ves. Guarda uno desde la ventana Entorno o desde el menú de un artículo de entorno en tu inventario.
+parcel-environment-empty = Ningún entorno guardado
+parcel-environment-remove-all = Eliminar todo
+parcel-environment-remove-all-title = ¿Eliminar todos los entornos guardados para parcelas?
+parcel-environment-remove-all-text = Los entornos que guardaste para parcelas en esta red se eliminan. Los de tus otras redes no se tocan. Esto no se puede deshacer.
 demo-parcel-visibility-pinned = Vecina siempre visible
 demo-parcel-visibility-long = Observatorio Aurora y Jardines del Norte — Centro de visitantes y pabellón de exposiciones
 portal-title = Portales
@@ -14640,6 +15462,8 @@ portal-destination-hidden = Destino oculto
 portal-step-away = Aléjate y luego regresa para entrar
 portal-walk-through = Atraviesa para teletransportarte
 ui-appearance-selected-outfits = { $count } atuendos seleccionados
+
+# Spell checker and auto-replace (#675)
 spelling-add-to-dictionary = Añadir al diccionario
 spelling-glossary = Glosario de Second Life
 spelling-ignore = Añadir a lista de ignoradas
@@ -14688,21 +15512,28 @@ ui-options-auto-replace-keyword-hint = Palabra clave
 ui-options-auto-replace-replacement-hint = Reemplazo
 ui-options-auto-replace-add-keyword = Añadir
 ui-options-auto-replace-save-keyword = Guardar
+
 avatar-render-title = Configuración de renderizado de avatar
 avatar-render-filter = Filtrar residentes por nombre o UUID
 avatar-render-detail = Detalle completo
 avatar-render-empty = No hay excepciones de visualización coincidentes
 avatar-render-always = Siempre
 avatar-render-never = Nunca
+
 scene-menu-huds = HUDs
+
 scene-menu-baked-textures = Texturas horneadas del avatar
+
 inventory-copy-name = Copiar nombre
 inventory-copy-folder-uuid = Copiar UUID de la carpeta
 inventory-new-outfit = Nuevo atuendo
 inventory-listing-refresh = Actualizar listado
 inventory-recover-folder = Mover a Objetos Perdidos
 inventory-show-main = Mostrar en la vista principal
-inventory-open-current = Abrir en esta ventana
+inventory-open-current = Abrir
+inventory-folder-back = Atrás
+inventory-folder-forward = Adelante
+inventory-folder-up = Subir un nivel
 inventory-copy-outfit-list = Copiar lista de atuendos al portapapeles
 appearance-outfit-copy-entry = { $item } - { $creator }
 appearance-outfit-copy-preparing = Preparando lista de atuendos…
@@ -14751,6 +15582,7 @@ wearable-group-hair-color = Color del pelo
 wearable-group-hair-style = Peinado
 wearable-group-hair-eyebrows = Cejas
 wearable-group-hair-facial = Vello facial
+
 wearable-param-16 = Cejas: en V
 wearable-param-31 = Cejas: arco
 wearable-param-93 = Guantes: largo
@@ -14856,6 +15688,7 @@ wearable-param-860 = Raja trasera
 wearable-param-861 = Raja a la izq.
 wearable-param-862 = Raja a la der.
 wearable-param-863 = Falda: vuelo
+
 ui-context-freeze-question = ¿Congelar a { $name }?
 ui-context-freeze-detail = Temporalmente no podrá moverse, chatear ni interactuar con el mundo.
 ui-context-unfreeze = Descongelar
@@ -14874,6 +15707,7 @@ ui-context-estate-ban-all-managed = Todas las propiedades que administras
 ui-context-estate-kick-detail = Son retirados de la finca. Pueden regresar a menos que estén prohibidos.
 ui-context-estate-teleport-home-detail = Son teletransportados a su ubicación de origen y pueden regresar de inmediato.
 ui-context-estate-ban-detail = Ya no se les permitirá ingresar. La lista de prohibiciones está en Región / Estado › Acceso.
+
 scene-object-hidden-person = Residente oculto
 scene-object-last-owner = Propietario anterior:
 scene-object-created = Creado:
@@ -14909,6 +15743,8 @@ scene-nav-flags = Modificable: { $modify } · Con scripts: { $scripts }
 scene-nav-character-detail = CPU: { $cpu } µs · Longitud: { $length } m · Radio: { $radius } m
 scene-nav-horizontal = Personaje horizontal
 scene-nav-vertical = Personaje vertical
+
+# About Aurora Viewer (#1126)
 about-tab-info = Información
 about-tab-licences = Licencias
 about-tab-libraries = Bibliotecas
@@ -14975,6 +15811,8 @@ world-outfit-folders-too-deep = Las carpetas de atuendos no pueden tener más de
 world-outfit-paste-cannot-be-used-in-outfits = Uno o más elementos no se pueden usar dentro de atuendos.
 world-outfit-paste-already-in-outfit = Ya está en este atuendo.
 world-outfit-paste-already-worn = Ya está puesto.
+
+## Build › Edit particles (particle editor)
 object-export-title = Guardar como
 object-export-format = Formato
 object-export-collada = Collada (.dae)
@@ -15073,6 +15911,7 @@ particle-editor-folder-failed = No se encontró ninguna carpeta del inventario p
 particle-editor-upload-failed = No se pudo guardar el script de partículas: { $reason }
 particle-editor-object-gone = El objeto ha desaparecido: el script permanece en tu inventario.
 particle-editor-inject-timeout = El grid no respondió: el script no se colocó en el objeto.
+
 keybinds-lens-zoom-in = Reducir ángulo de visión
 keybinds-lens-zoom-out = Ampliar ángulo de visión
 keybinds-lens-zoom-default = Restablecer ángulo de visión
@@ -15091,28 +15930,18 @@ inventory-folder-color-restore = Restablecer por defecto
 inventory-folder-color-private = Solo tú ves estos colores.
 inventory-folder-color-many = { $count } carpetas
 inventory-folder-color-none = Selecciona una carpeta para cambiarle el color.
+
 area-search-group = Grupo
 area-search-last-owner = Último propietario
 area-search-land-impact = Impacto en el terreno
 area-search-prim-count = Cantidad de prims
-area-search-search = Buscar
-area-search-columns = Columnas
-area-search-regex = Usar expresiones regulares
+
 area-search-regex-error = Expresión regular: { $error }
-area-search-required = Listar solo objetos que sean
-area-search-excluded = Excluir objetos que sean
-area-search-ranges = Distancia y precio de venta
-area-search-attachment = Adjuntos
+
 area-search-media = Medios compartidos
 area-search-copy-perm = Copiar
 area-search-modify-perm = Modificar
 area-search-transfer-perm = Transferir
-area-search-probes = Sondas de reflexión
-area-search-child-prim = Prims secundarios
-area-search-neighbor-regions = En regiones vecinas
-area-search-distance-range = Distancia
-area-search-min = Mín.
-area-search-max = Máx.
 area-search-click-action = Acción al hacer clic
 area-search-click-unrestricted = Sin restricciones
 area-search-click-any = Cualquier acción
@@ -15123,14 +15952,96 @@ area-search-click-media = Abrir medios
 area-search-save-defaults = Guardar como predeterminado
 area-search-copy-link = Copiar como enlace
 area-search-reset-columns = Restablecer columnas
+
 area-search-regex-limit = Límite de coincidencias superado. Simplifica la expresión.
-area-search-reset-all-tip = Restablecer toda la búsqueda.
-area-search-reset-search-tip = Borrar campos de búsqueda y expresiones regulares.
-area-search-reset-options-tip = Restablecer opciones de filtro originales.
+
 area-search-reset-columns-tip = Restablecer columnas predeterminadas.
-area-search-range-options = Rangos
-area-search-reset-ranges-tip = Restablecer rangos predeterminados de distancia y precio de venta.
-area-search-results = Resultados
+
+
+area-search-metres = { $n } m
+area-search-band-reach = Al alcance
+area-search-band-close = Cerca
+area-search-band-around = A tu alrededor
+area-search-band-further = Más lejos
+area-search-band-far = Lejos
+area-search-band = Área
+area-search-within = Hasta { $distance }
+area-search-within-across = Hasta { $distance } de alcance
+area-search-between = { $from }–{ $to }
+area-search-any-distance = Mostrar todas las distancias
+area-search-from = Distancia desde
+area-search-to = Distancia hasta
+area-search-bar-tip = { $count ->
+    [one] Un objeto, de { $from } a { $to }
+   *[other] { $count } objetos, de { $from } a { $to }
+}
+area-search-of-objects = de { $total } objetos
+area-search-li = { $value } LI
+area-search-li-count = { $value } de impacto en terreno
+area-search-owner-count = { $count ->
+    [one] un propietario
+   *[other] { $count } propietarios
+}
+area-search-object-count = { $count ->
+    [one] un objeto
+   *[other] { $count } objetos
+}
+area-search-objects-word = objetos
+area-search-in-reach = aquí
+area-search-tab-objects = Objetos
+area-search-tab-owners = Propietarios
+area-search-hint-wide = Objetos, propietarios, creadores o UUIDs
+area-search-kind-heading = Tipo de objeto
+area-search-kind-tip = Clic: solo estos. Otra vez: oculto.
+area-search-kind-any = cualquiera
+area-search-kind-only = solo estos
+area-search-kind-hidden = Oculto
+area-search-kind-attached = Adjunto
+area-search-kind-probes = Sondas
+area-search-click-all = Todos
+area-search-click-any-short = Cualquiera
+area-search-permissions = Permisos
+area-search-price-heading = Precio de venta, para objetos en venta
+area-search-price-to = a
+area-search-price-tip = Elige «En venta» primero
+area-search-linked = Prims enlazados
+area-search-one-field = Buscar en un campo
+area-search-regex-switch = Expresiones regulares
+area-search-regex-invalid = No es una expresión regular válida
+area-search-reset-filters-tip = Restablecer todos los filtros; el texto de búsqueda se conserva
+area-search-save-defaults-tip = Abrir con estos filtros en adelante
+area-search-reset-search = Limpiar textos de búsqueda
+area-search-reset-filters = Restablecer opciones de filtro
+area-search-reset-ranges = Restablecer distancia y precio
+area-search-reset-all = Restablecer todo
+area-search-more = Más
+area-search-several = Seleccionar varios
+area-search-several-tip = Los clics añaden a la selección (también Ctrl o Mayús + clic, Ctrl+A)
+area-search-actions = Acciones
+area-search-nothing = No se han recibido objetos todavía.
+area-search-nothing-for-sale = Nada en venta aquí.
+area-search-not-for-sale = No está en venta
+area-search-from-price = desde { $price }
+area-search-nearest = Más cercanos primero
+area-search-heaviest = Más pesados primero
+area-search-order-tip = Cambiar el orden: más cercanos o más pesados primero
+area-search-rank = #{ $rank } de { $all }
+area-search-rank-here = #{ $rank } aquí
+area-search-card-more = Mostrar todas las cifras
+area-search-card-less = Mostrar menos
+area-search-open-group = Abrir el grupo
+area-search-spoken = { $name }, { $distance }, impacto en terreno { $li }, propiedad de { $owner }
+area-search-owner-spoken = { $name }, { $count } objetos, impacto en terreno { $li }
+area-search-stage-line = a { $distance } · { $li } LI · { $owner }
+area-search-tile-3d = Vista 3D
+area-search-on = { $count } activos
+area-search-on-word = activo
+area-search-more-on = { $count ->
+    [one] un filtro más activo
+   *[other] { $count } filtros más activos
+}
+
+# Applied local textures and materials (#1375).
 local-appearance-warning = { $count ->
     [one] Texturas / materiales locales: { $count } objeto
    *[other] Texturas / materiales locales: { $count } objetos
@@ -15144,6 +16055,8 @@ local-appearance-library = Abrir vistas previas locales
 local-appearance-remove = Eliminar todas las texturas y materiales locales…
 local-appearance-confirm-title = ¿Eliminar texturas y materiales locales?
 local-appearance-confirm-body = Restaura la apariencia del servidor para los objetos recordados en esta cuenta y grid (total: { $count }), incluidos los objetos ausentes actualmente. Estas aplicaciones ya no se restaurarán tras reconectarse. Se conservan tus archivos locales, la biblioteca de previsualizaciones y las previsualizaciones de mallas.
+
+# Bulk upload folder plan
 import-folders = Carpetas
 import-choose-folder = Añadir carpeta…
 import-folders-enable = Organizar carpetas de subida
@@ -15170,6 +16083,8 @@ import-folders-animations = Animaciones
 import-folders-materials = Materiales
 import-folders-meshes = Mallas
 import-folders-other = Otro
+
+# Unified import window
 import-window-title = Importar
 import-queue = Cola de importación
 import-queue-empty = No hay archivos visibles en la cola.
@@ -15180,13 +16095,16 @@ import-tab-folder = Vista previa de carpetas
 import-tab-permissions = Permisos
 import-use-default-folders = Usar carpetas predeterminadas
 import-folders-auto-create = Las carpetas de destino que falten se crearán después de que confirmes la subida.
+
 import-include-source-folder = Incluir carpeta de origen
 import-create-folder = Crear carpeta
 import-create-folder-help = Coloca los archivos añadidos directamente en una carpeta nueva dentro del destino seleccionado. La carpeta se crea tras confirmar la importación.
 import-folder-name = Nombre de carpeta
 import-source-folder-name-help = Nombre de la carpeta de inventario para { $source }. La carpeta en tu equipo no cambia.
+
 import-local-stage-upload = Añadir a la subida ({ $count })
 import-local-stage-upload-help = Conserva las vistas previas locales y prepara las subidas de los archivos marcados, incluidos los archivos ocultos. Las tarifas de subida se confirman por separado.
+
 vr-view = Vista RV
 vr-unavailable = La RV no está disponible. Comprueba que el entorno de ejecución de OpenXR y el visor de RV estén conectados.
 vr-restart-title = Visor de RV conectado
@@ -15196,6 +16114,7 @@ vr-restart-confirm = Reiniciar en RV
 ui-options-camera-vr = RV
 ui-options-camera-vr-at-start = Configurar RV al inicio
 ui-options-camera-vr-at-start-help = El botón de RV entra entonces en RV inmediatamente. Si está desactivado, Aurora no carga tu software de RV al inicio y el botón de RV ofrece reiniciar. Se aplica en el siguiente inicio.
+
 app-vr-leave = Pulsa { $key } para volver al modo de escritorio
 god-mode-entering = Entrando en modo administrador, nivel { $level }
 god-mode-leaving = Saliendo del modo administrador, nivel { $level }
@@ -15228,6 +16147,7 @@ admin-unfreeze-question = ¿Descongelar a { $name } con qué mensaje?
 admin-kick-message = Un administrador ha cerrado tu sesión.
 admin-freeze-message = Has quedado congelado. No puedes moverte ni chatear. Un administrador se comunicará con usted mediante mensaje instantáneo (IM).
 admin-unfreeze-message = Ya no estás congelado.
+
 ui-weather-aurora = Aurora Weather
 ui-bars-aurora-weather = Aurora Tiempo…
 ui-weather-precipitation = Caer
@@ -15328,6 +16248,36 @@ ui-weather-thunder-snow-note = Los truenos acompañan a la lluvia intensa y se s
 ui-weather-strikes-seldom = Poco frecuentes
 ui-weather-strikes-storm = Ritmo de la tormenta
 ui-weather-strikes-often = Frecuentes
+ui-weather-fog = Niebla
+ui-weather-fog-on-tip = Niebla que se acumula en zonas bajas, deriva con el viento y brilla alrededor de las luces. Dibujada solo para tu vista
+ui-weather-fog-look = Aspecto
+ui-weather-fog-look-tip = La niebla de altura casi no consume recursos; el volumen muestra rayos de sol y sombras en la niebla; con las luces, cada lámpara y neón brilla a través de ella
+ui-weather-fog-look-height = Altura
+ui-weather-fog-look-volume = Volumen
+ui-weather-fog-look-lights = Volumen + luces
+ui-weather-fog-density = Espesor
+ui-weather-fog-density-tip = Qué tan espesa es la niebla: una neblina ligera a la izquierda, una niebla impenetrable a la derecha
+ui-weather-fog-mist = Neblina
+ui-weather-fog-light = Niebla ligera
+ui-weather-fog-thick = Niebla espesa
+ui-weather-fog-dense = Densa
+ui-weather-fog-height = Altura
+ui-weather-fog-height-tip = Qué tan alto llega la niebla sobre el suelo donde reposa antes de disiparse
+ui-weather-fog-low = Baja al suelo
+ui-weather-fog-high = Sube alto
+ui-weather-fog-drift = Deriva
+ui-weather-fog-drift-tip = Cuánta velocidad del viento arrastra la niebla: el viento del clima o el de la región cuando está desactivado
+ui-weather-fog-still = Quieta
+ui-weather-fog-windblown = Con el viento
+ui-weather-fog-glow = Halo alrededor de luces
+ui-weather-fog-glow-tip = Cómo dispersa la luz la niebla: uniformemente a la izquierda, en un halo estrecho alrededor del sol y de cada luz a la derecha
+ui-weather-fog-glow-soft = Uniforme
+ui-weather-fog-glow-tight = Concentrado
+ui-weather-fog-from-sky = Más espesa bajo cielo brumoso
+ui-weather-fog-from-sky-tip = La bruma del cielo de la región escala la niebla: un cielo brumoso produce niebla más espesa y uno despejado más ligera
+ui-weather-fog-follow-sky = Color de la luz del cielo
+ui-weather-fog-follow-sky-tip = La niebla toma el color de la luz del cielo, como la bruma; desactivado, usa su propio color
+ui-weather-fog-colour-tip = El color propio de la niebla
 ui-weather-northern-lights-faint = Resplandor tenue
 ui-weather-northern-lights-display = Aurora intensa
 ui-weather-northern-lights-night = Solo se ve después de la puesta de sol.
@@ -15338,10 +16288,192 @@ ui-weather-now-off = Tiempo desactivado
 ui-weather-precipitation-on-tip = La lluvia o la nieve caen según lo ajustado abajo; desactivado, no cae nada y no hay truenos
 ui-weather-wind-on-tip = El viento del tiempo empuja la lluvia y la nieve y se oye al aire libre; desactivado, el aire está en calma
 ui-weather-wind-follow-region = Region's wind
+
+ui-options-legacy-lists = Importar listas del Legacy Viewer
+ui-options-legacy-lists-help = Añade el historial de teleportes, la lista negra de activos, la lista de filtro multimedia y los conjuntos de contactos de esta cuenta. Los archivos del Legacy Viewer solo se leen.
+ui-options-legacy-lists-button = Importar del Legacy Viewer…
+ui-options-legacy-lists-no-account = Inicia sesión para importar las listas de esta cuenta.
+ui-options-legacy-lists-title = Importar del Legacy Viewer
+ui-options-legacy-lists-text = Todo se añade a las listas de esta cuenta y nada aquí se elimina. Lo que figura en la lista negra de activos desaparece del mundo al instante. Volver a importar restaura lo que hayas quitado aquí.
+ui-options-legacy-lists-searching = Buscando las carpetas del Legacy Viewer…
+ui-options-legacy-lists-none = No se encontró ninguna carpeta del Legacy Viewer con listas para esta cuenta.
+ui-options-legacy-lists-teleports = Historial de teleportes ({ $count })
+ui-options-legacy-lists-derender = Lista negra de activos ({ $count })
+ui-options-legacy-lists-media = Lista de filtro multimedia ({ $count })
+ui-options-legacy-lists-contact-set-entries = Entradas de conjuntos de contactos ({ $count })
+ui-options-legacy-lists-confirm = Importar
+ui-options-legacy-lists-added = Añadido o actualizado. Historial de teleportes: { $teleports }, lista negra de activos: { $derender }, filtro multimedia: { $media }, entradas de contactos: { $sets }.
+ui-options-legacy-lists-nothing = Nada nuevo: esta cuenta ya tiene estas listas.
+ui-options-legacy-lists-failed = No se pudo leer: { $files }.
+ui-options-legacy-lists-unsaved = No se pudo guardar; se dejó como estaba: { $files }.
+ui-options-legacy-lists-other-grid = En este grid una carpeta con el mismo nombre puede pertenecer a otro grid: comprueba que sea la correcta.
+
 picker-pipette-hint = Haz clic en la cara de un objeto para seleccionar su textura o material desde tu inventario.
+
 picker-pipette-no-texture = No se encontró ninguna textura copiable en tu inventario.
+
 picker-pipette-no-material = No se encontró ningún material copiable en tu inventario.
+
 local-texture-preview-hint = Textura local — previsualización desde un archivo de este equipo.
+
+# Main menu and toolbar customization
+toolbar-button-icons = Solo icono
+toolbar-button-text = Solo etiqueta
+toolbar-button-icons-text = Icono y etiqueta
+toolbar-icon-default = Restaurar icono predeterminado
+toolbar-icon-choose = Elegir un icono
+toolbar-icon-change = Cambiar icono
+toolbar-presets = Preajustes
+toolbar-interfaces = Interfaces
+toolbar-interfaces-shown = Mostradas en el bloque Interfaces
+toolbar-interfaces-hidden = Ocultas del bloque Interfaces
+toolbar-preset-light = SunSet
+toolbar-preset-old-school = SunSet Clásico
+toolbar-preset-photographer = SunSet Fotógrafo
+toolbar-preset-legacy = Legacy
+toolbar-import-textures = Importar texturas
+toolbar-import-sounds = Importar sonidos
+toolbar-import-animations = Importar animaciones
+toolbar-import-materials = Importar materiales
+toolbar-import-meshes = Importar mallas
+toolbar-import-local = Archivos locales
+toolbar-import-advanced = Importación avanzada
+toolbar-import-settings = Ajustes de importación
+toolbar-import-bar = Barra de importación
+toolbar-icon-search = Buscar un icono…
+toolbar-in-top = En la barra superior
+toolbar-bar-top = Barra superior
+toolbar-drop-here = Soltar aquí
+toolbar-separator = Separador
+toolbar-interface-edit = Personalizar interfaz
+toolbar-edit-done = Hecho
+toolbar-edit-top = Superior
+toolbar-edit-bottom = Inferior
+toolbar-edit-left = Izquierda
+toolbar-edit-right = Derecha
+toolbar-edit-help = Haz clic en un elemento para seleccionarlo, arrastra para moverlo o haz clic derecho para ver opciones de edición. Cierra esta ventana al terminar.
+toolbar-edit-locked = Las barras están bloqueadas. Desbloquéalas abajo para cambiar la interfaz.
+toolbar-edit-move = Mover a
+toolbar-edit-split-before = Dividir antes
+toolbar-edit-split-after = Dividir después
+toolbar-edit-merge-before = Combinar con el bloque anterior
+toolbar-edit-merge-after = Combinar con el bloque siguiente
+toolbar-edit-merge-groups = Combinar estos bloques
+toolbar-drawer = Cajón
+toolbar-drawer-default-mode = Visualización predeterminada de botones
+toolbar-drawer-closes = Cerrar tras hacer clic en un botón
+toolbar-block-shortcut = Atajo:
+toolbar-drawer-hides-needs-shortcut = Requiere un atajo
+toolbar-floating-close-button = Añadir un botón cerrar
+toolbar-block-name = Nombre del bloque:
+toolbar-block-button-mode = Visualización de botones del bloque
+toolbar-button-inherited = Heredado
+toolbar-drawer-hides-button = Ocultar el botón al flotar
+toolbar-floating-new = Bloque flotante
+toolbar-floating-orientation = Orientación
+toolbar-floating-horizontal = Horizontal
+toolbar-floating-vertical = Vertical
+toolbar-floating-empty = Suelta botones aquí
+toolbar-shortcut-title = Atajo
+toolbar-shortcut-block-name = Bloque: { $name }
+toolbar-shortcut-none = Sin atajo
+toolbar-shortcut-press-key = Pulsa una tecla
+toolbar-shortcut-esc = Esc para cancelar
+toolbar-shortcut-clear = Quitar
+toolbar-shortcut-overrides = Reemplaza a { $name }: este atajo ejecuta el de la barra en vez de su uso predeterminado.
+toolbar-shortcut-used = Ya es el atajo de { $names }.
+toolbar-shortcut-replace = Reemplazar
+toolbar-shortcut-add = Añadir
+toolbar-shortcut-save = Guardar
+toolbar-shortcut-choose-key = Elige una tecla
+toolbar-shortcut-help = Activa o desactiva Ctrl, Alt y Mayús, y luego haz clic en la tecla para cambiarla. Hace falta Ctrl o Alt, salvo de F1 a F24.
+toolbar-shortcut-inactive = Este botón no está en ninguna barra: su atajo funcionará en cuanto vuelva a colocarse.
+toolbar-shortcut-refused-keyboard = Solo las teclas del teclado pueden ser un atajo.
+toolbar-shortcut-refused-modifier = Una tecla modificadora por sí sola no puede ser un atajo.
+toolbar-shortcut-refused-needs-modifier = Añade Ctrl o Alt: una tecla sola, o solo con Mayús, escribe en los campos de texto.
+toolbar-shortcut-refused-altgr = Ctrl+Alt con esta tecla es AltGr, que escribe caracteres en muchos teclados.
+toolbar-shortcut-refused-editing = Los campos de texto usan este atajo (seleccionar todo, copiar, cortar, pegar, deshacer, rehacer).
+toolbar-shortcut-refused-navigation = Los campos de texto se desplazan y borran con esta tecla.
+toolbar-shortcut-refused-typing = El chat y los diálogos usan esta tecla.
+toolbar-shortcut-refused-system = El sistema reserva este atajo.
+toolbar-shortcut-refused-window = Este atajo cierra o cambia de ventana.
+toolbar-shortcut-refused-zoom = Este atajo hace zoom en la interfaz.
+toolbar-spacer = Espaciado de bloque
+toolbar-add-spacer = Añadir espaciado de bloque
+toolbar-button-settings = Ajustes del botón
+toolbar-button-edit = Editar botón…
+toolbar-button-edit-title = Editar botón
+toolbar-button-name = Nombre del botón:
+toolbar-button-display = Visualización del botón
+toolbar-shortcut-fixed-block-help = El atajo de un bloque fijo lo muestra y oculta; mientras se edita la interfaz, permanece visible.
+toolbar-block-settings = Ajustes del bloque
+toolbar-parent-block-settings = Ajustes del bloque padre
+toolbar-block-edit = Editar bloque…
+toolbar-block-edit-title = Editar bloque
+toolbar-block-alignment = Alineación
+toolbar-block-sizing = Tamaño de botón
+toolbar-block-fixed-options = Opciones de modo fijo
+toolbar-block-floating-options = Opciones de modo flotante
+toolbar-block-kind-fixed = Bloque fijo
+toolbar-block-kind-drawer = Cajón
+toolbar-block-kind-floating = Bloque flotante
+toolbar-block-remove = Quitar bloque
+toolbar-move-block = Arrastra para mover todo el bloque
+toolbar-remove-block = Quitar bloque
+toolbar-drawer-empty = Este cajón está vacío.
+toolbar-drawer-drop = Arrastra botones aquí para añadirlos o reordenarlos.
+toolbar-separator-settings = Ajustes de espaciado del bloque
+toolbar-separator-size = Tamaño / mínimo (px)
+toolbar-separator-stretch = Rellenar espacio disponible
+toolbar-separator-help = Los huecos flexibles reparten el espacio sobrante entre los bloques. El tamaño es su ancho mínimo, o alto en una barra lateral.
+toolbar-block-navigation = Navegación y SLURL
+toolbar-block-account = Cuenta y saldo
+toolbar-block-system = Reloj, indicadores y audio
+toolbar-block-status = Estado de disponibilidad
+toolbar-block-balance = Saldo
+toolbar-block-clock = Reloj
+toolbar-block-ping = Latencia de la región
+toolbar-block-fps = Tasa de fotogramas (FPS)
+toolbar-block-network = Tráfico de red
+toolbar-block-media = Multimedia de la parcela
+toolbar-block-music = Música de la parcela
+toolbar-block-volume = Volumen
+toolbar-block-notifications = Notificaciones
+toolbar-block-conversations = Iconos de conversaciones
+toolbar-block-chat = Entrada de chat cercano
+toolbar-category-all = Todas las categorías
+toolbar-section-main = Principal
+toolbar-section-advanced = Avanzado
+toolbar-search-all = La búsqueda incluye comandos avanzados.
+toolbar-category-avatar = Avatar y movimiento
+toolbar-category-communication = Comunicación
+toolbar-category-world = Mundo y viajes
+toolbar-category-creation = Creación y contenido
+toolbar-category-interface = Interfaz y cámara
+toolbar-category-advanced = Herramientas avanzadas
+toolbar-category-help = Ayuda
+toolbar-category-custom = Comandos personalizados
+toolbar-bar-settings = Ajustes de barra de herramientas
+toolbar-menu-group = Menú: { $name }
+toolbar-location-bar = Barra de dirección SLURL
+
+
+# Menu commands can be added to or removed from a toolbar.
+toolbar-add-from-menu = Añadir a la barra de herramientas
+toolbar-remove-from-menu = Quitar de la barra de herramientas
+# Build › Edit objects, Create prims and Edit land as toolbar buttons (the menu shows their Ctrl+3/4/5 keys apart)
+toolbar-command-build-focus = Enfocar cámara
+toolbar-command-build-grab = Mover objetos
+toolbar-command-build-edit = Editar objetos
+toolbar-command-build-create = Crear prims
+toolbar-command-build-land = Editar terreno
+toolbar-command-build-tool-focus = Construir - Cámara
+toolbar-command-build-tool-grab = Construir - Mover
+toolbar-command-build-tool-edit = Construir - Editar
+toolbar-command-build-tool-create = Construir - Crear
+toolbar-command-build-tool-land = Construir - Terreno
+
+# 360° snapshots: a format of the photo window (LLFloater360Capture, app/capture_360.rs)
 capture-360-quality-preview = Vista previa (rápida)
 capture-360-quality-medium = Media
 capture-360-quality-high = Alta
@@ -15354,6 +16486,7 @@ capture-360-saved = Se guardó { $name }
 capture-360-failed = No se pudo crear la imagen de 360°.
 capture-360-save-failed = No se pudo guardar la imagen de 360°: { $error }
 capture-360-save-dialog = Guardar la imagen de 360°
+
 wearable-favorites-all = Todos los favoritos
 wearable-favorites-empty = Arrastre aquí ítems para vestir para añadirlos a la lista.
 wearable-favorites-no-match = No se encontraron ítems coincidentes.
@@ -15378,7 +16511,7 @@ wearable-favorites-rename-prompt = Escriba un nuevo nombre para la carpeta de fa
 wearable-favorites-delete-confirm =
     ¿Eliminar la carpeta de favoritos para vestir «{ $name }»?
 
-    Solo se eliminan la carpeta y sus enlaces de favoritos. Los ítems originales del inventario no se eliminan.
+    This removes the folder and its favorite links only. Original inventory items are not deleted.
 wearable-favorites-delete-refused =
     La carpeta «{ $name }» contiene ítems originales del inventario, no solo enlaces, así que no se elimina. Saque primero los originales.
 wearable-favorites-delete-unloaded =
@@ -15386,6 +16519,7 @@ wearable-favorites-delete-unloaded =
 wearable-favorites-invalid-name =
     No se pudo crear la carpeta de favoritos para vestir «{ $name }».
     Los nombres de carpeta no pueden contener / ni \.
+# Conversation log (ui/conversation_log.rs)
 conversation-log-filter = Filtrar personas
 conversation-log-actions = Acciones sobre la persona o grupo seleccionado
 conversation-log-im = SOY…
@@ -15413,7 +16547,7 @@ ui-options-chat-logs-clear-title = Clear the conversation log?
 ui-options-chat-logs-clear-text = This will delete the logs of previous conversations, and any backups of that file. The transcripts are not touched.
 ui-options-chat-logs-clear-confirm = Clear
 
-    # Parcel radio state and stream failures
+# Parcel radio state and stream failures
 music-state-error = No se puede reproducir: { $reason }
 music-error-web-page = Esta página web no ofrece transmisión de radio.
 music-error-playlist = Esta lista de reproducción de radio no se puede reproducir.
@@ -15425,8 +16559,6 @@ music-error-format = Formato de audio no compatible o no válido
 music-error-interrupted = Transmisión de audio interrumpida
 music-error-notice = Música de la parcela: { $status }
 music-error-worker = No se puede iniciar el reproductor de música
-
-    # Vinculación de objetos: LLSelectMgr::linkObjects
 music-certificate-expired-on = El certificado de seguridad de esta radio caducó el { $date } a las { $time }
 music-certificate-expired = El certificado de seguridad de esta radio ha caducado
 music-certificate-not-yet-valid = El certificado de seguridad de esta radio aún no es válido (o el reloj de este equipo está mal)
@@ -15435,6 +16567,7 @@ music-certificate-wrong-name = El certificado de seguridad de esta radio pertene
 music-certificate-revoked = El certificado de seguridad de esta radio fue revocado
 music-certificate-other = El certificado de seguridad de esta radio no es válido
 music-certificate-warning = { $reason }. La radio suena, pero su conexión no es segura.
+# Object linking: LLSelectMgr::linkObjects
 build-link-error-title = No se pueden enlazar los objetos
 build-link-downloading = La información del objeto aún se está descargando. Por favor, espera e intenta enlazar de nuevo.
 build-link-too-many = No se pueden enlazar { $count } prims. El máximo es { $max }.
@@ -15444,6 +16577,8 @@ build-link-owners = Los objetos deben tener el mismo propietario para poder enla
 build-link-regions = Los objetos deben estar en la misma región para poder enlazarse.
 build-link-animesh = La selección supera el límite de triángulos para objetos animados.
 build-link-restricted = Una restricción impide enlazar esta selección.
+
+# Debug Settings window (LLFloaterSettingsDebug)
 debug-settings-search = Buscar ajustes
 debug-settings-changed-only = Mostrar solo ajustes modificados
 debug-settings-none-selected = Elige un ajuste de la lista.
@@ -15463,8 +16598,12 @@ debug-settings-warning-title = Advertencia
 debug-settings-warning-text = El uso de la ventana Ajustes de depuración no tiene soporte oficial. Modificar los ajustes de depuración puede afectar gravemente tu experiencia y provocar la pérdida de datos, funcionalidad o incluso el acceso al servicio. Por favor, no cambies ningún valor sin saber exactamente lo que estás haciendo.
 debug-settings-warning-ignore = No volver a mostrar esta advertencia
 debug-settings-type-color = Color
+
+# Preferences › Graphics: the trees' detail (RenderTreeLODFactor)
 ui-options-trees = Árboles
 ui-options-trees-hint = Detalle de los árboles Linden en la distancia (0.5 por defecto). En 0, no se dibujan ni los árboles ni la hierba.
+
+# Preferences › Build (the Legacy Viewer's Build preferences)
 ui-options-about-build = Aspecto inicial de un prim creado con la herramienta Crear.
 ui-options-build-new-objects = Objetos nuevos
 ui-options-build-new-objects-note = Un prim creado con la herramienta Crear adopta estos ajustes cuando aparece.
@@ -15478,23 +16617,37 @@ ui-options-build-editing = Edición
 ui-options-build-auto-material-tab = Abrir la pestaña de material que coincida con la selección
 ui-options-build-auto-material-tab-hint = Al seleccionar un objeto se abre la pestaña PBR cuando una de sus caras muestra un material PBR, o Blinn-Phong en caso contrario. Desactivado: se mantiene la última pestaña elegida.
 ui-options-build-show-beams = Mostrar vigas de selección
-ui-options-build-show-beams-hint = El tuyo y el de los demás avatares, mientras editan, agarran o regalan algo. Se envían de cualquier manera.
+ui-options-build-show-beams-hint = Muestra tus haces de selección y los de otros avatares al editar, agarrar o entregar objetos. Esta opción solo controla la visualización; usa Privacidad > Ocultar haz de edición para detener tu haz localmente y en la red.
 ui-options-build-beam-color = Color del haz
 ui-options-build-beam-color-hint = El color de sus haces, tal como lo ven también los demás.
+
+
+
+# Preferences › Protections: large surface protection (RenderVolumeSAProtection)
 large-surface-title = Superficies grandes
 large-surface-enable = Ocultar objetos con una superficie enorme
 large-surface-enable-hint = Protege tu tarjeta gráfica de objetos creados para sobrecargarla: por encima del total indicado abajo, los prims y sculpts con la mayor superficie no se dibujan. Puede ocultar algunos objetos legítimos.
 large-surface-frame-max = Superficie total dibujada
 large-surface-frame-max-hint = La superficie de objetos grandes dibujada antes de que se oculten los más grandes (5000 por defecto).
+
+# Preferences › Graphics: RenderAttachedParticles
 ui-options-attached-particles = Partículas de objetos en uso
 ui-options-attached-particles-hint = Dibuja las partículas de lo que llevan puesto los avatares: destellos, humo, fuego.
+
+# Preferences › Graphics: progressive draw distance (FSRenderFarClipStepping)
 ui-options-draw-distance-stepping = Distancia de visión progresiva
 ui-options-draw-distance-stepping-hint = Tras iniciar sesión y tras teletransportarse a otra región, la distancia de visión comienza en 32 m y se va duplicando hasta alcanzar la tuya, de modo que lo cercano cargue primero.
+
+# Panorama viewer (ui/panorama.rs)
 panorama-reset = Restablecer la vista
 panorama-enlarge = Ampliar
 panorama-leave-full = Salir de la vista ampliada
 panorama-help = Arrastre para mirar alrededor, rueda para hacer zoom, doble clic para restablecer. Haga clic en ella y luego use las flechas para mirar y + / - para hacer zoom.
+
+# Texture preview: look into a 2:1 texture as a panorama
 resource-preview-360 = 360°
+
+# Photo window: the 360° format
 photo-format-360 = 360°
 photo-not-in-360 = No aparece en las imágenes de 360°.
 photo-360-inventory-size = Panorama: { $width } × { $height } (la textura más grande)
@@ -15502,10 +16655,14 @@ photo-360-output = Panorama: { $width } × { $height }
 photo-360-format = JPEG · 360°
 photo-360-placeholder = Pulse el disparador: el panorama aparece aquí.
 photo-looks-not-in-360 = No se dibuja en una imagen de 360°: solo los filtros de color sí.
+# macOS Window menu (mac_window_menu.rs)
 app-mac-window-menu = Ventana
 app-mac-minimize = Minimizar
 app-mac-enter-full-screen = Entrar a pantalla completa
+
 ui-options-camera-vr-view-first-person = Primera persona
+
+
 vr-preferences-title = RV
 vr-preferences-about = Headset movement, comfort and rendering.
 vr-mode-flycam = cámara voladora
@@ -15520,11 +16677,82 @@ vr-resolution = VR resolution per eye
 vr-resolution-help = The automatic choice shows the headset’s suggested dimensions, limited to 1600 per side and runtime/device limits. Restart the viewer to apply changes.
 vr-resolution-unavailable = Headset unavailable
 vr-custom = Personalizada
+
 joystick-linux-layout = Diseño de botones de Linux
+
 joystick-linux-layout-help = Elija el diseño del controlador de entrada si se intercambian X e Y. El estilo del controlador controla las etiquetas.
+
 joystick-layout-positional = posicional
+
 joystick-layout-auto = Automático
 joystick-layout-xinput = Xentrada
+
+bug-copy-version = Copiar versión del visor
+
+
+toolbar-notecard-save = Guardar en una nota…
+toolbar-notecard-load = Cargar desde una nota…
+toolbar-notecard-name = Interfaz SunSet
+toolbar-notecard-help = Disposición y aspecto de barras, botones, cajones y menús.
+toolbar-notecard-saved = Disposición de la interfaz guardada en tu inventario.
+toolbar-notecard-invalid = Esta nota no contiene una disposición de interfaz compatible.
+toolbar-notecard-unavailable = Esta nota ya no está disponible o no se puede copiar.
+toolbar-notecard-layout-changed = La interfaz cambió mientras se cargaba la nota. Vuelve a cargarla para aplicar su disposición.
+toolbar-notecard-demo-valid = Interfaz Fotógrafo
+toolbar-notecard-demo-invalid = Otra nota
+
+toolbar-notecard-too-large = Esta configuración de interfaz es demasiado grande para una nota.
+
+toolbar-saved-interfaces = Interfaces guardadas
+toolbar-saved-interfaces-empty = Ninguna interfaz guardada todavía.
+toolbar-notecard-destination = Carpeta: { $path }
+toolbar-notecard-folder-error = No se pudo cargar o crear la carpeta de interfaces. Inténtalo de nuevo.
+
+toolbar-current-preset = Interfaz seleccionada: { $name }
+toolbar-preset-custom = Interfaz personalizada
+toolbar-preset-unsaved = Cambios sin guardar
+interface-notice-title = La interfaz ahora es modular
+interface-notice-intro = Ahora puedes mover y reordenar barras, bloques y cajones, y el visor incluye interfaces preconfiguradas. La tuya no ha cambiado.
+interface-notice-offer = La interfaz { $interface } reemplaza tus barras y da a las ventanas el aspecto de SunSet. Tus barras se conservan: «{ $previous }», en «{ $customize }», las trae de vuelta.
+interface-notice-later = Las interfaces permanecen a mano en «{ $customize }», en el menú SunSet.
+interface-notice-try = Probar la interfaz { $interface }
+interface-notice-keep = Mantener la mía
+toolbar-previous-interface = Interfaz anterior
+toolbar-previous-interface-tip = Recuperar las barras que tenías antes de probar la interfaz { $interface }
+toolbar-preset-save-title = Guardar interfaz
+toolbar-preset-save-name = Nombre de la interfaz
+toolbar-preset-save-new = Nueva interfaz personal
+toolbar-preset-save-replace = Reemplazar esta interfaz personal
+toolbar-preset-save-unavailable = Esta interfaz no se puede guardar aquí. Elige otro nombre o una interfaz personal editable.
+
+toolbar-interface-delete-unavailable = Esta interfaz personal no se puede eliminar.
+
+toolbar-interface-delete-confirm = ¿Mover la interfaz personal «{ $name }» a la Papelera?
+## Teleport failures (world/teleport_failure.rs; teleport_strings.xml "errors")
+teleport-failed-title = Error al teleportar.
+teleport-error-invalid-tport = Los intentos de teleporte están limitados a 6 por minuto. Si tienes problemas, espera un minuto y vuelve a intentarlo. Si persiste, cierra sesión y vuelve a entrar.
+teleport-error-invalid-region-handoff = Se produjo un problema al procesar el cruce de región. Es posible que tengas que volver a iniciar sesión antes de cruzar regiones. Si sigues viendo este mensaje, contacta con soporte.
+teleport-error-blocked-tport = Lo sentimos, el teleporte está bloqueado en este momento. Inténtalo de nuevo en un instante. Si sigues sin poder teleportar, cierra sesión y vuelve a entrar para resolverlo.
+teleport-error-nolandmark-tport = Lo sentimos, el sistema no pudo localizar el destino del hito.
+teleport-error-timeout-tport = Lo sentimos, el sistema no pudo completar la conexión de teleporte. Inténtalo de nuevo en un momento.
+teleport-error-no-help-island = No puedes teleportar de vuelta a la Isla de Bienvenida.
+teleport-error-noaccess-tport = Lo sentimos, no tienes acceso a ese destino de teleporte.
+teleport-error-missing-attach-tport = Tus adjuntos aún no han llegado. Espera unos segundos o cierra sesión y vuelve a entrar antes de intentar teleportar.
+teleport-error-too-many-uploads-tport = La cola de activos de esta región está saturada en este momento, por lo que tu solicitud de teleporte no podrá completarse a tiempo. Vuelve a intentarlo en unos minutos o ve a una zona menos concurrida.
+teleport-error-expired-tport = Lo sentimos, el sistema no pudo completar tu solicitud de teleporte a tiempo. Inténtalo de nuevo en unos minutos.
+teleport-error-expired-region-handoff = Lo sentimos, el sistema no pudo completar tu cruce de región a tiempo. Inténtalo de nuevo en unos minutos.
+teleport-error-preexisting-tport = Lo sentimos, el sistema no pudo iniciar tu teleporte. Inténtalo de nuevo en unos minutos.
+teleport-error-no-host = No se pudo encontrar el destino del teleporte. Puede que esté temporalmente no disponible o ya no exista. Vuelve a intentarlo en unos minutos.
+teleport-error-no-inventory-host = El sistema de inventario no está disponible en este momento.
+teleport-error-must-get-age-region = Debes ser mayor de 18 años para entrar en esta región.
+teleport-error-special-usage-blocked = No se puede entrar en la región. '{ $region }' es una Región de Skill Gaming y debes cumplir ciertos criterios para entrar. Para más detalles, consulta las preguntas frecuentes de Skill Gaming: https://wiki.secondlife.com/wiki/Linden_Lab_Official:Second_Life_Skill_Gaming_FAQ
+teleport-error-special-usage-blocked-unnamed = No se puede entrar en la región. Es una Región de Skill Gaming y debes cumplir ciertos criterios para entrar. Para más detalles, consulta las preguntas frecuentes de Skill Gaming: https://wiki.secondlife.com/wiki/Linden_Lab_Official:Second_Life_Skill_Gaming_FAQ
+teleport-hint-hypergrid-home-refused = Tu grid de origen rechazó tu regreso. Esto suele indicar que su dirección Hypergrid configurada no coincide con la que usan otros grids. Contacta con los operadores de tu grid; mientras tanto, iniciar sesión de nuevo te lleva a casa.
+teleport-hint-hypergrid-unreachable = No se pudo conectar con el otro grid. Puede estar desconectado o el enlace puede apuntar a una dirección antigua.
+teleport-hint-hypergrid-visitors-refused = Ese grid solo admite residentes de ciertos grids.
+teleport-hint-hypergrid-destination-gone = La región de destino ya no existe o se ha movido. Los hitos y enlaces a otros grids pueden quedar obsoletos.
+
+# Preferences › Network › Proxy, and its login messages (aurora-proxy)
 proxy-socks-invalid-host = Dirección o puerto de proxy SOCKS 5 no válido. Compruebe Preferencias › Red y caché › Proxy.
 proxy-socks-host-connect-failed = No se pudo conectar al servidor proxy SOCKS 5.
 proxy-socks-connect-error = El proxy SOCKS 5 rechazó la conexión: no se pudo abrir ningún canal TCP.
@@ -15583,6 +16811,7 @@ ui-options-proxy-direct-media-warning = El contenido multimedia se conecta direc
 ui-options-proxy-direct-media-confirm-title = ¿Reproducir contenido multimedia sin el proxy?
 ui-options-proxy-direct-media-confirm-text = El vídeo, y las páginas web que el proxy HTTP no cubre, no pasan por el proxy. Se conectan directamente desde este equipo, así que quien eligió los medios de una parcela o de un objeto puede ver su dirección IP real. Todo lo demás sigue pasando por el proxy. Se aplica después de reiniciar el visor.
 ui-options-proxy-direct-media-confirm = Reproducir los medios directamente
+
 game-control-title = Mandos de juego
 game-control-about = Asigne las entradas de un mando de juego a acciones en cada modo, y envíelas a los scripts de la región.
 game-control-tab-actions = Asignación de acciones
@@ -15728,17 +16957,201 @@ game-control-action-truck-right = Desplazar cámara →
 game-control-action-boom-up = Subir cámara ↑
 game-control-action-boom-down = Bajar cámara ↓
 game-control-action-escape = Esc
+
 picker-local-newest = Más recientes primero
 picker-local-name = Nombre A–Z
+
 phototools-environment-settings = Ajustes de entorno
 phototools-quick-environments = Entornos rápidos
 phototools-environment-presets = Preajustes de entorno
 phototools-general-render = Renderizado general
 phototools-render-options = Opciones de renderizado
+
 ui-bars-clouds-paused = Nubes en pausa
 ui-bars-clouds-paused-tip = Las nubes permanecen quietas en esta sesión. Haz clic para que vuelvan a moverse.
+phototools-tab-dof-glow = DoF y brillo
+phototools-lights-shadows = Ajustes de luces y sombras
+phototools-ambient-occlusion = Ajustes de oclusión ambiental
+phototools-dof = Ajustes de profundidad de campo
+phototools-tone-mapping = Ajustes de mapeo tonal HDR
+phototools-glow = Ajustes de brillo
+phototools-photo-banner = Ventana de foto abierta: las filas que también están en la ventana de foto cambian la foto. La profundidad de campo se guarda para tus próximas fotos; la luz, exposición, sombras, oclusión ambiental y luces puestas duran hasta cerrar la ventana de foto.
+phototools-photo-boost = La calidad de foto está elevada: las filas gráficas muestran los valores elevados y cualquier cambio que hagas allí se conserva como tuyo.
+phototools-photo-focus-help = Clic: el último punto pulsado en el mundo. Puntero: el punto bajo el puntero. Manual: una distancia que tú fijas.
+phototools-photo-distance-help = La distancia a la que enfoca la lente en enfoque manual.
+phototools-director-lens = La lente del Director se muestra mientras su ventana está abierta, sobre los ajustes de abajo.
+phototools-view-angle-viewfinder = El visor controla el ángulo de visión: el tuyo vuelve cuando se cierra.
+ui-options-dof-show-focus-point = Mostrar punto de enfoque
+ui-options-dof-show-focus-point-help = Una pequeña mira en el punto donde enfoca la lente: amarilla cuando está libre, roja cuando está fijada.
 
-# SunSet Viewer exclusive features
+# AO window, one page per group (2026-11-27)
+ao-status-off = AO apagado
+ao-turn-on = Encender el AO
+ao-turn-off = Apagar el AO
+ao-no-set = Ningún conjunto aún
+ao-no-set-line = Crea uno para empezar
+ao-set-count = { $count ->
+    [one] { $count } conjunto
+   *[other] { $count } conjuntos
+    }
+ao-animation-count = { $count ->
+    [one] { $count } animación
+   *[other] { $count } animaciones
+    }
+ao-loads-at-login = Carga al entrar
+ao-sets-tip = Cambiar de conjunto o crear uno nuevo
+ao-your-sets = Tus conjuntos
+ao-set-more = Más para este conjunto
+ao-load-at-login = Cargar al entrar
+ao-delete-set = Eliminar…
+ao-delete-set-confirm = ¿Eliminar «{ $set }»? Sus animaciones permanecen en tu inventario.
+ao-sits-line = Tus formas de sentarte, incluso en muebles
+ao-smart-line = Los muebles con pose propia la conservan
+ao-mouselook-line = Quédate quieto mientras apuntas
+ao-migrate-link = Traer conjuntos desde otro visor…
+ao-all-slots = Todos los espacios
+ao-essentials = Esenciales
+ao-all-slots-hint = Todos los espacios de tu AO, { $count } en total.
+ao-essentials-hint = Solo las { $count } animaciones principales que todos notan.
+ao-category-general-line = De pie, sentado y escribiendo
+ao-category-ground-line = Caminar, correr y girar
+ao-category-jumping-line = Saltos y aterrizajes
+ao-category-flight-line = Moviéndose en el aire
+ao-category-water-line = Solo necesario si activas nadar
+ao-tab-movement-short = Movimiento
+ao-movement-intro = Cada mejora va por separado. La física del simulador y la latencia pueden limitar las velocidades.
+ao-experimental = Experimental
+ao-swimming-switch = Nadar
+ao-page-hint = Arrastra animaciones de tu inventario a un espacio. Haz clic en un espacio para editarlo.
+ao-slot-default = Animación predeterminada
+ao-slot-empty-hint = Se reproduce la predeterminada de Second Life · suelta una animación aquí
+ao-more-count = +{ $count } más
+ao-playing-now = Reproduciendo ahora
+ao-playing = Reproduciendo
+ao-together = Juntas
+ao-main = Principal
+ao-new-layer = Nueva capa: suena encima, con sus propios turnos
+ao-layer-line = { $layer } se reproduce sobre la lista principal.
+ao-remove-layer = Quitar esta capa
+ao-turns-solo = Añade una segunda animación y se turnarán.
+ao-turns-manual = Tú las cambias manualmente
+ao-turns-every = Cambia a la siguiente cada
+ao-turns-each-time = Una distinta cada vez que inicia
+ao-seconds-suffix = { " s" }
+ao-order-in-order = En orden
+ao-order-shuffle = Aleatorio
+ao-order-manual = Manual
+ao-order-in-order-line = Una tras otra, desde arriba
+ao-order-shuffle-line = Una al azar cada vez
+ao-order-manual-line = Solo cuando tú elijas
+ao-preview = Vista previa
+ao-preview-place = { $index } de { $count }
+ao-preview-none = Nada que previsualizar aún
+ao-preview-previous = Animación anterior
+ao-preview-next = Siguiente animación
+ao-drop-box = Suelta animaciones aquí o haz clic para elegir
+ao-line-standing = Al estar de pie quieto
+ao-line-standing-up = Al levantarse tras sentarse
+ao-line-sitting = En sillas y objetos
+ao-line-ground-sit = Sin objeto
+ao-line-typing = Mientras escribes en el chat
+ao-line-always = Se reproduce bajo todo lo demás
+ao-line-walking = Al caminar
+ao-line-running = Al correr
+ao-line-crouching = Manteniendo agachado
+ao-line-crouch-walk = Moviéndose agachado
+ao-line-turning = Girando en el sitio
+ao-line-pre-jumping = Justo antes de saltar
+ao-line-jumping = En el aire
+ao-line-falling = Cayendo
+ao-line-soft-landing = Tras una caída corta
+ao-line-landing = Tras una caída larga
+ao-line-flying = Volando hacia delante
+ao-line-flying-slow = A baja velocidad
+ao-line-hovering = Flotando quieto en el aire
+ao-line-flying-up = Volando hacia arriba
+ao-line-flying-down = Volando hacia abajo
+ao-line-floating = Quieto en la superficie
+ao-line-swimming-forward = Moviéndose en la superficie
+ao-line-underwater-swimming = Moviéndose bajo el agua
+ao-line-swimming-up = Subiendo bajo el agua
+ao-line-swimming-down = Buceando más hondo
+ao-line-underwater-floating = Quieto bajo el agua
+ao-line-water-entry = Al entrar al agua
+ao-line-water-flight-exit = Del agua al aire
+ao-line-water-shore-exit = Del agua a un borde
+ao-line-water-dive-jump = Saltando de cabeza
+ao-line-water-dive-entry = Al tocar el agua
+ao-line-water-cannonball = Saltando encogido
+ao-line-swimming-style = Estilo de nado
+ao-welcome = Bienvenido a tu AO
+ao-welcome-title = Dale a tu avatar su propia forma de moverse
+ao-welcome-body = Un AO sustituye las animaciones predeterminadas de Second Life (estar de pie, caminar, sentarse…) por animaciones que posees. Todos a tu alrededor las ven.
+ao-welcome-step-1 = Abre un grupo
+ao-welcome-step-1-line = General, Suelo, Saltos… a la izquierda.
+ao-welcome-step-2 = Arrastra animaciones a sus espacios
+ao-welcome-step-2-line = Directamente desde tu inventario. Míralas en la vista previa.
+ao-welcome-step-3 = Enciende tu AO
+ao-welcome-step-3-line = Con el botón de encendido arriba de esta ventana.
+ao-welcome-name = Ponle nombre a tu primer conjunto
+ao-welcome-default-name = Mi primer conjunto
+ao-welcome-create = Crear mi conjunto
+ao-welcome-migrate = Traer un conjunto desde Legacy Viewer o Alchemy
+ao-welcome-library = ¿Sin animaciones todavía? Empieza con las gratuitas de tu Biblioteca. Las animaciones que compres en el Marketplace llegan a tu inventario.
+ao-layer-earlier = Mover esta capa antes
+ao-layer-later = Mover esta capa después
+ao-mini-default = Animaciones predeterminadas
+ao-mini-sets-tip = Haz clic para cambiar de conjunto
+ao-swim-ready-tag = Listo para nadar
+ao-manage-sets = Gestionar conjuntos…
+ao-rename-stack-or-layer = Renombrar pila o capa
+ao-combine-layer-choice = Reproducir encima, con sus propios turnos
+ao-stack = Pila
+ao-layer = Capa
+ao-new-stack = Nueva pila
+ao-new-layer-name = Nueva capa
+ao-layer-example = Una capa se reproduce encima de la lista principal y alterna por su cuenta. Por ejemplo: gestos de mano que cambian mientras las poses del cuerpo siguen su orden.
+ao-stack-example = Una pila reproduce varias animaciones juntas. Por ejemplo: una pose corporal y una animación de mano.
+ao-layer-name = Nombre de la capa
+ao-stack-name = Nombre de la pila
+ao-create-layer = Crear capa
+ao-create-stack = Crear pila
+ao-stack-name-exists = Ya existe una pila o capa con ese nombre.
+ao-dissolve-layer = Disolver capa
+ao-split-stack = Separar
+ao-add-to-stack = Añadir a esta pila
+ao-play-in-world = Reproducir en el mundo
+ao-remove-member = Quitar «{ $name }»
+ao-row-help = Clic para vista previa · Doble clic o Mayús+clic para reproducir en el mundo · Arrastra para reordenar · Clic derecho para más
+ao-switch = AO
+ao-order-tip = Cómo se turnan
+ao-run-multiplier = Multiplicador de carrera
+ao-flight-multiplier = Multiplicador de vuelo
+ao-swim-speed-label = Velocidad
+ao-water-walk-line = Desactiva nadar mientras está activado.
+ao-make-stack = Crear una pila con…
+ao-layer-tab = Capa
+ao-active = Activo
+ao-use-set = Usar
+ao-use-set-tip = Hacer que este sea el conjunto que reproduce tu AO
+ao-use-this-set = Usar este conjunto
+ao-not-in-use = Editando un conjunto sin usar: tu AO reproduce { $set }.
+ao-set-options = Opciones del conjunto
+ao-add-sets = Añadir conjuntos
+ao-new-line = Empezar vacío
+ao-import-short = Importar
+ao-import-tile-line = Desde una nota
+ao-next-in = siguiente en { $seconds } s
+ao-stop-seconds = { $count } s
+ao-stop-minutes = { $count } min
+ao-stop-auto = Auto
+ao-mini-close = Cerrar mini AO
+ao-cycle-off = Apagado
+ao-switches-every = Cambia cada { $time }
+ao-tile-swimming = Nado
+ao-tile-water-walk = Caminar sobre el agua
+
+# SunSet Viewer exclusive keys
 movement-dash-title = Movimiento y Dash
 movement-dash-enabled = Sistema habilitado
 movement-dash-disabled = Sistema deshabilitado
@@ -15796,300 +17209,3 @@ skin-scheme-sunset-violet = Violeta
 skin-scheme-sunset-purple = Púrpura / Morado
 skin-scheme-sunset-lilac = Lila
 skin-scheme-sunset-lilac-light = Lila claro
-
-# Upstream Aurora v0.9.13 sync
-render-features-menu = Funciones de renderizado
-render-features-ui = Interfaz
-toolbar-command-ao-mini = Mini AO
-keybinds-ui-feature = Mostrar / ocultar toda la interfaz (Funciones de renderizado › Interfaz)
-import-image-size-limit = Tamaño máximo de imagen
-import-image-size-single = Tamaño máximo de imagen
-import-image-size-inherit = Ajuste global ({ $size } px)
-import-image-size-pixels = { $size } px
-import-image-size-inherit-help = El ajuste global sigue el límite junto a Importar abajo. Su valor actual aparece entre paréntesis. Las imágenes más grandes se reducen automáticamente al límite elegido.
-import-image-size-global-help = Tamaño máximo de imagen para importaciones. Las elecciones individuales de imagen y material tienen prioridad. Las imágenes más grandes se reducen automáticamente.
-inventory-search-no-copy = sin copia
-inventory-search-no-modify = sin modificar
-inventory-search-no-transfer = sin transferir
-ui-options-planet-curvature = Curvatura del planeta
-ui-options-planet-curvature-help = Dibuja el mundo sobre un planeta redondo: el mar abierto cae hacia un horizonte real en lugar de extenderse hasta la altura de los ojos, con el cielo debajo. Solo cambia la vista: regiones, física y lo que ven los demás siguen planos. En la Tierra la caída dentro de la distancia de dibujo es de pocos centímetros; se nota en el mar lejano. Difiere del Visor Heredado
-ui-options-planet-radius = Radio del planeta
-ui-options-planet-radius-help = El radio del planeta dibujado, en kilómetros. El de la Tierra es 6.371 km: a 10 m de altura, el mar termina a unos 11 km. Un planeta más pequeño acerca el horizonte
-ui-options-camera-frame-while-posing = Encuadrar el avatar al posar
-ui-options-camera-frame-while-posing-tip = Al abrir el posador se encuadra el avatar, y al hacer clic en una articulación la cámara se acerca a ella. Arrastrar una articulación nunca mueve la cámara.
-ui-options-camera-still-while-posing = Mantener la cámara quieta al posar
-ui-options-camera-still-while-posing-tip = Mientras posas, la cámara deja de seguir al avatar, su enfoque y sus partes del cuerpo, y caminar no la restablece. Órbita, zoom, desplazamiento y preajustes siguen funcionando.
-ui-chat-applink-preferences-tip = Abrir este ajuste en Preferencias
-ui-options-group-emotes = Agrupar emotes con los mensajes del remitente
-ui-options-group-emotes-hint = Un emote ("/me saluda") va bajo el mismo encabezado que los mensajes enviados justo antes o después por la misma persona, en lugar de abrir el suyo propio. Estilo SunSet.
-ui-options-bento-idle = Corregir animación inactiva Bento
-ui-options-bento-idle-hint = Reproduce una animación Bento de prioridad 0 debajo de todas las demás, para que manos, boca, alas y cola vuelvan a una pose natural en lugar de quedar trabadas tras una animación; los demás también la ven
-build-ui-copied-object-uuids = { $count ->
-    [one] UUID del objeto copiado
-   *[other] UUIDs de objetos copiados
-    }
-build-ui-features-physics-none-root-hint = Solo los prims hijos de un enlace pueden usar la forma física Ninguna: el prim raíz, o un prim suelto, mantiene Prim o Envolvente convexa.
-ui-appearance-batch-choose-folder = Conjuntos para fotografiar en { $folder }
-ui-appearance-batch-all = Todos los conjuntos
-ui-appearance-batch-chosen = { $chosen } de { $total }
-ui-appearance-batch-select-missing = Sin foto
-world-appearance-clothing-layers-full = Todas las 60 capas de ropa están en uso. Quita una capa antes de ponerte este artículo.
-ui-inventory-dialogs-detach-and-delete = Quitar y eliminar
-ui-inventory-dialogs-detach-and-delete-body = Algunos de estos artículos están puestos en tu avatar. Se quitarán y luego se moverán a la papelera.
-ui-inventory-delete-detach-cannot = Los artículos puestos ya no se pueden quitar ni eliminar.
-ui-inventory-delete-detach-refused = Este artículo no se puede quitar y eliminar.
-ui-inventory-delete-detach-busy = Hay otro cambio de inventario en curso. Inténtalo de nuevo cuando termine.
-ui-inventory-delete-detach-timeout = Los artículos puestos no se quitaron, así que no se eliminaron.
-common-modify = Modificar
-ui-appearance-date-newest-first = Fecha: más recientes primero
-ui-appearance-date-oldest-first = Fecha: más antiguos primero
-ui-appearance-favorites-to-top = Favoritos arriba
-ui-appearance-images-to-top = Imágenes arriba
-ui-options-ray-tracing = Trazado de rayos
-ui-options-ray-traced-shadows = Sombras solares con trazado de rayos
-ui-options-ray-traced-shadows-help = Las sombras del sol y de la luna trazadas rayo a rayo en lugar de leerse de los mapas de sombras: exactas donde se tocan las superficies y a cualquier distancia. Requiere sombras activadas y una tarjeta gráfica con trazado de rayos, y exige más GPU
-ui-options-ray-traced-lights = Sombras de luces locales
-ui-options-ray-traced-lights-help = Sombras de las luces puntuales cercanas (lámparas, velas), que de otro modo no proyectan sombras, y de los proyectores cuando Sombras de proyectores está activo, en lugar de sus mapas de sombras. Es la opción más costosa del trazado de rayos: mejor dejarla apagada en gráficos integrados
-ui-options-rt-quality = Calidad del trazado de rayos
-ui-options-rt-quality-help = Todos los efectos trazados siguen activos: niveles más bajos trazan menos muestras y calculan la luz indirecta en una cuadrícula más gruesa, para lograr más fotogramas por segundo en tarjetas más modestas. Alto es la imagen completa de Deluxe (RT). Elegir un nivel también ajusta cuántas luces proyectan sombras
-ui-options-rt-sun-softness = Suavidad de sombra solar
-ui-options-rt-sun-softness-help = Qué tan suaves son los bordes de las sombras solares trazadas: 1 es el sol real, 0 bordes nítidos, valores mayores para un sol más difuso
-ui-options-rt-lamp-softness = Suavidad de luces locales
-ui-options-rt-lamp-softness-help = Qué tan suaves son los bordes de las sombras de las lámparas: 1 sigue el tamaño de cada lámpara, 0 bordes nítidos
-ui-options-rt-shadow-lamps = Luces que proyectan sombras
-ui-options-rt-shadow-lamps-help = Cuántas de las luces más cercanas proyectan sombras trazadas; las demás siguen iluminando sin sombras. Menos luces cuestan menos en la GPU
-ui-options-ray-traced-indirect = Luz indirecta con trazado de rayos
-ui-options-ray-traced-indirect-help = Luz rebotada por las superficies cercanas, trazada más allá de lo que muestra la pantalla, en lugar de la luz indirecta de GTAO
-ui-options-gi-probes = Sondas de iluminación global
-ui-options-gi-probes-help = Sondas repartidas por la escena que conservan la luz de varios rebotes y del cielo visible: las habitaciones cerradas quedan oscuras y la luz rodea las esquinas. Alrededor de 0,8 ms en la GPU
-ui-options-ray-traced-reflections = Reflejos con trazado de rayos
-ui-options-ray-traced-reflections-help = Reflejos de lo que la pantalla no muestra, en lugar de los reflejos en espacio de pantalla, que deben estar activados
-ui-options-ray-tracing-unsupported = Esta tarjeta gráfica o su controlador no admite trazado de rayos
-ui-options-ray-tracing-vr = No disponible en una sesión iniciada para RV
-ui-options-tab-ray-tracing = Trazado de rayos
-ui-options-deluxe-rt-warning-title = ¿Activar Deluxe (RT)?
-ui-options-deluxe-rt-warning-text = Deluxe (RT) es Alto con sombras e iluminación indirecta trazadas por la tarjeta gráfica. Requiere una GPU con trazado de rayos por hardware (NVIDIA RTX, AMD Radeon RX 6000 o posterior, Intel Arc) y controlador actualizado, y consume mucho más que Alto: en una tarjeta de gama media los fotogramas pueden caer bastante en lugares concurridos. El trazado de rayos sigue en pruebas: si la imagen se ve mal o el visor va lento, vuelve a Alto. La pestaña Trazado de rayos guarda sus ajustes.
-ui-options-deluxe-rt-warning-turn-on = Activar
-ui-options-ray-tracing-needs-shadows = Requiere sombras activadas
-ui-options-ray-tracing-needs-ssr = Requiere reflejos en espacio de pantalla activados
-ui-chat-contacts-groups-sub = Grupos · { $count }
-ui-options-soft-shadows = Sombras suaves
-ui-options-soft-shadows-help = Sombras solares con bordes más suaves cuanto más lejos está el objeto de su sombra, como en la vida real: la sombra de un poste alto se difumina en la punta mientras la base queda nítida. Experimental, desactivado por defecto; cuesta una fracción de milisegundo en la GPU
-ui-options-shadow-softness = Suavidad de sombra
-ui-options-shadow-softness-help = El tamaño de la luz para las sombras suaves: 1 equivale a una luz de 2,3 grados, 2 una mayor que suaviza el doble (el sol real mide unos 0,2), 0 una luz sin tamaño: las sombras quedan como antes, incluidas las de los proyectores
-ui-options-shadow-softness-needs-soft = Activa Sombras suaves para usar esto
-ui-options-shadow-intensity = Intensidad de sombra
-ui-options-shadow-intensity-help = Qué tan oscuras son las sombras del sol: 1 es la oscuridad normal, valores menores dejan pasar más luz
-build-ui-contents-filters = Filtros de contenido
-build-ui-contents-next-owner-permissions = Permisos del próximo propietario
-controls-position-tip = Posición de la cámara: define exactamente dónde descansa la cámara detrás del avatar
-camera-position-hint = En metros desde el avatar: X adelante, Y izquierda, Z arriba. Ctrl + rueda sube la cámara, Shift + rueda ajusta el punto de enfoque.
-camera-position-save = Guardar como posición de cámara…
-common-window-outside = Mover fuera de la ventana del visor
-common-window-inside = Devolver a la ventana del visor
-common-window-rename-name = Doble clic para renombrar
-common-carry-hint = Haz clic para soltar aquí, Esc para soltarlo
-common-window-paused-photo = En pausa mientras el modo foto está abierto
-common-window-paused-director = En pausa mientras el Director se reproduce
-common-window-paused-interface = En pausa mientras la interfaz está oculta
-ui-options-voice-output = Salida de voz
-ui-options-voice-output-used-for-voice-chat = Se usa para el chat de voz; el sonido del mundo, la música y los medios usan Salida de audio
-ui-options-same-as-audio-output = Igual que la salida de audio
-ui-options-copy-setting-link = Copiar enlace del ajuste
-ui-options-setting-unavailable = Este ajuste no está disponible.
-ui-options-system-fonts-searching = Buscando fuentes…
-demo-emotes-nova = /me coloca un banco junto a la fuente
-demo-emotes-orion = ¡Se ve genial desde aquí!
-ui-context-show-in-inventory-none = Ningún objeto en tu inventario tiene exactamente el nombre de este objeto.
-photo-light-shadow-softness = Suavidad de sombra
-photo-light-shadow-intensity = Intensidad de sombra
-photo-light-shadow-reset = Volver al valor de Preferencias
-photo-looks-active = Activos
-photo-looks-count = { $count } de { $max }
-photo-looks-expand-all = Expandir todo
-photo-looks-collapse-all = Contraer todo
-photo-looks-hint = Se aplican de arriba abajo. Arrastra una tarjeta para reordenarla o pulsa Alt + ↑ ↓. Haz clic derecho para quitarla.
-photo-looks-right-click-out = Clic derecho: quitar de los efectos activos
-photo-looks-drop = Arrastra un efecto aquí o haz clic en uno abajo
-photo-looks-full = { $max } de { $max }: quita uno o activa Reemplazar para cambiar.
-photo-looks-catalogue = Catálogo de efectos
-photo-looks-catalogue-tip = Apunta a un efecto para probarlo en la foto; haz clic para añadirlo o arrástralo entre los activos
-photo-looks-catalogue-fold = Mostrar u ocultar el catálogo
-photo-looks-replace-tip = Reemplazar: un clic en el catálogo cambia la tarjeta elegida en lugar de añadir una nueva
-photo-looks-replacing = Un clic cambia { $name }
-photo-looks-done = Listo
-photo-looks-take-out-zone = Suelta aquí para quitar
-photo-looks-hide = Ocultar { $name } (conserva su lugar)
-photo-looks-show = Mostrar { $name }
-photo-looks-more = Más acciones
-photo-looks-move-up = Subir
-photo-looks-move-down = Bajar
-photo-looks-replace-one = Reemplazar…
-photo-looks-take-out = Quitar
-photo-looks-not-in-360-tag = No en 360°
-photo-looks-all = Todos
-photo-looks-favorites = Favoritos: cada efecto que marcaste con estrella
-photo-looks-favorites-empty = Ningún favorito aún. Apunta a un efecto y haz clic en su estrella: saldrá primero en su lista y aquí.
-photo-looks-favorite = Añadir a favoritos
-photo-looks-unfavorite = Quitar de favoritos
-photo-looks-card = { $name }, { $place } de { $count }. Alt + flechas lo mueven.
-photo-knob-toning = Tonificación
-photo-knob-local-contrast = Contraste local
-photo-vf-keep-framing = Mantener el encuadre
-script-search-whole-words = Palabras completas
-build-face-button = Cara { $number }: selecciónala en cada prim seleccionado. Shift+clic: añade o quita.
-build-face-invert = Invertir caras seleccionadas
-build-face-all = Seleccionar todas las caras
-people-show-group-sheet = Mostrar detalles del grupo
-people-group-details-empty = Ningún grupo para mostrar
-people-groups-deactivate = Desactivar
-ui-chat-close-all-ims = Cerrar todas las conversaciones de MI
-ui-chat-close-all-ims-question = ¿Cerrar todas las conversaciones de MI y finalizar la llamada activa?
-ui-chat-confirm-close-all-ims = Confirmar antes de cerrar todas las conversaciones de MI
-ui-chat-confirm-close-all-ims-help = Preguntar antes de cerrar todas las conversaciones de MI cuando haya una llamada de voz activa.
-ui-options-aurora-controls-compact = Controles de cámara compactos
-ui-options-aurora-controls-compact-help = La ventana Controles se abre compacta en la cámara: sus joysticks, zoom e inclinación. El botón de la barra de título alterna entre compacto y completo y guarda esta opción. Con ventanas clásicas, la cámara se abre en la ventana pequeña del Visor Heredado.
-ui-options-aurora-controls-compact-movement = Controles de movimiento compactos
-ui-options-aurora-controls-compact-movement-help = La pestaña Movimiento de la ventana Controles se abre compacta: los botones de movimiento y caminar, correr y volar. El botón de la barra de título alterna entre compacto y completo y guarda esta opción.
-ao-import-unfinished-retry = Ya existe una importación de AO sin terminar en #Aurora/{ $folder }. Usa el aviso de recuperación en la ventana de AO antes de reintentar.
-ao-unfinished-import = { $count ->
-    [one] Importación de AO sin terminar en #Aurora/{ $folder }: { $count } conjunto.
-   *[other] Importación de AO sin terminar en #Aurora/{ $folder }: { $count } conjuntos.
-    }
-ao-finish-import = Finalizar importación
-ao-show-in-inventory = Mostrar en inventario
-ao-duplicate-native = { $count ->
-    [one] Otra carpeta #Aurora/{ $folder } contiene { $count } conjunto. ¿Combinarlo en la carpeta de AO activa?
-   *[other] Otra carpeta #Aurora/{ $folder } contiene { $count } conjuntos. ¿Combinarlos en la carpeta de AO activa?
-    }
-ao-native-already-exists = Ya existe una carpeta de AO nativa. Elígela en la ventana de AO en lugar de migrar otra vez.
-poser-face-position-drag = Arrastra para mover la articulación en 0,1 mm por píxel o haz clic para escribir una posición.
-ao-mini-title = Mini AO
-ao-now-playing = { $state }: { $name }
-ao-now-playing-none = { $state }: Ninguna animación seleccionada
-ao-quick-pin = Abrir ventana Mini AO
-rlva-tools-retained = Conservado hasta iniciar sesión
-rlva-read-at-login = Los cambios surten efecto en el próximo inicio de sesión.
-rlva-debug-commands-chat = Cada comando también añade una línea al chat cercano bajo el nombre del objeto: lo que ejecuta, lo que falla y por qué, y lo que espera al inicio de sesión.
-rlva-blocked-start-im = No se pudo iniciar sesión de MI con { $recipient } debido a restricciones RLV
-rlva-blocked-start-conference = No se pudo iniciar conferencia con [RECIPIENT] debido a restricciones RLV
-rlva-anonym-waiting = (Cargando...)
-rlva-anonym-unknown = (Desconocido)
-rlva-blocked-teleport = No se pudo iniciar el teletransporte debido a restricciones RLV
-rlva-blocked-permission-attach = Se denegó el intento de adjuntar '{ $object }' debido a restricciones RLV
-rlva-blocked-permission-teleport = Se denegó a '{ $object }' el permiso para teletransportarte debido a restricciones RLV
-rlva-blocked-view-notecard = No se pudo abrir la nota debido a restricciones RLVa.
-rlva-blocked-view-script = No se pudo abrir el script debido a restricciones RLVa.
-rlva-blocked-view-texture = No se pudo abrir la textura debido a restricciones RLVa.
-rlva-debug-explicit-point = Ignorar nombres de punto de adjunto en elementos y carpetas del inventario
-rlva-debug-explicit-point-hint = Mientras un punto de adjunto está bloqueado, Vestir y Añadir envían un objeto a su punto predeterminado en lugar del punto indicado por su nombre o el de su carpeta (incompleto).
-build-layout-clicks = Clics en objetos
-build-ui-floaters-shift-click = Shift + clic
-build-ui-floaters-ctrl-click = Ctrl + clic
-build-ui-floaters-click-object = Añadir o quitar el objeto
-build-ui-floaters-click-face = Seleccionar la cara
-build-ui-floaters-clicks-hint = Con la herramienta Editar, fuera de Alinear. Ctrl + Shift + clic añade o quita la cara pulsada.
-build-ui-floaters-ctrl-right-click = Ctrl + clic derecho
-build-ui-floaters-right-click-menu = Abrir el menú
-build-ui-floaters-right-click-edit = Editar el objeto
-build-ui-floaters-double-click-linked = Doble clic en un prim: alternar “Editar partes enlazadas”
-build-layout-button-icon = Icono
-build-layout-button-label = Etiqueta
-build-layout-button-both = Icono y etiqueta
-build-detach-shown = En su propia ventana: haz clic para ocultar. Arrastra esa ventana por su título de vuelta a la ventana de construcción.
-build-detach-hidden = En su propia ventana, oculta: haz clic para mostrar.
-build-material-save-as = Guardar material como
-build-material-save-name = Nombre del nuevo material en tu inventario:
-build-material-new-material = Nuevo material
-build-material-save-not-allowed = Para guardar se necesita un material PBR en cada cara seleccionada, permisos de copia y modificación en el objeto y una copia del material en tu inventario con permisos de copia y modificación.
-build-material-saved = Material "{ $name }" guardado en tu inventario.
-build-material-save-failed = No se pudo guardar el material en tu inventario.
-blender-live-tab-place = Colocar
-blender-live-tab-avatar = Avatar
-blender-live-objects-help = Las mallas que Blender está enviando. Selecciona una para colocarla o impórtala desde su menú.
-blender-live-more = Más
-blender-live-place = Colocar
-blender-live-linked-prims = Mostrar u ocultar los prims enlazados
-blender-live-tag-rigged = Rigged
-blender-live-card-rigged = { $triangles ->
-        [one] { $triangles } triángulo
-       *[other] { $triangles } triángulos
-    }
-blender-live-card-static = Estático · { $triangles ->
-        [one] { $triangles } triángulo
-       *[other] { $triangles } triángulos
-    }
-blender-live-card-linkset = Estático · { $prims ->
-        [one] { $prims } prim
-       *[other] { $prims } prims
-    } · { $triangles ->
-        [one] { $triangles } triángulo
-       *[other] { $triangles } triángulos
-    }
-blender-live-triangles = { $triangles ->
-        [one] { $triangles } triángulo
-       *[other] { $triangles } triángulos
-    }
-blender-live-place-help = Dónde está la malla estática seleccionada. Las mallas rigged siempre siguen a tu avatar.
-blender-live-place-none = Selecciona un objeto estático para colocarlo.
-blender-live-where = Dónde
-blender-live-transform = Posición, rotación y tamaño
-blender-live-size-note = El tamaño multiplica lo que envía Blender, así los cambios posteriores en Blender lo mantienen.
-blender-live-avatar-help = Para mallas rigged: envía tu shape a Blender para modelar sobre él.
-blender-live-shape-section = Tu shape en Blender
-blender-live-import-help = Congela una instantánea del objeto para la importación normal: revisa, mira el precio y confirma. Cambios posteriores en Blender no la modifican.
-blender-live-from = Desde
-blender-live-plugins-help = SunSet instala el complemento compatible en cada Blender, guarda una copia del anterior y nunca instala una versión más antigua.
-blender-live-ago-seconds = { $count } s
-blender-live-ago-minutes = { $count } min
-blender-live-ago-hours = { $count } h
-blender-live-changed-tip = Tiempo desde que Blender modificó este objeto por última vez
-blender-live-show-all = Mostrar todo
-blender-live-hide-all = Ocultar todo
-blender-live-bend-section = Comprobar los pesos
-blender-live-elbows = Codos
-blender-live-knees = Rodillas
-blender-live-bend-hold = Mantener esta pose en lugar de mis animaciones
-blender-live-bend-note = Solo tú ves la flexión en tu avatar. Tus animaciones, la vista de otros residentes y la importación no cambian.
-blender-live-levels = Niveles de detalle
-blender-live-levels-pending = Blender prepara los niveles de detalle cuando haces clic en Importar.
-blender-live-levels-note = Preparado en Blender a partir de los ajustes LiveMesh de cada objeto.
-blender-live-quick-look-tip = Vista rápida: ver este objeto más grande
-blender-live-quick-look-drag = Arrastra para girarlo, doble clic para volver de frente.
-blender-live-quick-look-changed = Cambiado en Blender hace { $ago }.
-blender-live-quick-look-bend = Doblado como en la pestaña Avatar: codos { $elbows }°, rodillas { $knees }°.
-blender-live-undo = Deshacer
-blender-live-undo-derez = { $name } retirado · sigue en la lista de Blender
-blender-live-undo-detach = { $name } quitado · sigue en la lista de Blender
-blender-live-undo-drop = { $name } soltado en el suelo
-blender-live-undo-attach = { $name } movido a { $point }
-parcel-environment-apply-save = Aplicar solo para mí, en esta parcela
-parcel-environment-save = Guardar este entorno para esta parcela: vuelve cada vez que estés aquí
-parcel-environment-forget = Olvidar el entorno guardado para esta parcela
-parcel-environment-not-saved = Esta parcela aún no era conocida, así que su entorno no se guardó. Inténtalo de nuevo en un momento.
-parcel-environment-left = Saliste de la parcela antes de poder guardar su entorno, así que no se guardó.
-parcel-environment-title = Entornos guardados para parcelas
-parcel-environment-help = Tu propio entorno para una parcela: reemplaza tu entorno local mientras estás allí y vuelve el anterior al salir. Solo tú lo ves. Guarda uno desde la ventana Entorno o desde el menú de un artículo de entorno en tu inventario.
-parcel-environment-empty = Ningún entorno guardado
-parcel-environment-remove-all = Eliminar todo
-parcel-environment-remove-all-title = ¿Eliminar todos los entornos guardados para parcelas?
-parcel-environment-remove-all-text = Los entornos que guardaste para parcelas en esta red se eliminan. Los de tus otras redes no se tocan. Esto no se puede deshacer.
-toolbar-add-from-menu = Añadir a la barra de herramientas
-toolbar-remove-from-menu = Quitar de la barra de herramientas
-toolbar-command-build-edit = Editar objetos
-toolbar-command-build-create = Crear prims
-toolbar-command-build-land = Editar terreno
-phototools-tab-dof-glow = DoF y brillo
-phototools-lights-shadows = Ajustes de luces y sombras
-phototools-ambient-occlusion = Ajustes de oclusión ambiental
-phototools-dof = Ajustes de profundidad de campo
-phototools-tone-mapping = Ajustes de mapeo tonal HDR
-phototools-glow = Ajustes de brillo
-phototools-photo-banner = Ventana de foto abierta: las filas que también están en la ventana de foto cambian la foto. La profundidad de campo se guarda para tus próximas fotos; la luz, exposición, sombras, oclusión ambiental y luces puestas duran hasta cerrar la ventana de foto.
-phototools-photo-boost = La calidad de foto está elevada: las filas gráficas muestran los valores elevados y cualquier cambio que hagas allí se conserva como tuyo.
-phototools-photo-focus-help = Clic: el último punto pulsado en el mundo. Puntero: el punto bajo el puntero. Manual: una distancia que tú fijas.
-phototools-photo-distance-help = La distancia a la que enfoca la lente en enfoque manual.
-phototools-director-lens = La lente del Director se muestra mientras su ventana está abierta, sobre los ajustes de abajo.
-phototools-view-angle-viewfinder = El visor controla el ángulo de visión: el tuyo vuelve cuando se cierra.
-ui-options-dof-show-focus-point = Mostrar punto de enfoque
-ui-options-dof-show-focus-point-help = Una pequeña mira en el punto donde enfoca la lente: amarilla cuando está libre, roja cuando está fijada.

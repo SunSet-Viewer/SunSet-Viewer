@@ -23,6 +23,10 @@ Una línea en blanco inicia un nuevo párrafo.
 
 # Noticias de SunSet Viewer
 
+## 2026-12-06 — SunSet Viewer v0.9.14: Aurora v0.9.14, Interfaz Modular, DLSS, AO Integrado y Niebla
+La versión v0.9.14 sincroniza todas las novedades y correcciones de Aurora v0.9.14, añadiendo barras y menús modulares personalizables, NVIDIA DLSS con Ray Reconstruction, Frame Generation y Reflex, Animation Overrider (AO) integrado con capas, pilas y nado, niebla volumétrica, rayos de sol, desenfoque de movimiento, búsqueda de área, inspección 3D de avatares, Fit Lab, LiveMesh para Maya y pestañas de inventario. Siguen intactas las funciones exclusivas de SunSet: Combate 3D, colores por avatar, 8192 m, Dash 100x, textos a 192 m, temas SunSet y datos aislados.
+[Leer más](https://github.com/SunSet-Viewer/SunSet-Viewer/releases/tag/v0.9.14)
+
 ## 2026-11-24 — SunSet Viewer v0.9.13: Aurora v0.9.13, Ray Tracing, Curvatura y Textos 192 m
 La versión v0.9.13 sincroniza todas las novedades y correcciones de Aurora v0.9.13, incorporando Ray Tracing por hardware y sombras suaves, Curvatura del planeta, Mini AO, entornos guardados por parcela, ventanas acoplables, catálogo de efectos en Foto, mejoras de Blender Live y posición de cámara. Todas las funciones exclusivas de SunSet siguen intactas: Combate con hitboxes 3D, colores individuales de avatar, alcance de 8192 m, Dash 100x, temas SunSet, perfiles aislados y textos flotantes ampliados a 128 m de distancia + 64 m de rango.
 [Leer más](https://github.com/SunSet-Viewer/SunSet-Viewer/releases/tag/v0.9.13)

@@ -26,6 +26,10 @@ An empty line starts a new paragraph.
 
 # SunSet Viewer news
 
+## 2026-12-06 — SunSet Viewer v0.9.14: Aurora v0.9.14 Sync, Modular UI, NVIDIA DLSS, Built-in AO & Fog
+Version v0.9.14 merges Aurora v0.9.14 features and fixes, adding modular customizable toolbars and menus, NVIDIA DLSS with Ray Reconstruction, Frame Generation and Reflex, built-in AO with layers, stacks and swimming, volumetric fog, sun rays, motion blur, Area Search, 3D avatar Inspect, Fit Lab mannequins, Maya LiveMesh and inventory tabs with undo. All exclusive SunSet features remain preserved: Combat tab 3D hitboxes, individual avatar marker colors, 8192 m draw distance, 100x Dash, 192 m floating-text fade, SunSet skins and isolated profiles.
+[Read more](https://github.com/SunSet-Viewer/SunSet-Viewer/releases/tag/v0.9.14)
+
 ## 2026-11-24 — SunSet Viewer v0.9.13: Aurora v0.9.13 Sync, Ray Tracing, Mini AO & 192 m Text Fade
 Version v0.9.13 merges Aurora v0.9.13 features and fixes, adding hardware Ray Tracing with soft shadows, Planet Curvature, Mini AO, per-parcel saved environments, detachable panels, Photo effects catalogue, Blender Live Quick Look and bend tools, camera position saving, and Bento idle fix. All exclusive SunSet features remain preserved: Combat tab 3D hitboxes, individual avatar marker colors, 8192 m draw distance, 100x Dash, SunSet skins, isolated profiles, and floating-text fade expanded to 128 m distance + 64 m range.
 [Read more](https://github.com/SunSet-Viewer/SunSet-Viewer/releases/tag/v0.9.13)

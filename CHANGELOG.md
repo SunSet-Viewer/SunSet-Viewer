@@ -4,6 +4,23 @@ Todas as mudanças notáveis, novidades e correções de bugs do projeto **SunSe
 
 ---
 
+## [0.9.14] — 2026-12-06
+
+### 🔄 Sincronização Upstream Completa: Aurora v0.9.14
+- **Interface Modular Personalizável**: Barras superior, inferior e laterais com blocos fixos, gavetas, blocos flutuantes, atalhos por bloco, troca de ícones/rótulos, predefinições prontas, além de salvar/carregar layouts em notecards no inventário.
+- **NVIDIA DLSS, Ray Reconstruction, Frame Generation & Reflex**: Suporte completo ao NVIDIA DLSS (modos DLAA/qualidade e modelos K/L/M), Ray Reconstruction para sombras e iluminação com ray tracing, Geração de Quadros e NVIDIA Reflex para menor latência.
+- **Animation Overrider (AO) Integrado & Nado**: AO nativo completo com múltiplos conjuntos, camadas (*layers*), pilhas (*stacks*), visualização prévia em 3D, importação de conjuntos do Legacy Viewer/Alchemy/notecards e sistema experimental de nado e caminhada sobre a água.
+- **Atmosfera, Nevoeiro & Câmera**: Nevoeiro volumétrico e de altura configurável no clima, raios crepusculares do sol e da lua, desfoque de movimento (*motion blur*) na cena e no Diretor, além da barra `/zoffset` e comando de limite de FPS (`cmd fps`).
+- **Busca por Área, Inspeção 3D & Fit Lab**: Nova janela de busca por área com faixas de distância, filtros por tipo/permissões/preço e impacto no terreno; janela **Inspecionar** para avatares e objetos com palco 3D e cálculo comparativo de complexidade; e **Laboratório de Ajuste (Fit Lab)** com manequins e detecção de *clipping*.
+- **Inventário, Maya LiveMesh, Construção & Listas Legadas**: Abas múltiplas no inventário, histórico Desfazer/Refazer, Acesso Rápido fixável, agrupamento, envio rápido em 2048×2048, cópia de formato de prims, suporte ao **Aurora LiveMesh para Maya**, importação de listas e compartilhamento seguro de logs do Legacy Viewer, terminal de pagamento por aproximação, aviso de login sem criptografia (`http://`) e idiomas regionais `English (US/UK/AU)`.
+
+### 🛡️ Exclusões Permanentes & Preservação dos Recursos SunSet Viewer
+- **Precedência Absoluta do Combate & Hitbox SunSet**: Removido integralmente o overlay `O10` / `DebugView::avatar_hitboxes` (incluindo atualizações do `PR #5123` / `PR #4050`). Mantida exclusivamente a aba **Combate** do SunSet Viewer (`Page::Combat` com hitboxes 3D, raycast local, oclusão por objetos/terreno e presets de cores).
+- **Preservação das Cores Individuais, Alcance, Dash & Temas**: Mantidos o submenu `Marcar cor` com precedência máxima no minimapa e hitboxes, textos flutuantes até **`192 m`** combinados (`128 m + 64 m`), alcance de visão **`8192 m`** + `/dd` + SpeedRez, movimentação **`100×`** + Dash (`Bridge v1.44` / `sunset-dash.bvh`), skins SunSet e isolamento total de perfis em `%APPDATA%\SunSet\SunSetViewer` e `%LOCALAPPDATA%\SunSet\SunSetViewer`.
+- **Auto-Updater SunSet & Paridade de Traduções**: Excluída a verificação Ed25519 `.sig` (`PR #4632`), mantendo o updater SHA-256 + HTTPS apontando para `SunSet-Viewer/SunSet-Viewer`, e catálogos Fluent atualizados com **16.240 chaves** em paridade total entre `en`, `pt-BR`, `es`, `fr` e `ja`, sem nenhuma chave `dev-toolbox-o10`.
+
+---
+
 ## [0.9.13] — 2026-11-24
 
 ### 🔄 Sincronização Upstream Completa: Aurora v0.9.13
